@@ -66,7 +66,7 @@ The screen door banged, and Marco's little brother slouched in with a backpack o
 
 [deadpan] "It's an onion, Marco," said Theo. "It's not a hostage situation."
 
-[grandly, like a royal proclamation] "He's going to be a chef," Marco told me, in the voice of a man announcing a royal birth. [proudly, grandly] "You should see his knife work. Even little dice. EVEN."
+[grandly, proudly] "He's going to be a chef," [dry] Marco told me, in the voice of a man announcing a royal birth. [grandly, proudly] "You should see his knife work. Even little dice. EVEN."
 
 "It's a dice," said Theo. He looked at me, perfectly deadpan. "He's been like this since six. I think he's been up doing math."
 
