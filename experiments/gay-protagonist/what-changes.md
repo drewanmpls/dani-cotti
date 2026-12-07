@@ -48,3 +48,15 @@ Dani is a bisexual man. It shows through history, never a speech or a coming-out
 2. Leo: openly gay (recommended) or bisexual?
 3. Claire: keep the name, and is she the wedding planner or a groom's friend?
 4. If you like it, do you want the full Ch 1-3 conversion, or stop at the sample?
+
+## Decisions from Andrew (2026-12-07, 5:55 PM CT), for the canon thread to pick up
+1. **Claire Aldana is the Book 3 wedding planner.** Keeps her more involved.
+2. **Leo is openly gay.**
+3. **Ch 1 plant line:** "Claire, who I dated for two of those six years, used to say the difference was that I still finished my dinner." (See ch01-claire-lines.md.)
+4. **Book 3 cover:** leave as is for now (Dani slightly greyer than the others).
+5. **Book 2 ghost:** ambiguous on the cover (faint hooded figure in the window, mist). The book should keep "ghost or flesh and blood?" honest.
+6. **Canon change confirmed:** the protagonist is Daniele "Dani" Conti, a bisexual man. Name rule: legal name Daniele; friends say Dani; Americans say "Daniel"; family say dah-NYEH-leh; unfriendly newcomers say "Danielle."
+
+Also settled: Dani grew up in Edina (parents moved to the Twin Cities for work; summers at Nonna's), Leo grew up in Superior, Wisconsin, with his grandmother on Twentieth Avenue West in Duluth. Add real Minnesota, Twin Cities and Duluth/Superior texture, no real private businesses.
+
+`bible-draft.patch` in this folder is a ready-to-apply draft of the bible and style guide edits for all of the above (apply with `git apply`). The four new covers are in `covers/`.
