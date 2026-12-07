@@ -90,5 +90,5 @@ The project manager updates this after every chapter. Writers and editors read i
 - See `book1-crime-and-carpaccio/outline.md` for plot-level questions.
 
 
-## Daniele revision of Ch 1-3 (branch claude/project-thread-f95jxg)
-Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1); Edina summers and "sabbatical" (Ch 1); Chloe's Danielle slip (Ch 1); Babs on Leo's last boyfriend (Ch 1); Leo from Superior, Twentieth Avenue West, Bulldogs (Ch 2); Vance's Danielle (Ch 3); Edina teachers' visors, parents declined the festival (Ch 3). Not canon until Andrew confirms. In the entries above, "she/her" for Dani and "Ms. Conti" are superseded by this revision.
+## Daniele revision of Ch 1-3 (canon)
+Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1); Edina summers and "sabbatical" (Ch 1); Chloe's Danielle slip (Ch 1); Babs on Leo's last boyfriend (Ch 1); Leo from Superior, Twentieth Avenue West, Bulldogs (Ch 2); Vance's Danielle (Ch 3); Edina teachers' visors, parents declined the festival (Ch 3). CANON as of 2026-12-07 (Andrew confirmed: Daniele, a bisexual man; Leo openly gay; Claire Aldana is Book 3's wedding planner). In the entries above, "she/her" for Dani and "Ms. Conti" are superseded by this revision.
