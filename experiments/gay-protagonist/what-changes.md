@@ -6,6 +6,8 @@ Very little of the book has to move. Dani's job, voice, kitchen, grandmother, to
 ## Name
 Recommendation: **Daniele Conti, called Dani.** Daniele is the real Italian male name (dah-NYEH-leh), so "Dani" stays, the series title and branding stay, and Nonna would have called him Daniele. No renaming across 24 chapters. Alternative: Danny or Daniel, but Dani is already everywhere (bible, covers, Marco's lines).
 
+**Name pronunciation (Andrew, 2026-12-07):** His name is Daniele, and friends call him Dani. Most Americans say it like "Daniel." His family says it the Italian way, dah-NYEH-leh. New people, especially unfriendly ones, sometimes call him "Danielle" (the woman's name), which he corrects flatly and without fuss. Use it for small, dry moments (a clerk, a rival, the Mayor), never as a lesson. Note the Ch 2 sample line ("Daniele is for my grandmother and the state of Minnesota") fits this; Leo hearing the Italian pronunciation from Nonna's old friends or Babs could pay off later.
+
 ## The Leo romance (the real choice)
 Style guide rule: identity is never a twist, a clue or a secret. So Leo should not be a "will he turn out to be gay" question. Options:
 1. **Leo is openly gay, and everyone knows it (recommended).** Babs has already clocked it. The slow burn then comes from what it already runs on: Dani is Leo's prime suspect, Leo is a by-the-book chief, Dani is stubborn, and the meatball rivalry. Cleanest, and the least cliche.
