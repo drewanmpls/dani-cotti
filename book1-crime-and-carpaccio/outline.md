@@ -33,7 +33,7 @@ Items marked **(new)** are additions to the original 12-chapter outline. They ar
 | 7 | Room Service | (new) Dani talks her way into Vance's suite at the historic Harbor Point Inn. | Outline |
 | 8 | Too Many Cooks | In the suite Dani finds Vance was blackmailing three locals: Mayor Evelyn Thorne, charter captain Hank Olson, and developer Victor Sterling. The Mayor's file holds grant documents with numbers that don't add up. Leo nearly catches her leaving. | Outline |
 | 9 | Knife Work | **Monday.** Police release the kitchen. Prepping a scaled-back dinner service, Dani finds the imported white truffle oil missing from dry storage. | Outline |
-| 10 | Dry Storage | (new) Dani finds a torn blue-and-gold festival VIP wristband snagged on the shelf bracket, proving someone from the VIP tent was in her kitchen. Who had VIP access: the Mayor, Chloe, Sterling, the festival committee. | Outline |
+| 10 | Dry Storage | (new) Dani finds a torn blue-and-gold festival VIP wristband snagged on the shelf bracket, proving someone from the VIP tent was in his kitchen. Who had VIP access: the Mayor, Chloe, Sterling, the festival committee. | Outline |
 | 11 | Red Herring | At the marina, Dani confronts Hank Olson aboard the *Lucky Strike*. He admits Vance threatened to expose a 1990s smuggling run that Vance's father crewed on, but he has an airtight alibi for the lunch hour. | Outline |
 | 12 | Bitter Greens | Leo catches Dani snooping at the marina and warns her off over late-night takeout in his squad car, accidentally letting slip that the aconite was in the lemon-caper dressing, not the tenderloin. | Outline |
 | 13 | Wolfsbane | (new) **Tuesday.** Dani learns where monkshood grows around the Cove. Annika (the florist) used blue delphinium in the VIP tent arrangements and briefly falls under suspicion, which sends Marco into a panic. Dani learns the Mayor's official residence garden has an old monkshood bed. | Outline |
@@ -42,7 +42,7 @@ Items marked **(new)** are additions to the original 12-chapter outline. They ar
 | 16 | Second Helpings | (new) Sterling raises his offer on the building now that it's "tainted." Dani rules him out for the murder (he never left the tent) but not as a future threat. | Outline |
 | 17 | Boiled Over | **Wednesday night.** A midnight break-in ransacks the kitchen and steals Aunt Gina's recipe binder. | Outline |
 | 18 | The Leather Sleeve | (new) **Thursday.** Dani remembers Vance's thumb on the sleeve and the binder found closed, and deduces he slipped an encrypted flash drive into it before he sat down to eat. | Outline |
-| 19 | Reading Between the Lines | (new) Using her backup transcription of Aunt Gina's notes, Dani decodes the drop location Vance left behind. | Outline |
+| 19 | Reading Between the Lines | (new) Using his backup transcription of Aunt Gina's notes, Dani decodes the drop location Vance left behind. | Outline |
 | 20 | Small Craft Advisory | (new) The last pieces click (the wristband, the grant numbers, who knew about the truffle ticket) and point to Chloe. A Lake Superior summer squall rolls in. | Outline |
 | 21 | Out of the Frying Pan | Dani tracks the killer to the Knife River Cove Lighthouse in the storm. | Outline |
 | 22 | Just Desserts | Cornered atop the lighthouse, Chloe confesses to the embezzlement scheme tied to the harborfront redevelopment grant and to killing Vance, just before Leo arrives to arrest her. | Outline |
@@ -51,3 +51,7 @@ Items marked **(new)** are additions to the original 12-chapter outline. They ar
 
 ## Still to decide later
 - **How Chloe knew Vance:** suggestion, she handled restaurant PR clients at her Twin Cities firm and he recognized her name on the grant paperwork.
+
+
+## Daniele canon (Andrew, 2026-12-07)
+Dani is Daniele, a bisexual man; Leo is openly gay; Claire Aldana (Dani's ex) is planted in Ch 1 and returns as Book 3's wedding planner. Plot, killer and clues unchanged. Ch 1-3 were rewritten to match.

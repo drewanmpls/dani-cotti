@@ -2,9 +2,9 @@
 
 ## Voice
 - **Read `bible/voice-guide.md` first.** It is Andrew's own voice and wins on how sentences sound.
-- **First person, past tense, Dani Conti narrating.** She's a former Minneapolis restaurant critic, so she notices food, smell, texture and plating, and she judges a room the way she used to judge a menu.
+- **First person, past tense, Dani Conti narrating.** He's a former Minneapolis restaurant critic, so he notices food, smell, texture and plating, and he judges a room the way he used to judge a menu.
 - Warm, wry and observant. Humor comes from character (Marco's panic, Babs's one-liners, small-town absurdity), not from jokes winking at the reader.
-- Dani is brave but not reckless, curious to a fault, and loyal to her grandmother's legacy.
+- Dani is brave but not reckless, curious to a fault, and loyal to his grandmother's legacy.
 
 ## Tone (cozy rules)
 - No graphic violence or gore. Deaths happen quickly and mostly off the page; describe reactions, not wounds.
@@ -33,8 +33,14 @@
 - Warmth over lectures: show the community's acceptance through ordinary moments (Babs and Roz bickering over a crossword, Marco bragging about Theo's knife work), not speeches.
 - Before publication, use a sensitivity reader for trans characters.
 
+## Dani and Leo (queer leads)
+- Dani is a bisexual man; Leo is an openly gay man. Show it through history and small moments (an ex, a dry aside), never a coming-out scene, a speech, a reveal or a clue.
+- Avoid bi clichés: no wavering between people, no cheating, no one questioning Dani's attraction. Claire is a friend and a mild complication, not a rival.
+- Dani's name: legal name Daniele; friends say Dani; most Americans say it like "Daniel"; his family says it the Italian way (dah-NYEH-leh). Unfriendly newcomers sometimes say "Danielle"; he corrects it flatly and without fuss.
+- Add real Minnesota, Twin Cities and Duluth/Superior texture as dry asides (Edina, Nicollet Avenue, Northeast Minneapolis, Canal Park, Bulldogs hockey). Never name a real private business.
+
 ## Recurring cast voice notes
-- **Dani:** dry, self-deprecating, precise about food.
+- **Dani:** dry, self-deprecating, precise about food. From Edina, which Leo finds funny.
 - **Leo Moretti:** few words, low and even, dry humor, Duluth bluntness.
 - **Marco Lindqvist:** fast, anxious, says "Dani" twice when panicking.
 - **Babs Kowalski:** short, sharp, folksy, always knows more than she says.

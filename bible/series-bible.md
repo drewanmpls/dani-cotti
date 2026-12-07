@@ -1,6 +1,8 @@
 # Series Bible: The Dani Conti Cozy Mysteries
 
-*By Everett Allen. Starring Danielle "Dani" Conti. Knife River Cove, Minnesota.*
+*By Everett Allen. Starring Daniele "Dani" Conti. Knife River Cove, Minnesota.*
+
+**Canon change (Andrew, 2026-12-07):** the protagonist is Daniele "Dani" Conti, a bisexual man (formerly written as Danielle). Leo is openly gay. The .docx v5 still shows the old version; this markdown is current.
 
 Converted from `Everett_Allen_Dani_Conti_Series_Bible-v5.docx`. The Book 1 chapter outline lives in `book1-crime-and-carpaccio/outline.md` and its recipe in `book1-crime-and-carpaccio/recipe.md`.
 
@@ -15,8 +17,9 @@ Converted from `Everett_Allen_Dani_Conti_Series_Bible-v5.docx`. The Book 1 chapt
 
 | Character | Role | Profile |
 | --- | --- | --- |
-| **Danielle "Dani" Conti** | Protagonist, amateur sleuth | Former Twin Cities food critic who inherited her grandmother's lakeside trattoria, Nonna's Table. Sharp palate, a magnifying glass, and Aunt Gina Conti's recipe binder. Has an uncanny knack for stumbling onto murder alongside the antipasti. |
-| **Chief Leo Moretti** | Love interest, police chief | Former Duluth homicide detective who moved up the North Shore to become Knife River Cove's police chief in search of peace and quiet. Dry wit, protective streak, fiercely proud of his own grandmother's meatball recipe. |
+| **Daniele "Dani" Conti** | Protagonist, amateur sleuth | A bisexual man, 38, with a short dark beard. Former Twin Cities food critic who inherited his grandmother's lakeside trattoria, Nonna's Table. Grew up in Edina (parents moved to the Cities for work), summers at Nonna's. Sharp palate, a magnifying glass, and Aunt Gina Conti's recipe binder. Has an uncanny knack for stumbling onto murder alongside the antipasti. **Name:** Daniele, pronounced dah-NYEH-leh by family; Americans say "Daniel"; unfriendly newcomers say "Danielle" and he corrects them flatly (small dry moments, never a lesson). His orientation shows through history (Claire), never a speech or a coming-out scene. |
+| **Chief Leo Moretti** | Love interest, police chief | Openly gay (never a reveal; Babs and the town already know). Grew up in Superior, Wisconsin, grandmother in Duluth's West End (Twentieth Avenue West). Former Duluth homicide detective who moved up the North Shore to become Knife River Cove's police chief in search of peace and quiet; his last boyfriend stayed in Duluth. Dry wit, protective streak, fiercely proud of his own grandmother's meatball recipe. Reads the sports page (Bulldogs hockey) and the police blotter. |
+| **Claire Aldana** | Dani's ex, Book 3 wedding planner | Dani's partner for two of his six critic years in Minneapolis; they parted kindly when he moved north and still trade restaurant gossip. Late thirties, sleek auburn bob, charcoal blazer, always holding a clipboard and tablet. Planted with one line in Book 1 Ch 1. Book 3: the wedding planner. Leo is mildly curious and unbothered, Dani a little flustered (played dry). No love triangle. Per the style guide she must not be a killer or victim; she can be a red herring and is cleared. |
 | **Marco Lindqvist** | Sous-chef, confidant | Dani's 24-year-old sous-chef. Born and raised on the North Shore, knows all the local gossip, panics easily during the dinner rush, and has an obvious crush on the town florist. |
 | **Betty "Babs" Kowalski** | Neighbor, gossip switchboard | 70-year-old owner of Purl & Page next door. Sharp as a tack, fiercely loyal to Dani, Knife River Cove's unofficial historian and information broker. |
 | **Mayor Evelyn Thorne** | Civic antagonist | Polished, ambitious mayor set on rebranding Knife River Cove as an upscale resort destination, even if it squeezes out long-standing family businesses on Harbor Street. |
@@ -28,26 +31,29 @@ Converted from `Everett_Allen_Dani_Conti_Series_Bible-v5.docx`. The Book 1 chapt
 
 ### Book 1: Crime & Carpaccio (Summer Harbor Festival, July)
 During the July Harbor Festival, ruthless Minneapolis food critic Julian Vance drops dead face-first into a platter of Dani's signature beef carpaccio. With Nonna's Table threatened with closure and Marco under suspicion, Dani digs through decades of small-town secrets to catch the killer.
-- **Cover props:** brick dining room, red-and-white checkered tablecloths, hanging garlic braids and herbs, arched window over sailboats, harbor pennants and a festival tent; Aunt Gina's Recipes binder, crusty bread, carpaccio with arugula, shaved cheese and lemon wedges, a tipped cracked wine glass with spilled red wine. Dani wears a patterned (Fair Isle style) cardigan over an apron.
+- **Cover props:** (Daniele cover, 2026-12-07) brick dining room, red-and-white checkered tablecloths, hanging garlic braids and herbs, arched window over sailboats, harbor pennants and a festival tent; Aunt Gina's Recipes binder, crusty bread, carpaccio with arugula, shaved cheese and lemon wedges, a tipped cracked wine glass with spilled red wine. Dani (short dark beard) wears a patterned (Fair Isle style) cardigan over an apron and holds a magnifying glass.
 - **Recipe:** Aunt Gina's Classic Beef Carpaccio with Shaved Parmigiano & Truffle Oil.
 
 ### Book 2: Specters & Spaghetti (North Shore Halloween)
 Autumn fog rolls off the lake as a Victorian bluff-top mansion, rumored to be haunted by a Prohibition bootlegger, hosts a Halloween séance dinner catered by Nonna's Table. The visiting medium turns up dead in a locked wine cellar with no footprints in the dust. Spectral culprit, or flesh and blood?
-- **Cover props:** stone wine cellar with arched windows over moonlit water and evergreens; Dani with a magnifying glass and glowing lantern beside a friendly cap-wearing ghost; wine racks and barrels; Aunt Gina's Recipes, pasta with red flecks, taper candles, a wine bottle, an antique key. Dani wears a rust coat over a dark cable-knit sweater.
+- **Cover props:** stone wine cellar with arched windows over moonlit water and evergreens; Dani with a magnifying glass and glowing lantern, a faint, ambiguous hooded figure in the right-hand window and a curl of mist near the candle (ghost or fog, never a friendly mascot); wine racks and barrels; Aunt Gina's Recipes, pasta with red flecks, taper candles, a wine bottle, an antique key. Dani (bearded) wears a rust coat over a dark cable-knit sweater.
 - **Recipe:** Midnight Spaghetti Aglio e Olio with Roasted Garlic & Chili Flakes.
 
 ### Book 3: Love & Linguini (Valentine's Wedding Weekend, February)
 A snowy February brings a high-profile celebrity winter wedding between two grooms, and Dani caters the rehearsal dinner. When one groom's wealthy, meddling mother is poisoned right before the champagne toast, every guest is a suspect, and Dani and Leo work side by side while facing their feelings.
-- **Cover props:** timber-framed room with string lights and sconces over snow-dusted pines and a wintry lake; Dani (floral dress, dark cardigan) and Leo (dark hair, navy uniform jacket) across a plaid table with pasta, two champagne flutes, a magnifying glass, a lit candle and a "wedding seating chart."
+- **Cover props:** timber-framed room with string lights and sconces over snow-dusted pines and a wintry lake; Dani (dark cardigan over a floral button-up shirt) and Leo (dark hair, navy uniform jacket) across a plaid table with pasta, two champagne flutes, a magnifying glass, a lit candle and a "wedding seating chart," with Claire Aldana (auburn bob, charcoal blazer, clipboard and tablet) standing in a lit doorway behind them.
+- **Cover note:** the new Daniele/Leo/Claire Book 3 cover is in bible/covers/ (Dani looks a little grey; Andrew said leave it for now, so it stays).
+- **Claire Aldana** (Dani's ex) is the wedding planner.
 - **Recipe:** Creamy Meyer Lemon & Lake Superior Shrimp Linguini for Two.
 
 ### Book 4: Mistletoe & Marinara (Christmas Eve Feast)
 Snow blankets Harbor Street for the annual Christmas Eve Feast of the Seven Fishes. When a Scrooge-like developer threatening to foreclose on Nonna's Table is found murdered beneath the town-square mistletoe, Dani must unwrap a holiday conspiracy before Christmas morning.
-- **Cover props:** snowy exterior of Nonna's Table with garland, bows and mistletoe over glowing windows; wintry harbor and festive market booths; Dani (red coat, knit beret) holding a magnifying glass; a red-wax-sealed "FORECLOSURE" envelope, a smaller magnifying glass, steaming marinara pasta with basil, mistletoe and a cinnamon-stick mug.
+- **Cover props:** snowy exterior of Nonna's Table with garland, bows and mistletoe over glowing windows; wintry harbor and festive market booths; Dani (charcoal wool peacoat, green knit scarf and beanie) leaning toward the harbor and holding a magnifying glass low; a red-wax-sealed "FORECLOSURE" envelope, a smaller magnifying glass, steaming marinara pasta with basil, mistletoe and a cinnamon-stick mug.
 - **Recipe:** Aunt Gina's Secret Slow-Simmered Sunday Marinara Sauce.
 
 ## Series-level threads to track
-- Leo and Dani's slow-burn romance (meets Book 1 Ch 1; sparks at end of Book 1; working together Book 3).
+- Leo and Dani's slow-burn romance (meets Book 1 Ch 2; sparks at end of Book 1; working together Book 3). Both are openly queer men and the town is easy about it; the slow burn comes from the case, the meatball rivalry and Dani being Leo's suspect, not from anyone's identity.
+- Claire Aldana: planted with one plain line in Book 1 Ch 1, back as the Book 3 wedding planner.
 - Mayor Thorne's luxury-resort rebrand vs. Harbor Street family businesses.
 - Pressure on the block Nonna's Table sits on (developer interest in Book 1, foreclosure in Book 4). Decide whether Book 4's developer is Victor Sterling or someone new.
 - Aunt Gina's recipe binder as a recurring object and source of clues.
