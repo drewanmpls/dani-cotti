@@ -71,3 +71,27 @@ Fixed on the page:
 - Settle the four plot decisions above (wristband, pitcher volume and other diners, the Mayor's side dressing, Hank's alibi window) before drafting the beat sheets for Ch 4, Ch 10 and Ch 12.
 - Dani's age (38) is still an open question in the log. The text uses it once, in Ch 1.
 - The timeline is "came north two years ago" plus "second summer" plus "last summer Nonna marched me out of the kitchen." That only works if Dani arrived after the festival two years ago (autumn). Worth logging so a later chapter doesn't give her a third summer.
+
+## 2026-12-07: Voice pass, Chapters 1 to 3
+
+**Chapters edited in place:** `chapters/ch01.md`, `chapters/ch02.md`, `chapters/ch03.md`, revised against `bible/voice-guide.md`. Wording only. No plot facts, clues, clue placements or chapter-ending events changed. Roz's and Theo's lines are unchanged. No em dashes. Word counts are still about 3,000 to 3,150 each (estimated, not machine-counted).
+
+**What changed**
+- **Scene openings moved onto a moment.** Ch 1 now opens on the smell of cardamom rolls, not the light "like something holy." Ch 1's letter scene opens with Dani taking the letter out of the drawer, not with a confession. Ch 3 opens on the smoking skillet, its second scene on the rooster at the door (the "first rule" now explains why), and the death aftermath on the Mayor's chair going over (instead of "time doesn't slow down, it fractures").
+- **Cut on sight:** "a chill that had nothing to do with the lake" (Ch 3, now "Twice in two days. I was starting to feel like a line item."); "It wasn't a smile. It was a smile's rough draft." (Ch 2, now "The corner of his mouth moved. Call it a rough draft."); "which I would learn"; "The mask snapped back into place"; "seemed to hold its breath"; "slow as a dream"; "like something out of a much worse kind of story"; "It looked like a Renaissance painting"; "cold and blue and impossibly bright"; "the closest thing the restaurant had to a voice of its own."
+- **"Like a man..." similes thinned in Ch 2.** Cut four of them (closing a file, reading a contract, receiving orders, owning the tent). The ones left are each doing different work, but Ch 4 onward should watch the habit.
+- **Parentheticals added, two or three per chapter**, e.g. the San Marzanos "(I had never tested whether it was load-bearing)", Nonna's 1991 paint job "(badly; she'd have said so first)", "(all driven, every year, by men named Gary)".
+- **Dani laughs at herself more:** the critic line about the chairs she'd have written "and been pleased with myself for it"; "I put it down. It did not help." (the peeler); the meatball verdict "was going to hold it up."
+- **Affection through specifics:** Nonna's absence is now her coming down the stairs to say the beans are oversalted; at the plating, "Nonna would have turned the plate a quarter inch... I turned it a quarter inch."
+- **Endings, same events, drier landing.** Ch 1: after the reservation flips to two, "Wonderful. He was bringing a witness." Ch 2: Vance smiles; "I decided he was smiling at the lake. People do."; then he walks off whistling. Ch 3: the pitcher is still the last image: "It was barely half full, and I have never in my life been that heavy-handed with a dressing."
+
+**Fair play**
+- Every listed clue is still in its original scene: Chloe's walk-through (Ch 1), the wristband colors (Ch 2), T4: NO TRUFFLE (Ch 3), Vance's thumb on the sleeve and the binder found closed (Ch 3), the pitcher full at 11:00 and half empty (Ch 3).
+- **Chloe's restroom trip:** I cut "It had been, I would think later, a very long bathroom break" (flagged in the last pass as the loudest pointer, and "I would think later" is on the voice guide's cut list). The length is now told by the parade: "She had gone in before the fire truck. The walleye and all three Garys had gone by since." The sleeve tug follows in the same paragraph. The trip is still long and on the page, just quieter. **PM: please confirm this is quiet enough but still fair.** If Ch 15 or Ch 20 quotes the old line, update it.
+
+**Continuity**
+- No new continuity problems. Two small new phrasings to note for the log, both consistent with the bible: Babs "had been married to [Roz] for over twenty years" (Ch 2, from the bible), and the parade's classic cars are "all driven, every year, by men named Gary" (a joke, not a fact to track).
+- All the open items from the line edit above still stand (wristband in the outline, pitcher volume and other diners, the Mayor's side dressing, Hank's parade-window alibi, the Mayor's opportunity).
+
+**Story-level suggestion (not edited)**
+- The Ch 3 ending now has Dani reasoning from the pitcher level herself ("never that heavy-handed"). That is in her voice and doesn't add information, but it points a little harder at the pitcher. If you'd rather keep it purely an image, cut the clause after "half full."
