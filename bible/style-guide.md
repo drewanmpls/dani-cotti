@@ -19,7 +19,7 @@
 
 ## Format
 - **No em dashes.** Use commas, periods, semicolons, parentheses or colons instead.
-- Chapters run **3,500 to 4,500 words**.
+- Chapters run about **2,700 words** (1,800 to 3,500; vary with the scene). Books run about 65,000 words in 24 chapters.
 - Scene breaks are a line with `* * *`.
 - Chapter heading format: `# Chapter One: A Dish Best Served Cold`.
 - End each chapter on a hook: a discovery, a question or a turn.

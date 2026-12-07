@@ -1,7 +1,7 @@
 # Book N, Chapter NN: Title
 
 **Output file:** `bookN-.../chapters/chNN.md`
-**Target length:** 3,500 to 4,500 words
+**Target length:** about 2,700 words (1,800 to 3,500)
 **Day and time span:** (e.g. Saturday, 11:00 a.m. to 1:00 p.m.)
 **Weather and light:**
 

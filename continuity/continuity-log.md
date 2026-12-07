@@ -4,6 +4,15 @@ The project manager updates this after every chapter. Writers and editors read i
 
 ## Book 1: Crime & Carpaccio
 
+> **Restructure (2026-12-07):** Book 1 is now 24 chapters. The existing `ch01.md` becomes the basis for the new **Ch 3** (the murder). New Ch 1 and Ch 2 take place on the Friday before. Babs's call about Vance's reservation moves to Friday. Dani meets Leo on Friday (Ch 2), not at the crime scene. Update the entries below as the new chapters are drafted.
+
+### Decided facts (not yet on the page)
+- **Killer:** Chloe Park (embezzling from the harborfront redevelopment grant; Vance found out). Keep this out of every chapter until Ch 22.
+- **Vance's birth name:** Julian Väänänen, a fisherman's son; bused tables at Nonna's Table as a teen; Aunt Gina fed him; his father crewed for Hank Olson.
+- **Dani:** left the paper two years ago to help Nonna; Nonna died last fall. Second summer in the Cove, first running it alone.
+- **Aunt Gina:** Nonna's sister-in-law; died years ago.
+- **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed the dressing pitcher instead, and took the bottle. Her VIP wristband tore on the dry-storage shelf bracket.
+
 ### Timeline
 | Chapter | Day | Time | Event |
 | --- | --- | --- | --- |
@@ -48,6 +57,5 @@ The project manager updates this after every chapter. Writers and editors read i
 | Sterling watching the harbor, Hank in a mood | Ch 1 | Ch 4, Ch 6 |
 
 ## Open questions
-- Ch 1 says Dani was a critic "two years ago" but her grandmother died "last fall." Settle on when she left the paper.
-- Is Aunt Gina alive? Not yet stated. (Her recipes have "survived three decades.")
+- ~~When Dani left the paper~~ and ~~whether Aunt Gina is alive~~: settled 2026-12-07, see Decided facts. Fix "my first summer" in the parade scene when reworking Ch 3.
 - See `book1-crime-and-carpaccio/outline.md` for plot-level questions.

@@ -1,24 +1,53 @@
 # Book 1: Crime & Carpaccio, Chapter Outline
 
-Setting: Knife River Cove Summer Harbor Festival, July. Victim: Julian Vance, syndicated Twin Cities food critic. Poison: aconite (monkshood) in the lemon-caper dressing.
+**Target:** about 65,000 words in 24 chapters of roughly 2,700 words (1,800 to 3,500 is fine; vary with the scene).
+
+**Setting:** Knife River Cove Summer Harbor Festival, July. **Victim:** Julian Vance, syndicated Twin Cities food critic. **Poison:** aconite (monkshood) in the lemon-caper dressing. **Killer:** Chloe Park, the Mayor's assistant.
+
+## Locked decisions (Andrew, 2026-12-07)
+- The murder closes **Chapter 3**. Chapters 1 and 2 establish Dani, the town and the cast. Dani meets Leo **before** the murder.
+- **Killer: Chloe Park.** She has been embezzling from the harborfront redevelopment grant she administers for the Mayor. Vance found out. Mayor Thorne is compromised (her own secret is in Vance's files) but innocent, and stays as the series' civic antagonist.
+- **Truffle oil:** Chloe first dosed the truffle oil during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass and dosed the dressing pitcher instead. She took the poisoned bottle with her so nobody else would be hurt and the premeditation wouldn't show. She tore her VIP wristband on the dry-storage shelf bracket.
+- **Vance's past:** born Julian Väänänen, a Finnish-American fisherman's son. He bused tables at Nonna's Table as a teenager and Aunt Gina fed him. His father crewed for Hank Olson.
+- **Dani's timeline:** left the Minneapolis paper two years ago to help Nonna run the restaurant; Nonna died last fall. This is Dani's second summer in the Cove and her first running it alone.
+- **Aunt Gina** (Nonna's sister-in-law) died years ago. The binder is her voice; Babs is the living memory.
+- The scaled-back dinner service (old Ch 5) is **Monday**, the night the police release the kitchen.
+
+## Calendar
+- **Friday:** Ch 1 to 2 (festival eve). **Saturday:** Ch 3 (murder) to Ch 4. **Sunday:** Ch 5 to 8. **Monday:** Ch 9 to 12. **Tuesday:** Ch 13 to 16. **Wednesday night:** Ch 17 (break-in). **Thursday:** Ch 18 to 22. **The following week:** Ch 23 to 24.
+
+## Chapters
+
+Items marked **(new)** are additions to the original 12-chapter outline. They are minor and can be changed; nothing in them alters the killer, the victim or the solution.
 
 | Ch | Title | What happens | Status |
 | --- | --- | --- | --- |
-| 1 | A Dish Best Served Cold | During the Harbor Festival, Julian Vance drops dead at Table Four after one bite of Dani's carpaccio, tipping his wine glass. | Drafted |
-| 2 | Al Dente Alibis | Chief Leo Moretti locks down Nonna's Table. Preliminary toxicology points to fast-acting aconite (monkshood) in the garnish. The plate came straight from Dani's station, so Dani and Marco are prime suspects. | |
-| 3 | Simmering Secrets | Over espresso at Purl & Page, Babs reveals that Vance grew up on the North Shore under a different surname before reinventing himself in Minneapolis. | |
-| 4 | Too Many Cooks | Dani gets into Vance's suite at the historic Harbor Point Inn and finds he was blackmailing three locals: Mayor Evelyn Thorne, charter captain Hank Olson, and developer Victor Sterling. | |
-| 5 | Knife Work | Prepping a scaled-back dinner service, Dani finds the imported white truffle oil missing from dry storage, proving someone from the festival VIP tent was in her kitchen that afternoon. | |
-| 6 | Red Herring | At the marina, Dani confronts Hank Olson aboard his trawler. He admits Vance threatened to expose a 1990s smuggling run, but has an airtight alibi for the lunch hour. | |
-| 7 | Bitter Greens | Leo catches Dani snooping at the marina and warns her off over late-night takeout in his squad car, accidentally letting slip that the aconite was in the lemon-caper dressing, not the tenderloin. | |
-| 8 | Turn Up the Heat | Dani realizes only one person had clear access to the dressing pitcher during the Harbor Street parade: the Mayor's sharp-tongued assistant, Chloe, or the Mayor herself. | |
-| 9 | Boiled Over | A midnight break-in ransacks the kitchen and steals Aunt Gina's recipe binder. Dani deduces Vance slipped an encrypted flash drive into the binder's leather sleeve before sitting down to eat. | |
-| 10 | Out of the Frying Pan | Using her backup transcription of Aunt Gina's notes, Dani decodes Vance's drop location and tracks the killer to the Knife River Cove Lighthouse as a Lake Superior summer squall rolls in. | |
-| 11 | Just Desserts | Cornered atop the lighthouse, the killer confesses, exposing an embezzlement scheme tied to the harborfront luxury redevelopment grant, just before Leo arrives to arrest them. | |
-| 12 | Family Style | Nonna's Table reopens to a packed room. Leo stops by after his shift for late pasta, sparks fly over homemade tiramisu, and the book closes with Aunt Gina's carpaccio recipe. | |
+| 1 | Mise en Place | **Friday, festival eve.** Dani's world: the brick trattoria, the apartment over the kitchen, Marco's nerves, Babs next door, Nonna's absence. Mayor Thorne and Chloe stop in to hand out Harbor Street "beautification" rules and talk up the redevelopment grant (Chloe handles all the grant paperwork). A letter from Victor Sterling's company offers to buy the building. Closing hook: Babs reports Julian Vance has booked Table Four for tomorrow, under his own name. | Outline |
+| 2 | Sauce on the Side | **Friday evening.** (new) Dani meets Chief Leo Moretti over a festival sidewalk-sign permit; he orders takeout and defends his grandmother's meatballs. The festival fish fry at the marina: Hank Olson, Sterling, Annika and Marco. Dani sears the tenderloin before dawn. Closing hook: Dani sees Vance, already in town, arguing with Hank Olson on the fuel dock after dark. | Outline |
+| 3 | A Dish Best Served Cold | **Saturday.** The current Ch 1 material, trimmed: the dressing made at 11:00, the "T4: NO TRUFFLE" ticket on the pass, Annika's centerpieces, the parade and Chloe's long bathroom break, Vance touching the binder, lunch with the Mayor, the fatal bite. Closing hook: Vance collapses and dies; the dressing pitcher is half empty. | Rework of existing Ch 1 |
+| 4 | Al Dente Alibis | Leo locks down Nonna's Table and takes statements. The plate came straight from Dani's station, so Dani and Marco are the prime suspects. Closing hook: preliminary word of fast-acting aconite. | Outline |
+| 5 | Closed Until Further Notice | (new) **Sunday.** Restaurant sealed, festival still running outside. Town gossip turns on Dani and Marco; Vance's podcast fans pile on online; the Mayor publicly distances herself. Dani decides to dig. | Outline |
+| 6 | Simmering Secrets | Over espresso at Purl & Page, Babs reveals Vance grew up on the North Shore as Julian Väänänen, bused tables at Nonna's Table, and that Aunt Gina fed him. His father crewed for Hank Olson. | Outline |
+| 7 | Room Service | (new) Dani talks her way into Vance's suite at the historic Harbor Point Inn. | Outline |
+| 8 | Too Many Cooks | In the suite Dani finds Vance was blackmailing three locals: Mayor Evelyn Thorne, charter captain Hank Olson, and developer Victor Sterling. The Mayor's file holds grant documents with numbers that don't add up. Leo nearly catches her leaving. | Outline |
+| 9 | Knife Work | **Monday.** Police release the kitchen. Prepping a scaled-back dinner service, Dani finds the imported white truffle oil missing from dry storage. | Outline |
+| 10 | Dry Storage | (new) Dani finds a torn blue-and-gold festival VIP wristband snagged on the shelf bracket, proving someone from the VIP tent was in her kitchen. Who had VIP access: the Mayor, Chloe, Sterling, the festival committee. | Outline |
+| 11 | Red Herring | At the marina, Dani confronts Hank Olson aboard the *Lucky Strike*. He admits Vance threatened to expose a 1990s smuggling run that Vance's father crewed on, but he has an airtight alibi for the lunch hour. | Outline |
+| 12 | Bitter Greens | Leo catches Dani snooping at the marina and warns her off over late-night takeout in his squad car, accidentally letting slip that the aconite was in the lemon-caper dressing, not the tenderloin. | Outline |
+| 13 | Wolfsbane | (new) **Tuesday.** Dani learns where monkshood grows around the Cove. Annika (the florist) used blue delphinium in the VIP tent arrangements and briefly falls under suspicion, which sends Marco into a panic. Dani learns the Mayor's official residence garden has an old monkshood bed. | Outline |
+| 14 | Photo Op | (new) Dani crashes the Mayor's grant press event. Thorne's secret from Vance's file comes out in private. It gives her a strong motive and no alibi for the moments after lunch began. Chloe runs the event flawlessly. | Outline |
+| 15 | Turn Up the Heat | Dani rebuilds the parade timeline and realizes only one person could have reached the dressing pitcher unseen: the Mayor's assistant, Chloe, or the Mayor herself. | Outline |
+| 16 | Second Helpings | (new) Sterling raises his offer on the building now that it's "tainted." Dani rules him out for the murder (he never left the tent) but not as a future threat. | Outline |
+| 17 | Boiled Over | **Wednesday night.** A midnight break-in ransacks the kitchen and steals Aunt Gina's recipe binder. | Outline |
+| 18 | The Leather Sleeve | (new) **Thursday.** Dani remembers Vance's thumb on the sleeve and the binder found closed, and deduces he slipped an encrypted flash drive into it before he sat down to eat. | Outline |
+| 19 | Reading Between the Lines | (new) Using her backup transcription of Aunt Gina's notes, Dani decodes the drop location Vance left behind. | Outline |
+| 20 | Small Craft Advisory | (new) The last pieces click (the wristband, the grant numbers, who knew about the truffle ticket) and point to Chloe. A Lake Superior summer squall rolls in. | Outline |
+| 21 | Out of the Frying Pan | Dani tracks the killer to the Knife River Cove Lighthouse in the storm. | Outline |
+| 22 | Just Desserts | Cornered atop the lighthouse, Chloe confesses to the embezzlement scheme tied to the harborfront redevelopment grant and to killing Vance, just before Leo arrives to arrest her. | Outline |
+| 23 | Leftovers | (new) Aftermath: the Mayor's fallout, Hank's secret, Sterling still circling Harbor Street, Marco and Annika. | Outline |
+| 24 | Family Style | Nonna's Table reopens to a packed room. Leo stops by after his shift for late pasta, sparks fly over homemade tiramisu, and the book closes with Aunt Gina's carpaccio recipe. | Outline |
 
-## Open questions for Andrew
-- **Who is the killer?** The outline points to Chloe Park or Mayor Thorne. Decide before Ch 8 so earlier clues point the right way.
-- **Ch 5 "Friday" dinner service:** Ch 1 happens on a festival Saturday, so a Friday service would be six days later. Change Ch 5 to Sunday or Monday, or set Ch 1 on a Friday?
-- **Ch 5 truffle oil:** how does the missing bottle tie someone to the VIP tent (a receipt, a tent caterer's crate, a smell on a napkin)?
-- **Vance's original surname** and his connection to Aunt Gina (he remembers her Fourth of July cannoli in Ch 1).
+## Still to decide later
+- **Book 4's developer:** Victor Sterling or someone new. Sterling ends Book 1 free and still circling, so he is available.
+- **The Mayor's secret** in Vance's file (needed by Ch 8).
+- **How Chloe knew Vance:** suggestion, she handled restaurant PR clients at her Twin Cities firm and he recognized her name on the grant paperwork.
