@@ -1,0 +1,33 @@
+# Style Guide: Dani Conti Cozy Mysteries
+
+## Voice
+- **First person, past tense, Dani Conti narrating.** She's a former Minneapolis restaurant critic, so she notices food, smell, texture and plating, and she judges a room the way she used to judge a menu.
+- Warm, wry and observant. Humor comes from character (Marco's panic, Babs's one-liners, small-town absurdity), not from jokes winking at the reader.
+- Dani is brave but not reckless, curious to a fault, and loyal to her grandmother's legacy.
+
+## Tone (cozy rules)
+- No graphic violence or gore. Deaths happen quickly and mostly off the page; describe reactions, not wounds.
+- No profanity stronger than "damn" or "hell," and use those sparingly.
+- Romance with Leo is a slow burn: banter, tension and glances, closed door.
+- Poisons and methods stay vague. Name the poison, describe the symptoms in general terms, and never give amounts or preparation.
+- The community is the heart of the series. Every chapter should make Knife River Cove feel like a place you'd want to visit.
+
+## Setting texture
+- Lake Superior is always present: cold water, wind, fog, light on the water, gulls, ore boats on the horizon.
+- Use real North Shore flavor (Highway 61, Two Harbors, Duluth, smoked fish, lefse, the Cities) without naming real private businesses.
+- Food scenes are sensory and specific. Aunt Gina's recipe cards appear as short italic quotes in her voice.
+
+## Format
+- **No em dashes.** Use commas, periods, semicolons, parentheses or colons instead.
+- Chapters run **3,500 to 4,500 words**.
+- Scene breaks are a line with `* * *`.
+- Chapter heading format: `# Chapter One: A Dish Best Served Cold`.
+- End each chapter on a hook: a discovery, a question or a turn.
+- Italics for emphasis, inner thoughts, boat names and recipe-card quotes.
+
+## Recurring cast voice notes
+- **Dani:** dry, self-deprecating, precise about food.
+- **Leo Moretti:** few words, low and even, dry humor, Duluth bluntness.
+- **Marco Lindqvist:** fast, anxious, says "Dani" twice when panicking.
+- **Babs Kowalski:** short, sharp, folksy, always knows more than she says.
+- **Mayor Evelyn Thorne:** polished PR-speak with an edge.
