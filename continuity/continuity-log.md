@@ -75,5 +75,13 @@ The project manager updates this after every chapter. Writers and editors read i
 | Vance and the Mayor whispering tensely | Ch 3 | Ch 8 |
 
 ## Open questions
+- **Mechanics to settle in later beat sheets (from the Ch 1-3 line edit):**
+  - The Ch 10 wristband scrap shows only blue and gold, so it could be a VIP or STAFF band. Only in Ch 20 does Dani realize which (gold = STAFF).
+  - Why the pitcher is half empty: Chloe poured off dressing to make room for the poison. Vance's plate was the first carpaccio of the service. Revise the motive for taking the bottle to "hide premeditation," not "protect others."
+  - The Mayor's "dressing on the side" was the house vinaigrette, not the lemon-caper dressing. Say so when it next comes up.
+  - The Mayor needs on-page opportunity before Ch 15 (e.g., a trip to the restroom past the side station after 12:30), or Ch 15 rules her out on timing.
+  - Hank's alibi (Ch 11) must cover the parade window as well as lunch; he was docking at 11:40.
+  - Dani hasn't told anyone about the Friday fuel-dock fight. Ch 4 decides whether she tells Leo.
+  - Restaurant closed Friday dinner. Leo owes a "meatball verdict." Babs: the Mayor's banner was printed in Duluth.
 - Dani's age (38) was introduced by the writer in Ch 1; confirm with Andrew.
 - See `book1-crime-and-carpaccio/outline.md` for plot-level questions.

@@ -7,7 +7,7 @@
 ## Locked decisions (Andrew, 2026-12-07)
 - The murder closes **Chapter 3**. Chapters 1 and 2 establish Dani, the town and the cast. Dani meets Leo **before** the murder.
 - **Killer: Chloe Park.** She has been embezzling from the harborfront redevelopment grant she administers for the Mayor. Vance found out. Mayor Thorne is compromised (her own secret is in Vance's files) but innocent, and stays as the series' civic antagonist.
-- **Truffle oil:** Chloe first dosed the truffle oil during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass and dosed the dressing pitcher instead. She took the poisoned bottle with her so nobody else would be hurt and the premeditation wouldn't show. She tore her VIP wristband on the dry-storage shelf bracket.
+- **Truffle oil:** Chloe first dosed the truffle oil during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass and dosed the dressing pitcher instead. She took the poisoned bottle with her so the premeditation wouldn't show. She tore her gold FESTIVAL STAFF wristband on the dry-storage shelf bracket (the scrap found in Ch 10 shows only blue and gold, so it reads as either kind of band until Ch 20).
 - **Vance's past:** born Julian Väänänen, a Finnish-American fisherman's son. He bused tables at Nonna's Table as a teenager and Aunt Gina fed him. His father crewed for Hank Olson.
 - **Dani's timeline:** left the Minneapolis paper two years ago to help Nonna run the restaurant; Nonna died last fall. This is Dani's second summer in the Cove and her first running it alone.
 - **Aunt Gina** (Nonna's sister-in-law) died years ago. The binder is her voice; Babs is the living memory.
