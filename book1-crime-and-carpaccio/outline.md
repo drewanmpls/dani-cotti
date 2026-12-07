@@ -12,6 +12,7 @@
 - **Dani's timeline:** left the Minneapolis paper two years ago to help Nonna run the restaurant; Nonna died last fall. This is Dani's second summer in the Cove and her first running it alone.
 - **Aunt Gina** (Nonna's sister-in-law) died years ago. The binder is her voice; Babs is the living memory.
 - The scaled-back dinner service (old Ch 5) is **Monday**, the night the police release the kitchen.
+- **The Mayor's secret:** she holds a hidden stake in the LLC buying Sterling's east-end lots, which the redevelopment grant will make valuable. Vance had proof. Dani learns it but can't prove it, so Thorne stays in office.
 - **Victor Sterling** is Book 4's developer (for now). He ends Book 1 free and still circling Harbor Street.
 
 ## Calendar
@@ -49,5 +50,4 @@ Items marked **(new)** are additions to the original 12-chapter outline. They ar
 | 24 | Family Style | Nonna's Table reopens to a packed room. Leo stops by after his shift for late pasta, sparks fly over homemade tiramisu, and the book closes with Aunt Gina's carpaccio recipe. | Outline |
 
 ## Still to decide later
-- **The Mayor's secret** in Vance's file (needed by Ch 8).
 - **How Chloe knew Vance:** suggestion, she handled restaurant PR clients at her Twin Cities firm and he recognized her name on the grant paperwork.

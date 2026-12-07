@@ -11,6 +11,8 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Vance's birth name:** Julian Väänänen, a fisherman's son; bused tables at Nonna's Table as a teen; Aunt Gina fed him; his father crewed for Hank Olson.
 - **Dani:** left the paper two years ago to help Nonna; Nonna died last fall. Second summer in the Cove, first running it alone.
 - **Aunt Gina:** Nonna's sister-in-law; died years ago.
+- **Mayor's secret:** hidden stake in the LLC buying Sterling's east-end lots (grant inflates their value). Not murder. Dani can't prove it; Thorne stays mayor.
+- **Sterling** is Book 4's developer.
 - **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed the dressing pitcher instead, and took the bottle. Her VIP wristband tore on the dry-storage shelf bracket.
 
 ### Timeline
