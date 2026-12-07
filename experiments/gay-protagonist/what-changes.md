@@ -34,8 +34,15 @@ The covers are the main practical cost. Book 1 shows a woman in a Fair Isle card
 ## Cost to switch
 Ch 1-3: pronouns, "Ms." to "Mr.", "a woman who's about to feed" to "a man," plus a few lines of Leo and Babs. Roughly an hour of careful editing. Bible and covers are the bigger job. I would not touch any of it until you say go.
 
+## Update: bisexual Dani and Claire (Andrew liked this, 2026-12-07)
+Dani is a bisexual man. It shows through history, never a speech or a coming-out scene.
+- **Claire Aldana** (placeholder name): Dani's ex from his Minneapolis critic years. Together about two years, parted kindly when he moved north, still trades restaurant gossip.
+- **Book 3:** she turns up as the wedding planner or a friend of a groom. Leo is mildly curious and unbothered; Dani is a little flustered, played dry. No love triangle, no wavering.
+- **Guardrail:** style guide bars queer killers and victims, so Claire is straight or unspecified and works as a red herring (seen arguing with the poisoned mother), cleared before the end.
+- **Plant it in Book 1** with one plain line (see ch01-claire-lines.md).
+
 ## Open questions for Andrew
 1. Is Daniele/Dani right, or do you want a different name?
 2. Leo: openly gay (recommended) or bisexual?
-3. Should Dani have a past partner, or stay unattached like the original?
+3. Claire: keep the name, and is she the wedding planner or a groom's friend?
 4. If you like it, do you want the full Ch 1-3 conversion, or stop at the sample?
