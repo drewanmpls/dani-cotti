@@ -32,6 +32,14 @@ I looked at him. He looked back, perfectly pleasant and not at all moved. I had 
 
 "I'm from Edina," I said. "I've held worse."
 
+"Edina," said Leo.
+
+"Don't."
+
+"I didn't say anything."
+
+"You said it with your whole face."
+
 He let that go by with a nod that said he'd file it.
 
 "Leo Moretti," he added, as if I hadn't asked.
@@ -123,6 +131,7 @@ I stood in my empty dining room with my face hot and my chin up. *Not as good as
 ---
 
 ## What's new in v2
+- Edina stays as the joke: Leo says "Edina," Dani says "Don't." Backstory (experiment only): Dani's parents moved down to the Twin Cities for work, and he spent his summers at Nonna's, which is why the Cove is home.
 - Leo: Superior, Wisconsin, "originally"; Duluth for the job.
 - Dani: grew up in Edina; reviewed on Nicollet Avenue and in Northeast Minneapolis.
 - Leo's sports page is Bulldogs hockey in season.
