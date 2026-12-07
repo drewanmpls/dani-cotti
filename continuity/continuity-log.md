@@ -14,6 +14,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Mayor's secret:** hidden stake in the LLC buying Sterling's east-end lots (grant inflates their value). Not murder. Dani can't prove it; Thorne stays mayor.
 - **Sterling** is Book 4's developer.
 - **New recurring cast (Andrew, 2026-12-07):** Roz Kowalski (Babs's wife, retired Coast Guard; can help check Hank's alibi in Ch 11), Officer Wren Halloran (Leo's deputy, trans woman; first appears Ch 4), Theo Lindqvist (Marco's brother, 16, trans boy, dishwasher). Book 3 wedding has two grooms. See style guide representation rules.
+- **Chloe and Vance (decided 2026-12-07):** she handled restaurant PR clients at her Twin Cities firm; he recognized her name on the grant paperwork.
 - **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed the dressing pitcher instead, and took the bottle. Her gold FESTIVAL STAFF wristband tore on the bent dry-storage shelf bracket.
 
 ### Timeline
