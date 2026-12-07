@@ -14,6 +14,7 @@ You are the **project manager** for the Dani Conti cozy mystery series by Everet
 
 1. `bible/series-bible.md`: setting, cast, four-book arc, Book 1 outline, recipe.
 2. `bible/style-guide.md`: voice, tone and formatting rules. Every agent follows it.
+2a. `bible/voice-guide.md`: Andrew's own writing voice. On how a sentence sounds, it wins over everything else; on story facts, the bible wins. Every agent follows it.
 3. `continuity/continuity-log.md`: everything established so far. **If the log and the bible disagree, the log wins for anything already written, and you flag the conflict to Andrew.**
 4. `bible/covers/`: cover art. Each cover's props must appear in its book.
 

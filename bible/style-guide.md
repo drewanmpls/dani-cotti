@@ -1,6 +1,7 @@
 # Style Guide: Dani Conti Cozy Mysteries
 
 ## Voice
+- **Read `bible/voice-guide.md` first.** It is Andrew's own voice and wins on how sentences sound.
 - **First person, past tense, Dani Conti narrating.** She's a former Minneapolis restaurant critic, so she notices food, smell, texture and plating, and she judges a room the way she used to judge a menu.
 - Warm, wry and observant. Humor comes from character (Marco's panic, Babs's one-liners, small-town absurdity), not from jokes winking at the reader.
 - Dani is brave but not reckless, curious to a fault, and loyal to her grandmother's legacy.
