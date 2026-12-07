@@ -20,6 +20,9 @@ Converted from `Everett_Allen_Dani_Conti_Series_Bible-v5.docx`. The Book 1 chapt
 | **Marco Lindqvist** | Sous-chef, confidant | Dani's 24-year-old sous-chef. Born and raised on the North Shore, knows all the local gossip, panics easily during the dinner rush, and has an obvious crush on the town florist. |
 | **Betty "Babs" Kowalski** | Neighbor, gossip switchboard | 70-year-old owner of Purl & Page next door. Sharp as a tack, fiercely loyal to Dani, Knife River Cove's unofficial historian and information broker. |
 | **Mayor Evelyn Thorne** | Civic antagonist | Polished, ambitious mayor set on rebranding Knife River Cove as an upscale resort destination, even if it squeezes out long-standing family businesses on Harbor Street. |
+| **Roz Kowalski** | Babs's wife | Rosalind "Roz" Kowalski, early seventies, retired U.S. Coast Guard (thirty years on the Great Lakes, retired as a chief warrant officer). Married to Babs for over twenty years (together for decades before it was legal). Tall, weathered, unhurried, speaks in as few words as Babs uses many. Knows every boat, captain and radio log on the North Shore. The Cove's beloved old couple. |
+| **Officer Wren Halloran** | Leo's deputy | Late twenties, a trans woman who grew up in Two Harbors and came home after police training in the Cities. Sharp, funny, an ice-fishing fanatic, and the one officer Leo fully trusts. Becomes Dani's back channel to the department (and occasionally Leo's to Dani). Recurring in all four books. |
+| **Theo Lindqvist** | Dishwasher, Marco's brother | Marco's younger brother, 16, a trans boy. Works dish and prep at Nonna's Table for the summer, wants to be a chef, deadpan where Marco panics. Marco is fiercely proud of him. Recurring; grows into a line cook over the series. |
 
 ## Four-book seasonal arc
 
@@ -34,7 +37,7 @@ Autumn fog rolls off the lake as a Victorian bluff-top mansion, rumored to be ha
 - **Recipe:** Midnight Spaghetti Aglio e Olio with Roasted Garlic & Chili Flakes.
 
 ### Book 3: Love & Linguini (Valentine's Wedding Weekend, February)
-A snowy February brings a high-profile celebrity winter wedding, and Dani caters the rehearsal dinner. When the groom's wealthy, meddling mother is poisoned right before the champagne toast, every guest is a suspect, and Dani and Leo work side by side while facing their feelings.
+A snowy February brings a high-profile celebrity winter wedding between two grooms, and Dani caters the rehearsal dinner. When one groom's wealthy, meddling mother is poisoned right before the champagne toast, every guest is a suspect, and Dani and Leo work side by side while facing their feelings.
 - **Cover props:** timber-framed room with string lights and sconces over snow-dusted pines and a wintry lake; Dani (floral dress, dark cardigan) and Leo (dark hair, navy uniform jacket) across a plaid table with pasta, two champagne flutes, a magnifying glass, a lit candle and a "wedding seating chart."
 - **Recipe:** Creamy Meyer Lemon & Lake Superior Shrimp Linguini for Two.
 
@@ -48,3 +51,4 @@ Snow blankets Harbor Street for the annual Christmas Eve Feast of the Seven Fish
 - Mayor Thorne's luxury-resort rebrand vs. Harbor Street family businesses.
 - Pressure on the block Nonna's Table sits on (developer interest in Book 1, foreclosure in Book 4). Decide whether Book 4's developer is Victor Sterling or someone new.
 - Aunt Gina's recipe binder as a recurring object and source of clues.
+- LGBT+ representation woven through the town: Babs and Roz, Officer Wren Halloran, Theo Lindqvist, and Book 3's two-groom wedding. See the style guide's representation rules.

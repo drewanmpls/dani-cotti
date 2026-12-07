@@ -25,9 +25,19 @@
 - End each chapter on a hook: a discovery, a question or a turn.
 - Italics for emphasis, inner thoughts, boat names and recipe-card quotes.
 
+## Representation (LGBT+)
+- Queer and trans characters are ordinary, beloved parts of Knife River Cove. Their identities are part of their lives, never a plot twist, a clue, a secret to be revealed or a joke.
+- No queer or trans character is a killer, a murder victim, or killed off. No tragedy built on identity.
+- Never misgender, deadname or "out" anyone, in narration or dialogue. Trans characters are simply introduced as who they are; no backstory about transition unless the character chooses to share it in a scene that is about them, not about the mystery.
+- Warmth over lectures: show the community's acceptance through ordinary moments (Babs and Roz bickering over a crossword, Marco bragging about Theo's knife work), not speeches.
+- Before publication, use a sensitivity reader for trans characters.
+
 ## Recurring cast voice notes
 - **Dani:** dry, self-deprecating, precise about food.
 - **Leo Moretti:** few words, low and even, dry humor, Duluth bluntness.
 - **Marco Lindqvist:** fast, anxious, says "Dani" twice when panicking.
 - **Babs Kowalski:** short, sharp, folksy, always knows more than she says.
 - **Mayor Evelyn Thorne:** polished PR-speak with an edge.
+- **Roz Kowalski:** few words, dry, nautical; lets Babs talk and then corrects one detail.
+- **Officer Wren Halloran:** quick, wry, Iron Range-adjacent slang; teases Leo, protective of the town.
+- **Theo Lindqvist:** sixteen and deadpan; says the thing everyone's thinking.

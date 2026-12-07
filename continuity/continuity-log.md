@@ -13,6 +13,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Aunt Gina:** Nonna's sister-in-law; died years ago.
 - **Mayor's secret:** hidden stake in the LLC buying Sterling's east-end lots (grant inflates their value). Not murder. Dani can't prove it; Thorne stays mayor.
 - **Sterling** is Book 4's developer.
+- **New recurring cast (Andrew, 2026-12-07):** Roz Kowalski (Babs's wife, retired Coast Guard; can help check Hank's alibi in Ch 11), Officer Wren Halloran (Leo's deputy, trans woman; first appears Ch 4), Theo Lindqvist (Marco's brother, 16, trans boy, dishwasher). Book 3 wedding has two grooms. See style guide representation rules.
 - **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed the dressing pitcher instead, and took the bottle. Her gold FESTIVAL STAFF wristband tore on the bent dry-storage shelf bracket.
 
 ### Timeline
@@ -23,7 +24,7 @@ The project manager updates this after every chapter. Writers and editors read i
 | 1 | | After | Dani reads Sterling Harbor Partners' third offer letter (expires on the 15th); files it under the host station. |
 | 1 | | Afternoon | Babs: Vance said on his podcast he's "slumming it on the North Shore." Tablet reservation: *J. Vance, party of one, 12:30, Table Four*; changes to party of two while Dani watches. |
 | 2 | Friday | Late afternoon | Leo tells Dani her A-frame sign is in the parade route; lets her move it two feet; permit "a formality on Monday." Buys meatballs, sauce on the side. |
-| 2 | | ~7:00 to 10:15 p.m. | Festival-eve fish fry at the marina. Chloe at the VIP tent with wristbands. Mayor's hand on Sterling's arm. Hank sour at the beer tent. Babs leaves ~9:15. |
+| 2 | | ~7:00 to 10:15 p.m. | Festival-eve fish fry at the marina. Chloe at the VIP tent with wristbands. Mayor's hand on Sterling's arm. Hank sour at the beer tent. Babs and Roz leave together ~9:15 (Roz carrying the thermos). |
 | 2 | | ~10:15 p.m. | Dani sees Vance and Hank arguing on the fuel dock. Vance looks up the dock, smiles at her, walks toward the Harbor Point Inn whistling. |
 | 3 | Festival Saturday | 5:00 a.m. | Dani sears the tenderloin (slept badly). |
 | 3 | | ~11:00 a.m. | Dressing made in Nonna's chipped glass pitcher, filled to the brim; set on the marble side station. **T4: NO TRUFFLE** ticket clipped to the rail above the pass, visible from the hall. Annika delivers centerpieces. |
@@ -55,6 +56,8 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Victor Sterling:** tall, silver-haired, navy suit. Sterling Harbor Partners (cream stationery, gray capitals); three offer letters. Dani had never met him before Ch 2. Raised a glass to her at the fish fry and from the VIP tent during the parade.
 - **Hank Olson:** big, bearded, Carhartt; 40 years fishing; argued with Vance Friday night, nearly shoved him, went below and slammed the hatch.
 - **Julian Vance:** slight, oatmeal linen blazer, loafers without socks. Four papers, podcast. Risotto "wallpaper paste with delusions of grandeur"; Hmong restaurant "a fire code violation with a menu"; three places closed after his pans. Arrived Friday. Ordered Barolo. Remembers Aunt Gina's Fourth of July cannoli (lemon zest in the ricotta).
+- **Roz Kowalski:** Babs's wife, 72, tall, weathered, 30 years Coast Guard on the Great Lakes. Called "my wife" by Babs in Ch 1 ("never trust a man whose shoes have never been wet"); named and on the page in Ch 2. On Hank's temper: "Diesel. Cold diesel. Gas engines just complain." Says Hank keeps a tidy boat, never a loose line.
+- **Theo Lindqvist:** Marco's brother, 16, a foot shorter than Marco; dish and prep for the summer; knife roll, even little dice; deadpan ("It's an onion, Marco. It's not a hostage situation."). The parade-day dishwasher in Ch 3 ("It's a lot of banner for one car.").
 - **Doris:** retired school nurse among the Edina teachers; confirmed no pulse.
 
 ### Clues and plants
