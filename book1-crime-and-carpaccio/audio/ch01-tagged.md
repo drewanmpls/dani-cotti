@@ -58,7 +58,7 @@ He came through the alley door at a half-run, all six foot three of him bent sli
 
 "Babs was not in my kitchen."
 
-"Babs is everywhere," said Marco, with total sincerity, and drank his coffee.
+[earnest] "Babs is everywhere," said Marco, with total sincerity, and drank his coffee.
 
 The screen door banged, and Marco's little brother slouched in with a backpack on one shoulder and a dish apron already tied on. Theo Lindqvist was sixteen, a foot shorter than Marco and about a tenth as loud, and he was running dish and prep for the summer.
 
@@ -66,7 +66,7 @@ The screen door banged, and Marco's little brother slouched in with a backpack o
 
 [deadpan] "It's an onion, Marco," said Theo. "It's not a hostage situation."
 
-"He's going to be a chef," Marco told me, in the voice of a man announcing a royal birth. "You should see his knife work. Even little dice. *Even.*"
+[grandly, like a royal proclamation] "He's going to be a chef," Marco told me, in the voice of a man announcing a royal birth. [proudly, grandly] "You should see his knife work. Even little dice. EVEN."
 
 "It's a dice," said Theo. He looked at me, perfectly deadpan. "He's been like this since six. I think he's been up doing math."
 

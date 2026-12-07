@@ -58,7 +58,7 @@ Harbor Street was packed. Families from the Cities in matching festival T-shirts
 
 Mayor Evelyn Thorne rode on the back of a white convertible, waving with the precise rotating wrist of a woman who had practiced. Cream blazer, enormous sunglasses. The banner on the side of the car read **KNIFE RIVER COVE: THE NORTH SHORE'S NEXT GREAT ADDRESS.**
 
-"Had it printed in Duluth," Babs muttered. "The North Shore's next great address, and she couldn't find a sign shop in it."
+[muttering] "Had it printed in Duluth," Babs muttered. "The North Shore's next great address, and she couldn't find a sign shop in it."
 
 [deadpan] "It's a lot of banner for one car," said Theo, drying his hands on his apron.
 
