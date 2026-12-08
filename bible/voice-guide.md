@@ -68,6 +68,34 @@ Andrew disappears when the writing tries to sound official or polished. Cut thes
 
 Rule of thumb from the personal voice guide: if a line could be on anyone's LinkedIn, it's not Andrew. In fiction, if a line could be on anyone's back cover, it's not Everett Allen.
 
+## AI tells to cut
+*Repo-only section (not yet in the Claude Doc). Built from the outside critique of the Ch 1 to 6 draft that Gemini and Grammarly flagged, answered in the Dec 7 to 8 prose and craft passes (see `book1-crime-and-carpaccio/editor-notes.md`), plus patterns common in machine-drafted fiction. Any agent drafting or revising prose checks a chapter against this list before handing it back.*
+
+**Flagged in the critique of Ch 1 to 6:**
+- **Stock similes.** The [adjective + everyday object] kind: "like a heron," "like a golden retriever," "like a church basement," "like a cat at a bird feeder." Keep a simile only when it tells the reader something no plain sentence could.
+- **Self-commenting tags.** The narrator grading its own line: "which is different," "That's a different sentence," "and that's saying something."
+- **Stacked parentheticals.** A few a chapter is a voice; one a page is a tic.
+- **Aphorism exits.** A scene or chapter that closes on a neat moral or a quotable line. End on something done or said.
+- **Triads.** Three adjectives, three clauses, three examples, over and over. Use one, or two, or four.
+- **Stacked time setups.** Sentence after sentence opening with "By noon," "At eleven," "Ten minutes later." Vary how a scene moves through time.
+- **Checklist regional detail.** Place names, team jerseys and "Minnesota nice" dropped in to prove the setting. Local detail should be incidental, something a character would actually notice.
+- **Announced quirks.** "For Roz, that's a speech." "Babs is everywhere." Show the habit and let the reader name it.
+- **Spotlit clues.** The narration pausing to look hard at a clue. Fair play means the clue is on the page, not that the camera zooms in.
+- **Uniform rhythm.** Every chapter built the same way: same paragraph lengths, same beat pattern, same kind of exit. Let a procedural chapter be plain and a talky one be talky.
+
+**Other machine habits to watch for:**
+- **The held breath.** "A breath she didn't know she was holding," "let out a breath," "the breath left his lungs."
+- **Vague shifts.** "Something shifted," "something in his face changed," "the air changed." Say what changed.
+- **Soft-word fog.** "Quiet," "soft," "gentle," "small," "warm" on every page. Search for them; most can go.
+- **Stock body reactions.** Jaws tighten, stomachs drop, hearts hammer, smiles don't reach eyes. Pick a reaction this character would have.
+- **The one-line punch.** Every paragraph ending on a short dramatic sentence, often its own paragraph. Save it for the moments that matter.
+- **Naming the feeling after showing it.** A scene shows Dani rattled, then a sentence explains that Dani is rattled. Cut the explanation.
+- **"And yet." / "Still."** Used as a dramatic turn at the end of a paragraph.
+- **Weighty abstractions.** "The weight of it," "the enormity," "a reminder that." See "Abstract nouns doing the work" above.
+- **Silence beats.** "For a moment, nobody spoke," "the silence stretched," "a beat." Let dialogue cut straight to the next line.
+- **Echoed dialogue tags.** Every line tagged with an action ("she said, setting down her mug"). Most lines need no tag at all.
+- **Balanced contrast lines.** "Not anger, exactly. Something closer to grief." This is the slogan-line pattern in disguise.
+
 ## Revision checklist
 Run each chapter through this before calling it done:
 1. Does every scene open on something happening or something seen?
@@ -78,5 +106,6 @@ Run each chapter through this before calling it done:
 6. Are chatty quirks limited to chatty characters' dialogue?
 7. Is the language clean enough for cozy readers?
 8. Any em dashes, slogan lines, speeches or tidy closing aphorisms? Cut them.
+8a. Run the "AI tells to cut" list. Search the chapter for "breath," "shifted," "quiet," "soft," "like a," "a beat" and parentheses, and check how each paragraph and scene ends.
 9. Does the chapter end on a small wry turn?
 10. Read one page aloud. Does it sound like Andrew talking to a friend?
