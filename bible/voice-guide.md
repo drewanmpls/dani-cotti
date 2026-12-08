@@ -19,21 +19,21 @@ The test for any line: would Andrew say it out loud to a friend, or does it soun
 ## Narration and sentence rhythm
 - **Open on a real moment.** Start a scene with something happening or something seen, not weather, backstory or a summary of how everyone feels. Context comes after the reader is already standing in the room.
 - **Let short sentences land the point.** Use a longer sentence to set things up, then a short one to hit. Save the punch for what matters.
-- **Think out loud on the page.** Dani works through clues in plain view, including the wrong turns. Questions she asks herself are fine, as long as she answers some of them.
+- **Think out loud on the page.** Dani works through clues in plain view, including the wrong turns. Questions he asks himself are fine, as long as he answers some of them.
 - **Build by repetition, sparingly.** Repeating a phrase to stack up a point works once or twice a book, at moments that earn it.
 - **End chapters on a small wry turn.** A hook is fine, but it should land with a raised eyebrow, not a thunderclap.
 
 ## Humor
 - **Dry and sideways.** Humor slips in as an aside mid-paragraph. No setup-and-punchline jokes, no slapstick, no characters mugging for the reader.
 - **Parentheses are where the jokes live.** A short parenthetical can carry the punchline in narration. Keep it to a few per chapter so it stays a treat.
-- **The narrator laughs at herself.** Dani can be wrong, flustered or a little ridiculous, and say so plainly. She doesn't need to look perfect to be likable.
+- **The narrator laughs at himself.** Dani can be wrong, flustered or a little ridiculous, and say so plainly. He doesn't need to look perfect to be likable.
 - **Understatement beats exaggeration.** Describe something absurd in a flat, calm tone and let the reader do the laughing.
 - **Swearing stays cozy.** Andrew's personal writing uses an occasional swear for comic timing. Cozy readers expect clean language, so use a mild or cut-off version, or let another character react to what Dani almost said.
 
 ## Characters, dialogue and warmth
 - **Warm, not sappy.** Show affection through specifics: who remembers whose coffee order, who shows up with a casserole without being asked. Skip speeches about how much people mean to each other.
 - **Kind but plain boundaries.** Characters say what they need without a paragraph of apology first.
-- **Fair-minded, then firm.** Dani concedes a good point, then turns it. When someone crosses a line, she says so flatly.
+- **Fair-minded, then firm.** Dani concedes a good point, then turns it. When someone crosses a line, he says so flatly.
 - **Plain dialogue.** People talk in short bursts, interrupt, and dodge questions. A two-word reply ("No. Just no.") often beats a full sentence.
 - **Hand the chatty quirks to the chatty characters.** The older LiveJournal habits ("Well..." openers, trailing ellipses, a word in ALL CAPS) make a great voice for a talkative neighbor or relative. Keep them out of Dani's narration.
 - **Let the themes run underneath.** Identity, belonging, family on your own terms, and who gets seen. These show up in how characters treat each other, never as a lesson.
@@ -100,7 +100,7 @@ Rule of thumb from the personal voice guide: if a line could be on anyone's Link
 Run each chapter through this before calling it done:
 1. Does every scene open on something happening or something seen?
 2. Does at least one short sentence land the key moment of each scene?
-3. Is there dry humor in the narration, and does Dani laugh at herself at least once?
+3. Is there dry humor in the narration, and does Dani laugh at himself at least once?
 4. Is affection shown through specifics rather than stated?
 5. Are there concrete details (names, food, places, how things work) instead of stacked adjectives?
 6. Are chatty quirks limited to chatty characters' dialogue?
