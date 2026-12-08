@@ -10,7 +10,7 @@
 
 "Decamps fits, Betty. That's the whole point."
 
-[dry] I lay under a quilt that smelled like cedar and woodsmoke and listened to them go at it. The Kowalskis' spare room has a sloped ceiling and a shelf of paperback Coast Guard memoirs and one framed jigsaw puzzle of a lighthouse that is missing a piece of the sky, which somebody, I'm guessing Roz, has filled in with a square of blue construction paper. The window was solid white. Fog had come in off the lake overnight and parked itself against the glass. I was fairly sure the answer was *getaway*, but I was a guest.
+[dry] I lay under a quilt that smelled like cedar and woodsmoke and listened to them go at it. The Kowalskis' spare room has a sloped ceiling and a shelf of paperback Coast Guard memoirs and one framed jigsaw puzzle of the lighthouse out on the point that is missing a piece of the sky, which somebody, I'm guessing Roz, has filled in with a square of blue construction paper. The window was solid white. Fog had come in off the lake overnight and parked itself against the glass. I was fairly sure the answer was *getaway*, but I was a guest.
 
 For a few seconds it was just Sunday. Then the rest of Saturday came back, in order, all of it, and I lay there and let it, because there wasn't anything else to do with it yet.
 
@@ -106,7 +106,7 @@ Annika looked at me over Marco's head, and I could see how tired she was. She li
 
 * * *
 
-At eleven there was a microphone on the bandstand on the green by the marina, and a flag, and two hundred or so people who had come down early to get a spot for the boat parade and been handed a press conference instead.
+At eleven there was a microphone on the bandstand in Harbor Park, and a flag, and two hundred or so people who had come down early to get a spot for the boat parade and been handed a press conference instead.
 
 The Mayor was in navy today. Pearl studs. Her hair had been put back together. She stood at the podium with her hands folded in front of her, and Chloe Park stood half a step behind her left shoulder with the clipboard flat against her chest and the kind of face I knew from about a hundred press events. Not sad, exactly. Ready.
 

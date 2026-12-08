@@ -130,7 +130,7 @@ Marco stood up to do it, which was a mistake. His knees went. Wren hooked the st
 
 "Somebody had to say something."
 
-I asked Leo whether a sixteen-year-old was allowed a parent in the room. "Already done," he said. "Their mom's driving up from Silver Bay." On 61 in July that's fifty minutes or two hours, depending how many campers are towing how many boats, and somewhere on that road a woman I had never met was doing seventy-five in a Buick and probably praying.
+I asked Leo whether a sixteen-year-old was allowed a parent in the room. "Already done," he said. "Their mom's driving up from Silver Bay." On 61 in July that's forty-five minutes or an hour and a half, depending how many campers are towing how many boats, and somewhere on that road a woman I had never met was doing seventy-five in a Buick and probably praying.
 
 Roz Kowalski was on the far side of the tape on the sidewalk, hands in the pockets of her peacoat, the dented thermos from last night tucked into her elbow. Wren looked at Leo. Leo looked at the thermos for longer than he needed to, and nodded.
 
@@ -214,7 +214,7 @@ Babs and Roz were waiting on the sidewalk. The sun was low and coming straight d
 
 "Does it matter?"
 
-It didn't. I was about to say so when I saw Leo over by the squad car on the phone, his back half turned and his head down. He listened a long time. He said "Yeah" twice and "When?" once. Then he put the phone away and looked up the street toward the lake for a while before he came over.
+It didn't. I was about to say so when I saw Leo over by the squad car on the phone, his back half turned and his head down. He listened a long time. He said "Yeah" twice and "When?" once. Then he put the phone away and looked across the park toward the lake for a while before he came over.
 
 He stopped a few feet off, near enough that Roz found something to look at down the street and Babs studied her own sleeve.
 

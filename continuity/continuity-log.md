@@ -7,7 +7,7 @@ The project manager updates this after every chapter. Writers and editors read i
 > Book 1 is 24 chapters (~65,000 words). The original Ch 1 is archived at `book1-crime-and-carpaccio/source/old-ch01-murder.md` and was reworked into Ch 3.
 
 ### Setting rename (2026-12-08, Andrew)
-- The town is now **Sawtooth Cove** (was "Knife River Cove," too close to the real town of Knife River). It sits in Cook County on Highway 61 between Tofte and Grand Marais, about 90 miles from Duluth. Duluth and Superior stay as the region's city, but state help and TV arrive hours later, not minutes. Geography changes beyond the name: Wren grew up in Grand Marais (was Two Harbors); the Lindqvists' mother comes from Silver Bay (was Two Harbors), 50 min to 2 hr; the other evidence kit is in Grand Marais; parade band is the Cook County High School band; Vance's first newsroom (Duluth) is "an hour and a half" from Nonna's Table (was half an hour). Vance's Two Harbors diner and Grand Marais smokehouse reviews stay.
+- The town is now **Sawtooth Cove** (was "Knife River Cove," too close to the real town of Knife River). It sits in Cook County on Highway 61 between Tofte and Grand Marais, about 95 miles from Duluth (Andrew, 2026-12-08; was 90, which lands on Lutsen). Duluth and Superior stay as the region's city, but state help and TV arrive hours later, not minutes. Geography changes beyond the name: Wren grew up in Grand Marais (was Two Harbors); the Lindqvists' mother comes from Silver Bay (was Two Harbors), 50 min to 2 hr; the other evidence kit is in Grand Marais; parade band is the Cook County High School band; Vance's first newsroom (Duluth) is "an hour and a half" from Nonna's Table (was half an hour). Vance's Two Harbors diner and Grand Marais smokehouse reviews stay.
 
 ### Decided facts (not yet on the page)
 - **Killer:** Chloe Park (embezzling from the harborfront redevelopment grant; Vance found out). Keep this out of every chapter until Ch 22.
@@ -42,9 +42,10 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Apartment upstairs:** reached by back stairs that creak in three places. Nonna's bedroom (50 years): reading glasses on the nightstand, rosary by the door, ceramic saint facing the lake.
 - **A-frame sidewalk sign:** slate face, green frame painted by Nonna in 1991, "NONNA'S TABLE" in cream; chalk: "TODAY: LAKE TROUT, ASK ABOUT THE PIE."
 - **Purl & Page:** next door. Yarn in front, used books in back.
-- **The green:** lawn with the bandstand, on the lake side of Harbor Street directly across from Nonna's Table, so the arched window looks over it to the marina and harbor (Andrew, 2026-12-08, from the map review). Ch 5: Mayor's statement at the bandstand; Sterling stands near the gift shop and looks across the street at the restaurant.
-- **Annika's flower shop:** across Harbor Street, a little west of the green, visible from the restaurant window at an angle. The gift shop is beside it, nearer the green.
+- **Harbor Park** (Andrew's name, 2026-12-08; earlier "the green"): lawn with the bandstand, on the lake side of Harbor Street directly across from Nonna's Table, so the arched window looks over it to the marina and harbor (Andrew, 2026-12-08, from the map review). Ch 5: Mayor's statement at the bandstand in Harbor Park; Sterling stands near the gift shop and looks across the street at the restaurant.
+- **Annika's flower shop:** across Harbor Street, a little west of Harbor Park, visible from the restaurant window at an angle. The gift shop is beside it, nearer the park.
 - **Harbor Street:** parade route. VIP tent across the street between the gift shop and the marina parking lot; blue-and-gold pennants, velvet rope.
+- **Sawtooth Cove Lighthouse:** white tower at the end of the point across the harbor. Ch 1: seen from Dani's bedroom window at 6:41, already switched off for the day. Ch 5: the Kowalskis' jigsaw is of this lighthouse (missing a piece of sky). Book 1 climax, Ch 21-22.
 - **Marina:** boardwalk, Lions Club fryer tent, fuel dock under one sodium light; Hank's gray trawler, the *Lucky Strike*.
 - **Harbor Point Inn:** historic inn; Vance is staying there.
 
@@ -93,15 +94,15 @@ The project manager updates this after every chapter. Writers and editors read i
   - Restaurant closed Friday dinner. Leo owes a "meatball verdict." Babs: the Mayor's banner was printed in Duluth.
 - Dani's age (38) was introduced by the writer in Ch 1; confirm with Andrew.
 - See `book1-crime-and-carpaccio/outline.md` for plot-level questions.
-- **Geography suggestions from the map review (2026-12-08, proposals only, not canon; Andrew to pick):**
-  1. The bible's "roughly 90 miles" from Duluth lands on Lutsen, not between Tofte and Grand Marais. About 95 miles fits the stated location.
-  2. Ch 4's "looked up the street toward the lake" doesn't fit the layout: the lake is across Harbor Street, not up it.
-  3. The Sawtooth ridges never appear in Ch 1-6, and Highway 61 appears only as traffic. Plant both before any storm or cut-off plot relies on them.
-  4. The lighthouse for the Ch 21-22 climax isn't planted on the page yet (only the Ch 5 jigsaw). Decide whether it's a tower on the point or a breakwall light.
-  5. Silver Bay is about 40 miles from the Cove, so "two hours" in Ch 4-5 is a stretch even in July traffic.
-  6. The Mayor's "official residence" is unusual for a small Minnesota town; consider her own house.
-  7. Book 4's "town square" vs. Ch 5's "green by the marina": pick one name (likely the green).
-  8. The .docx bible v5 still says Knife River Cove and Danielle. Leo's title is police chief on the page; keep it that way in notes and talk (not sheriff).
+- **Geography fixes from the map review (Andrew decided, 2026-12-08):**
+  1. Distance: about 95 miles from Duluth (bible, style guide, log updated).
+  2. Ch 4: Leo "looked across the park toward the lake" (was "up the street").
+  3. **Still open:** a bit of fictional history for why the town is named Sawtooth. Andrew wants it; text not chosen yet.
+  4. Lighthouse planted on Ch 1's first page (bedroom window) and in the Ch 5 jigsaw. It's a tower on the point.
+  5. Ch 4: Silver Bay drive is "forty-five minutes or an hour and a half" (was "fifty minutes or two hours").
+  6. The Mayor and Chloe call it "the official residence"; others, like Babs, say "What official residence? It's her house." Outline Ch 13 updated; use it when Ch 13 is drafted.
+  7. The lawn across from Nonna's is **Harbor Park** (not "the green," not "town square"). Ch 5 and the Book 4 synopsis updated.
+  8. The old .docx (v5: Knife River Cove, Danielle) moved to `bible/archive/`; the markdown bible is the only current one. Leo is police chief, not sheriff.
 
 
 ## Daniele revision of Ch 1-3 (canon)
@@ -123,7 +124,7 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 - **Wren Halloran:** late twenties, blond braid under her cap; "Uff da, Chief," "You bet"; cousin in Superior drives up for the focaccia; the department's other evidence kit is "in Grand Marais getting its tires rotated."
 - **Babs's first name is Betty** (Roz calls her that). Hank didn't take the boat out Sunday (first time since his knee). Babs's cousin **Lorraine** in Superior. Babs's part-time girl at the Purl & Page register on Sundays (unnamed). Babs has come through the restaurant's back door for tea since 1998. Babs has a bad hip.
 - **Marge** (Lutheran altar guild; the church "isn't taking sides until Leo does"); **Dottie** (churchgoer who crosses the street); **Walt** (bait shop; chub).
-- **The Lindqvists' mother** drives a Buick, comes from Silver Bay for Theo (50 minutes to two hours on Highway 61 in July). Leo wants Theo back Monday with her.
+- **The Lindqvists' mother** drives a Buick, comes from Silver Bay for Theo (about 40 miles; 45 minutes to an hour and a half on Highway 61 in July, fixed 2026-12-08). Leo wants Theo back Monday with her.
 - **Podcast:** 111,000 subscribers; #JusticeForJulian trending in the Twin Cities. Duluth paper headline CHEF'S COLD DISH: CRITIC DIES AT TABLE FOUR; Duluth TV van on Harbor Street. 17 new one-star reviews (11 from people who never visited); all 40 festival bookings cancelled.
 - **Vance's truffle-oil column** ran in the weekend section four years ago.
 - **Julian Väänänen:** born "up the hill on Fourth," three streets from Purl & Page; mother "long gone." Bused tables at Nonna's Table three summers from 1989 (age 15). Photo from the Fourth of July festival 1989 in a Swedish Christmas cookie tin, Gina's gold-banded hand on his shoulder; back reads *J., the best hands I ever had in a kitchen.* Gina gave the tin to Babs to hold; Babs thinks it was meant for someone. Gina's rules: "Eat before you carry," "What's missing?" Babs learned Vance's identity by the podcast, the booking and his book-jacket photo at the library.
