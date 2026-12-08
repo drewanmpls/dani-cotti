@@ -93,3 +93,42 @@ The project manager updates this after every chapter. Writers and editors read i
 
 ## Daniele revision of Ch 1-3 (canon)
 Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1); Edina summers and "sabbatical" (Ch 1); Chloe's Danielle slip (Ch 1); Babs on Leo's last boyfriend (Ch 1); Leo from Superior, Twentieth Avenue West, Bulldogs (Ch 2); Vance's Danielle (Ch 3); Edina teachers' visors, parents declined the festival (Ch 3). CANON as of 2026-12-07 (Andrew confirmed: Daniele, a bisexual man; Leo openly gay; Claire Aldana is Book 3's wedding planner). In the entries above, "she/her" for Dani and "Ms. Conti" are superseded by this revision.
+
+## Book 1, Act 2 additions (Ch 4-6, Daniele canon)
+
+### Timeline
+| Ch | Day | Time | Event |
+| --- | --- | --- | --- |
+| 4 | Saturday | ~12:50 p.m. | Leo locks the front door; sorts the room (Edina teachers with Doris, Mayor by window, Marco and Theo on kitchen bench, Daniele at Table Seven, which wobbles). Wren Halloran arrives with the evidence kit. Chloe leaves her card (Leo refuses it) and sits with the Mayor. |
+| 4 | | Afternoon | Kitchen walk-through. Wren bags the pitcher, plate, Barolo bottle and glass pieces; Leo bags the T4: NO TRUFFLE ticket. Pitcher measured ("Wren measured it. I saw."). Kitchen empty during parade; back door unlocked in daytime; nobody heard the bell. Daniele lists visitors (Annika ~11:00, Mayor and Chloe Friday, delivery driver Friday, Babs, Chloe's restroom visit mid-parade). He tells Leo about the Friday fuel-dock fight (Leo writes "Olson") and Vance's cannoli remark. Mayor's salad dressing was house vinaigrette (made Thursday, masking tape on bottle neck, in walk-in). Leo wants Chloe's statement Monday morning. |
+| 4 | | 6:00 p.m. | BCA crime-scene team (Duluth) arrives. Restaurant sealed through the weekend. Daniele and Marco told not to leave the Cove; "the plate came off your station." Wren walks Daniele up the back stairs (they open into the kitchen) to pack. He goes to Babs and Roz's. |
+| 4 | | ~7:00 p.m. | Leo gets a preliminary call from the Duluth ME's office: aconite (not confirmed; days for the lab). No food or drink named. |
+| 5 | Sunday | Morning to ~2:00 p.m. | Fog, burning off by ten. Casseroles on the Kowalskis' step. 214 notifications; Claire texts at 11:48 p.m. Saturday ("Don't read the comments. Call me when you want to."), Daniele: "Too late. Thank you. Not yet." Harbor Street: Dottie crosses the street; Walt leaves smoked chub on the step; Marco and Annika on the curb. 11:00 Mayor's statement at the bandstand: "local business," food-service permit review "effective immediately." Sterling watches the restaurant. Chloe offers sympathy in 11 seconds. Daniele lists Hank, Mayor, Sterling on a receipt; asks Babs about Vance. |
+| 6 | Sunday | ~3:10 to ~5:00 p.m. | Purl & Page after closing. Babs tells Julian Väänänen's history; 1989 photo; Arvo and Hank; Roz corrects October '93 to '92; Vance never reviewed Nonna's Table; his things are still in the Inn suite; Doreen Prill owes Babs an afghan. |
+
+### New names and facts
+- **Wren Halloran:** late twenties, blond braid under her cap; "Uff da, Chief," "You bet"; cousin in Superior drives up for the focaccia; the department's other evidence kit is "in Two Harbors getting its tires rotated."
+- **Babs's first name is Betty** (Roz calls her that). Hank didn't take the boat out Sunday (first time since his knee). Babs's cousin **Lorraine** in Superior. Babs's part-time girl at the Purl & Page register on Sundays (unnamed). Babs has come through the restaurant's back door for tea since 1998. Babs has a bad hip.
+- **Marge** (Lutheran altar guild; the church "isn't taking sides until Leo does"); **Dottie** (churchgoer who crosses the street); **Walt** (bait shop; chub).
+- **The Lindqvists' mother** drives a Buick, comes from Two Harbors for Theo. Leo wants Theo back Monday with her.
+- **Podcast:** 111,000 subscribers; #JusticeForJulian trending in the Twin Cities. Duluth paper headline CHEF'S COLD DISH: CRITIC DIES AT TABLE FOUR; Duluth TV van on Harbor Street. 17 new one-star reviews (11 from people who never visited); all 40 festival bookings cancelled.
+- **Vance's truffle-oil column** ran in the weekend section four years ago.
+- **Julian Väänänen:** born "up the hill on Fourth," three streets from Purl & Page; mother "long gone." Bused tables at Nonna's Table three summers from 1989 (age 15). Photo from the Fourth of July festival 1989 in a Swedish Christmas cookie tin, Gina's gold-banded hand on his shoulder; back reads *J., the best hands I ever had in a kitchen.* Gina gave the tin to Babs to hold; Babs thinks it was meant for someone. Gina's rules: "Eat before you carry," "What's missing?" Babs learned Vance's identity by the podcast, the booking and his book-jacket photo at the library.
+- **Arvo Väänänen:** big hands, same green cap thirty years; crewed 11 years for Hank on the old *Lucky Strike*; drank at the Anchor, end of the bar by the pickled eggs. Left October 1992 (Roz: first gale second week of October; she was working out of Duluth); gone by Christmas with Julian (18) to Superior, then the Cities. Hank's current *Lucky Strike* is 31 years old.
+- **Vance's career:** Duluth paper first, then two Cities papers, then a glossy magazine; reviewed a Two Harbors diner and a Grand Marais smokehouse (nasty about the herring), never Nonna's Table. His sister lives in Arizona and hasn't been reached; belongings still in the Harbor Point Inn suite. **Doreen Prill** works the Inn front desk nights.
+- **Claire Aldana** lives in Northeast Minneapolis.
+- **Hank's mood:** began Tuesday, before Vance arrived (Daniele notes this in Ch 6).
+- **Festival 1989:** rained 3 or 4 days; fudge tent floated into the marina (Roz was in Milwaukee for the third day).
+- **Dani's honorific:** "Mr. Conti" in public from Leo and Chloe.
+
+### Clues and plants (Ch 4-6)
+| Clue | Planted | Pays off |
+| --- | --- | --- |
+| Kitchen empty during parade, back door unlocked, bell unheard | Ch 4 | Ch 15 |
+| T4 ticket bagged by Leo | Ch 4 | Ch 20 |
+| Chloe's parade restroom visit, one clause in a list | Ch 4 | Ch 15, 20 |
+| Mayor's dressing was the house vinaigrette | Ch 4 | Ch 15 |
+| Aconite, fast-acting, no source named | Ch 4 | Ch 12, 13 |
+| Mayor's permit review threat; Sterling watching the building | Ch 5 | Ch 14, 16 |
+| Vance never reviewed Nonna's Table; photo of Julian and Gina | Ch 6 | Ch 18, 19 |
+| Arvo left Hank in Oct 1992 | Ch 6 | Ch 11 |
