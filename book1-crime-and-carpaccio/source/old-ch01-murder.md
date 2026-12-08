@@ -2,7 +2,7 @@
 
 The first rule of surviving a July Saturday on Minnesota's North Shore was simple: always keep the front door propped open for the Lake Superior breeze.
 
-While Minneapolis sweltered under a ninety-degree heat advisory, Knife River Cove sat at a crisp, sun-drenched seventy-two. That was the whole reason half the Twin Cities had crawled up Highway 61 in bumper-to-bumper traffic for our annual Summer Harbor Festival. They came for the cool air, the smoked fish, the sailboat regatta, and the fudge. If they were lucky, they also came for lunch at Nonna's Table.
+While Minneapolis sweltered under a ninety-degree heat advisory, Sawtooth Cove sat at a crisp, sun-drenched seventy-two. That was the whole reason half the Twin Cities had crawled up Highway 61 in bumper-to-bumper traffic for our annual Summer Harbor Festival. They came for the cool air, the smoked fish, the sailboat regatta, and the fudge. If they were lucky, they also came for lunch at Nonna's Table.
 
 I wedged the old cast-iron doorstop (a squat little rooster my grandmother had bought at a church rummage sale in 1974) against the front door and took a breath of air that smelled like pine sap, cold water, and someone's kettle corn.
 
@@ -24,7 +24,7 @@ Aunt Gina's method. Aunt Gina's recipe. Aunt Gina's handwriting, faded brown ink
 
 Marco did not look comforted. Marco rarely looked comforted between eleven and two.
 
-Here's the thing nobody in Knife River Cove quite understood about my relationship with Julian Vance: two years ago, I was him. Or a softer, less cruel version of him. For six years I'd written restaurant reviews for a Minneapolis weekly, eating my way up and down Eat Street and across Northeast and into every overpriced small-plates place in the North Loop. I knew exactly what it was like to sit at a table and decide, over a single bite, whether someone's dream was worth a reader's sixty dollars.
+Here's the thing nobody in Sawtooth Cove quite understood about my relationship with Julian Vance: two years ago, I was him. Or a softer, less cruel version of him. For six years I'd written restaurant reviews for a Minneapolis weekly, eating my way up and down Eat Street and across Northeast and into every overpriced small-plates place in the North Loop. I knew exactly what it was like to sit at a table and decide, over a single bite, whether someone's dream was worth a reader's sixty dollars.
 
 The difference was that I'd always tried to be fair. Julian Vance tried to be quotable.
 
@@ -68,9 +68,9 @@ I busied myself with the bread so they could have their moment.
 
 * * *
 
-The Harbor Street parade started at eleven-thirty sharp, which in Knife River Cove means eleven-forty.
+The Harbor Street parade started at eleven-thirty sharp, which in Sawtooth Cove means eleven-forty.
 
-It is not, strictly speaking, a large parade. There's the Two Harbors High School marching band, a fire truck, the Cove Sons of Norway in their sweaters, a float from the bait shop shaped like a walleye, and at least three classic cars driven by men named Gary. But it passes directly in front of Nonna's Table, and tradition says that everyone stops what they're doing and goes out to the sidewalk to wave.
+It is not, strictly speaking, a large parade. There's the Cook County High School marching band, a fire truck, the Cove Sons of Norway in their sweaters, a float from the bait shop shaped like a walleye, and at least three classic cars driven by men named Gary. But it passes directly in front of Nonna's Table, and tradition says that everyone stops what they're doing and goes out to the sidewalk to wave.
 
 I had tried, my first summer, to keep cooking straight through it. My grandmother's ghost (metaphorically speaking) had made it clear that this was not acceptable. So at eleven-forty, I wiped my hands, untied my apron, pulled my Fair Isle cardigan on against the breeze off the water, and herded Marco, our two servers, and the dishwasher out the front door.
 
@@ -78,7 +78,7 @@ Harbor Street was packed. Families from the Cities in matching festival T-shirts
 
 "There she is." Babs Kowalski appeared at my elbow, as she always did, as if she'd been assembled out of thin air and lake fog. She was five foot nothing, wore her silver hair in a no-nonsense bob, and had a pair of reading glasses on a beaded chain that she used mostly for peering over. Her shop, Purl & Page, sat right next door: yarn in front, used books in back, and the best gossip on the North Shore at the register. "Her Honor approaches."
 
-Mayor Evelyn Thorne was riding on the back of a white convertible, waving with the precise rotating wrist of a woman who had practiced. She wore a cream blazer and enormous sunglasses, and the banner on the side of the car read **KNIFE RIVER COVE: THE NORTH SHORE'S NEXT GREAT ADDRESS.**
+Mayor Evelyn Thorne was riding on the back of a white convertible, waving with the precise rotating wrist of a woman who had practiced. She wore a cream blazer and enormous sunglasses, and the banner on the side of the car read **SAWTOOTH COVE: THE NORTH SHORE'S NEXT GREAT ADDRESS.**
 
 "Next great address," Babs muttered. "We're a fishing town, Evelyn. Our great address is the bait shop."
 
@@ -218,7 +218,7 @@ And outside, impossibly, the marching band still playing.
 
 The sirens came up Harbor Street four minutes later, threading through the parade crowd. Two paramedics hurried in with a stretcher. And behind them, ducking under the garlic braids in the doorway, came a man I'd never seen before.
 
-He was tall, somewhere in his late thirties, with thick dark hair going a little silver at the temples and the kind of jaw that belongs on a recruiting poster. He wore a navy uniform shirt with the Knife River Cove police patch on the shoulder, and he took in the room in one long, unhurried sweep: the overturned chair, the broken glass, the red wine spreading across the cloth, the man slumped over the plate.
+He was tall, somewhere in his late thirties, with thick dark hair going a little silver at the temples and the kind of jaw that belongs on a recruiting poster. He wore a navy uniform shirt with the Sawtooth Cove police patch on the shoulder, and he took in the room in one long, unhurried sweep: the overturned chair, the broken glass, the red wine spreading across the cloth, the man slumped over the plate.
 
 And then me, standing beside it all in my apron and cardigan, still holding the vegetable peeler I didn't remember picking up.
 

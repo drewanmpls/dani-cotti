@@ -163,3 +163,16 @@ Not fixed (need a PM or Andrew decision):
 - **Roz's corrections are piling up.** Across Ch 4 to 6 she corrects Babs on the call count, the rain, the ricotta, the boat's age and 1992, plus the crossword lines. The style guide says she "corrects one detail." Each one is funny, but the 1992 correction is the one with plot weight, and it lands harder if it's the only correction in Ch 6. Consider cutting "Thirty-one" or the rain exchange in a later pass (both are logged, so I left them).
 - **Leo and Wren in Ch 4:** Leo's "I've seen worse in a Duluth kitchen" now sits right after his most personal line ("somebody else"). It works, but if you want the "somebody else" line to be the last thing he says to Dani that night, move the Duluth line earlier, to when he first sorts the room.
 - **Log additions from this pass:** two BCA interviewers; Dani's pocketed cardigan is in the sealed apartment; Babs went to the library Friday before the fish fry; Babs sits on the stool behind the register only for long stories (bad hip); the Contessa lives on Purl & Page's back counter (Ch 5's "Roz hid it" is gone); Theo says Marco "apologized to a seagull"; Wren was outside the kitchen door during Leo's "That'd be a lie" speech.
+
+## 2026-12-08: Craft pass, Chapters 1 to 6 (Opus)
+
+Answering an outside critique of the Ch 1-6 draft. Wording and structure only; no plot, clue or timeline changes (see the continuity log's "Craft pass" section for the few small facts that moved).
+
+- Cut most wry tags of the "which is different" / "That's a different sentence" kind, and most [adjective + everyday object] similes (heron, golden retriever, church basement, postage stamp, cat at a bird feeder, bollard, paperweights, jeweler, cold plate nobody's cleared). A handful survive where they do real work.
+- Parentheticals cut from about 25 across the six chapters to 2. This flexes the voice guide's "a few per chapter" on purpose; add them back by hand where Andrew wants them.
+- Scene and chapter exits varied: several end mid-action or on dialogue (Ch 1 Theo and the onions; Ch 2 Dani behind the piling; Ch 4 "Tomorrow. Walk."; Ch 6 the oven), and the closing aphorisms are gone.
+- Regional references thinned and made incidental (dropped the Packers jersey, Nicollet/Northeast taprooms, Plymouth, Maple Grove, "Minnesota nice" aphorism, Reagan-era gauge, Lutheran-uncle simile, "every Minnesota family owns three cookie tins").
+- Quirks less announced: "Babs is everywhere," "For Roz that's a speech," "For Marco, that is a medical event" are gone. Roz keeps the 1992 correction (a clue) and a couple of others.
+- Rhythm varies by chapter: Ch 4 is plainer and procedural, Ch 5 runs to longer paragraphs with a digression about the old newsroom, Ch 6 is talkier.
+- Clue framing loosened: the bent bracket is one item in a repair list; the wristbands get no commentary; Chloe's sleeves are noticed in passing.
+- Word count about 17,700 (was about 18,600).

@@ -3,7 +3,7 @@
 *Copied from Andrew's Claude Doc "Everett Allen Fiction Voice Guide" (https://claude.ai/artifact/7zZNSHKGy9WSMg94KXqYgr), 2026-12-07. If the doc changes, re-copy it here.*
 
 ## Purpose
-This guide turns Andrew's personal writing voice into working rules for Everett Allen fiction, starting with the Dani Conti cozy mysteries set in Knife River Cove. Use it when drafting or revising any chapter, alongside the series bible.
+This guide turns Andrew's personal writing voice into working rules for Everett Allen fiction, starting with the Dani Conti cozy mysteries set in Sawtooth Cove. Use it when drafting or revising any chapter, alongside the series bible.
 
 When this guide and the series bible disagree on story facts (who, what, when), the bible wins. On how a sentence should sound, this guide wins.
 
@@ -41,7 +41,7 @@ The test for any line: would Andrew say it out loud to a friend, or does it soun
 ## Setting and specific detail
 - **Specific over general.** Names, places, brands, prices, the exact tool or the exact dish. This is where Andrew's writing comes alive, and it does the same work in fiction.
 - **One telling detail beats three adjectives.** "The bell over the door had been broken since spring" says more than "a cozy, charming, old-fashioned shop."
-- **Make Knife River Cove feel lived in.** Lake Superior weather, North Shore habits, who runs which shop, what everyone complains about. Readers should be able to picture the town without a map.
+- **Make Sawtooth Cove feel lived in.** Lake Superior weather, North Shore habits, who runs which shop, what everyone complains about. Readers should be able to picture the town without a map.
 - **Be concrete about food.** With a title like *Crime & Carpaccio*, the cooking scenes should taste real: ingredients, technique, what goes wrong.
 - **Get the practical stuff right.** Andrew notices how things actually work. If Dani fixes, cooks or figures out something, the steps should hold up.
 
