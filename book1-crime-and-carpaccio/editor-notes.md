@@ -176,3 +176,62 @@ Answering an outside critique of the Ch 1-6 draft. Wording and structure only; n
 - Rhythm varies by chapter: Ch 4 is plainer and procedural, Ch 5 runs to longer paragraphs with a digression about the old newsroom, Ch 6 is talkier.
 - Clue framing loosened: the bent bracket is one item in a repair list; the wristbands get no commentary; Chloe's sleeves are noticed in passing.
 - Word count about 17,700 (was about 18,600).
+
+## 2026-12-08: Line edit, Chapters 7 to 9
+
+Edited in place: `chapters/ch07.md`, `ch08.md`, `ch09.md`. Checked against the voice guide's revision checklist and AI-tells list, the style guide, the continuity log (including "Revised Ch 7 to 24"), the outline's rhythm rules, beats/ch07-09.md, and Ch 3 to 6 as they stand. Plot, beats, clues and hooks unchanged.
+
+### Word counts (hand estimates; no counting tool was available in this session, so treat these as plus or minus 100)
+- Ch 7: about 2,650 (was about 2,700). Target 2,200 to 3,000.
+- Ch 8: about 2,650 (was about 2,750). Target 2,200 to 2,900.
+- Ch 9: about 3,450 (was about 4,200). Target 3,000 to 3,600. Please run a real count before the commit.
+
+### What I cut or changed
+- **Ch 9 cuts (about 700 words):** inspector scene (umbrella simile, the double smudge sentence, the hand-sink beat, the "nice voice" simile, the re-read of the thermometer, Marco's oven talk compressed; the parking ramp stray kept); the Wren/sign scene (gull sentence, a "where it was Friday" line that contradicted Ch 2 and 4); the town-name story (about 40 percent shorter; kept 1902, eleven years, the cow, the Grand Marais mail, the surveyor, the ridge both families could see, Roz's May 1913 correction, Wren's "I like that"); the onion argument (kept root-on method, Nonna's way, the quarter in the stockpot, twenty minutes, neither wrong); dinner (Doris's plane simile, "ninety-five miles," the chipped-rim plate). Theo's three moments and Wren's two lines are untouched apart from cutting "as if nothing had happened, because nothing had" after Ms. Okafor's "Fine coat" and one duplicate "That was all."
+- **Similes and tags Andrew flagged, all gone:** "root canal" (Ch 7), "dog looks at a screen door" (Ch 7), "tablecloth that had given up" (Ch 7), "as though it were a horse" (Ch 7), "as though she'd been practicing the sentence" (Ch 9), "which was about as far as I'd gotten" (Ch 9). Also cut: the dog-bites simile, "staring at the water like it owed them an explanation," storefronts "left on for someone," "like working next to a kettle," "like a man ringing a very small doorbell," "a man in a mug shot," "the way you can see a soup is wrong," "as if they might be counted," "which was the truth," "It's a thing about Doreen Prill, that you can watch her decide" (announced quirk), and "I'd never in my life been so glad to have a plain reason to move on" (summing-up line).
+- **Kept on purpose:** "carried the pan flat in front of me like a tray" and the boy "holding a tray out in front of him as if he'd been told to guard it" (Ch 7). They call back the Ch 6 photograph and do real work.
+- **Parentheticals:** Ch 7 none, Ch 8 none, Ch 9 one ("Theo's bird, mostly"). No em dashes. Daniele is never "she."
+- **Echoes removed:** Doreen's "Oh, that's a bread" now "Oh. Rosemary." (Roz keeps "That's a bread"); "bounce a quarter" now "drum-tight" (the quarter is already in the focaccia line); Doreen's "thirty-one years" now "twenty-six" (31 is already Hank's boat and Vance's note); the deck oven now runs "hot at the back" (Babs's oven runs hot on the left); Ch 8's "I spent six years in a job where" (repeated Ch 5's phrasing) reworded; Marco's "that pink stuff" now "that minty rinse" (pink was also the church soap, which read as a false clue about Dale).
+- **Ch 9 bridge for Leo:** added one line after Wren's "Leo's got the morning booked": *His text from last night was still sitting unread on my phone. I didn't ask what the morning was booked with.* See continuity below.
+- **Ch 8 ending:** "walked the rest of the way home" is now "back to Babs and Roz's."
+
+### Continuity problems found
+Fixed on the page:
+1. **Gloves (Ch 7 to 8):** Ch 7 had Daniele peel off the gloves and bin them; Ch 8 opens "I had the gloves on yet" and later loses one in the petunias. Cut the peeling in Ch 7; he keeps them on.
+2. **The safe (Ch 7 vs 8):** Ch 7 put it behind "a steel door with a dial" by the time clock; Ch 8 has it in a closet under lost umbrellas, opened with a key. Ch 7 now shows "a closet door with a brass lock" beside the time clock.
+3. **Distance to the restaurant:** Ch 7 says Nonna's Table is three blocks from the Inn; Ch 8 said "a block and a half." Ch 8 now says "three blocks down the hill."
+4. **Socks (Ch 7):** "no socks anywhere" in the closet, then six pairs of socks in the packing list. Cut the first.
+5. **Suitcases (Ch 7):** the packing has one suitcase and a lamp carton, but the stairs had "the second suitcase." Now "the suitcase." The cart/hand truck tangle is now a hand truck throughout.
+6. **Sign on the door (Ch 7):** "the city's yellow one" implied a city closure notice, which Ch 9 contradicts (the city never held the license). Now "the tape across the door," matching Ch 5.
+7. **The cardigan (Ch 7):** "where I'd hung it that morning"; he wore it out Sunday morning (Ch 5). Now "that afternoon."
+8. **Kirsten (Ch 7 vs Ch 6):** Doreen said the sister called "Sunday afternoon at two," but in Ch 6 (3:10 to 5:00) Babs says she isn't picking up. Doreen now says "this afternoon, around five."
+9. **Fenwick (Ch 7):** a night manager going home "at four"; now "at seven."
+10. **Handwriting (Ch 8):** "handwriting I had now seen on a guidebook and a hotel notepad," but he hasn't seen the notepad yet (it's in the envelope) and the guidebook only has underlining. Cut; the LLC margin note is now "a small neat hand."
+11. **Leo and the suite (Ch 8):** "He hadn't known there was a suite worth being in" contradicted Ch 6 (Leo has been in). Now "anything left at the Inn worth finding." Also "the state's own evidence" is now "paper the state had never seen."
+12. **Who said 1992 (Ch 8):** "I'd heard Babs say October of 'ninety-two and Roz say it was the ice." In Ch 6 Babs said 'ninety-three and Roz corrected it. Now Roz says it.
+13. **Gerald (Ch 8):** the moose's lanyard and name tag were described again as if new. Now just "under Gerald." Gerald is consistent in both chapters.
+14. **Town story (Ch 9):** Roz corrects "the fall," but Babs never said fall. Babs now says "So one fall the county sends a surveyor up."
+15. **Soap color (Ch 9):** Roz's bucket is pink; the kitchen scrub was "the same gray soap." Now pink.
+16. **House vinaigrette (Ch 9):** the inspector looked at "the red wine vinaigrette"; the log and Ch 4 call it the house vinaigrette. Changed.
+17. **Raffle ticket year (Ch 9):** draft said 1991 (also Nonna's sign year); beat sheet says 1994. Now 1994. Ch 1 gives no year.
+
+Checked and consistent: Kyle took the envelope Friday afternoon, Doreen learned Sunday morning (Ch 7 "this morning," Ch 8 "He came in for the early shift"). Daniele does not recognize Birchbark Communications or the contact name. Doreen tells Leo on the phone that Dani was there. Daniele sleeps at Babs and Roz's (Ch 7 opens there; Ch 8 ends walking back there). "The girl from the Mayor's office" stays unnamed and gets no reaction. The cannoli card is fifth of six. No flash drive or lighthouse in Ch 8; no heart pills or Leo's slip in Ch 9; nobody links the missing oil to the poison.
+
+Not fixed on the page (for the PM and the log):
+- **New detail to log:** Ch 8's LLC margin note, *ET. Trust is hers. Sister trustee, so it doesn't show.* The Mayor has a sister who is trustee of the family trust that is the LLC's member. Kept. Note there are now three sisters in two chapters (Kirsten, Doreen's two sisters in Silver Bay and Hovland, the Mayor's trustee sister); readers may blur them.
+- **Other new minor facts to log:** Doreen is from Grand Marais (beat only, not on the page), has worked at the Inn twenty-six years, has sisters in Silver Bay and Hovland; Kyle the day clerk, 19, Lutsen; Mr. Fenwick; Suite 3 on the third floor, lake side; Room 9's "lady in the green dress"; Kirsten in Scottsdale, arriving Friday; Vance's to-do list "dry cleaner. call Kirsten. lemon."; Helsinki sauna receipt for two; Duluth steakhouse pan, 2011; the side-porch screen door sticks; the back path between two spruces; one glove left in the petunia planter (Leo or Doreen could find it); Ms. Okafor; the deck oven is a 1962, door rebuilt by a Duluth man in 1998, runs hot at the back; the oven at Babs and Roz's runs hot on the left; the Wisconsin chicken; the green cloth-bound transcription notebook from a Grand Marais stationery shop; the raffle ticket is 1994; the hole is at the cardigan's left elbow; Roz's USCG sweater; town history (Haugens and Sundbergs, 1902, plat filed May 1913).
+- **Leo's unread text:** Ch 8 ends with Leo's reply unread; Ch 9 now says it's still unread Monday morning, and Leo is "booked" all morning (which fits Chloe's Monday-morning statement from Ch 4). Ch 10 or 12 needs to have Daniele read it, and Leo will know from Doreen that he was in the suite. Leo's "he's sorry" through Wren reads a little warm for a man who learned that last night; the next Leo scene should show he knows.
+- **Where Daniele sleeps Monday night:** Ch 9 ends at 11:30 in the reopened kitchen. The apartment is no longer sealed; Ch 10 should say whether he goes upstairs or back to the Kowalskis'.
+- **Beat-sheet wording:** beats/ch09 says the cannoli card is "the fifth of six, between the anchovy raffle ticket and the pie-crust card," which can't both be true with that list order. The chapter follows "fifth of six."
+
+### Fair play
+- **Cannoli card:** I cut "in a hand I'd never seen in that binder." It spotlit the card, and it made Daniele's not wondering about it hard to believe. The clue still holds for a careful reader: Ch 1 says every sleeve card is in Gina's "slanting, impatient hand," Ch 6 gives her slanted *t*, and the Ch 9 card is "a small square script, all corners, signed *J.*" The Ch 6 photo's *J.* is the reader's other link. If the PM wants it a notch more visible, restore "a card I didn't remember."
+- **Birchbark to Chloe:** nothing on the page yet ties Birchbark Communications to Chloe (her firm is unnamed in Ch 1 to 9). Per the outline, the Ch 14 press kit has to name it before Ch 20, or the Ch 20 payoff isn't fair.
+- **Draw sheets:** I cut "no initials, no signature line"; pointing at what's missing was itself a pointer. Who fills them in still rests on Ch 1 (Chloe handles every page of the grant paperwork).
+- **Heart pills:** "something-olol or something-arone" is fair and well hidden.
+- **Too obvious?** Nothing gives the game away. The strongest pointer is Chloe's signature on the Mayor's letter in Ch 9; it is now the opening clause of the paragraph rather than its last line, so it reads as routine.
+
+### Story-level suggestions for the PM (suggestions only, not edited)
+- **Ch 7 crossword:** Roz's "Seven letters, 'Not on your life'" (Ch 7) makes three seven-letter clues in five chapters. That's fine as a running gag, but Ch 13 and 19 might vary the length so it doesn't look mechanical.
+- **Hank's page:** Ch 8 now has Daniele recognize A.V. as Arvo ("I knew who A.V. was"). That's natural after Ch 6 and stays short of saying smuggling, but Ch 11 should not stage it as a fresh discovery.
+- **The lighthouse in Ch 7:** it shows up twice (the Eden Prairie brochure and the dusk view). I cut "I didn't look at it long," which pointed at it. Keep it to those two incidental mentions until Ch 19.
