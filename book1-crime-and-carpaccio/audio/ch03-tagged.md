@@ -34,7 +34,7 @@ The bell on the back door went. Marco straightened up so fast he nearly put a ho
 
 [flustered] "I've got those. I've got. Here." Marco took the jars off her one at a time, very carefully. "The lupine looks great," he said, and then, hearing himself, "Again. It looks great again."
 
-Annika smiled at him and went back out the way she came. Marco stood holding a mason jar in each hand, and I found something to do with the bread.
+Annika smiled at him. Then she nudged a white bucket of spare lupine through the swinging doors with her foot and under the marble side station. "Spares, in case anything droops. I'll get the bucket later." She went back out the way she came. Marco stood holding a mason jar in each hand, and I found something to do with the bread.
 
 * * *
 

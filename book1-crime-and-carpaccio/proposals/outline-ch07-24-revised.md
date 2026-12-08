@@ -1,6 +1,6 @@
 # PROPOSAL: Revised outline, Book 1 Ch 7 to 24
 
-**Status: proposal only, not canon.** Written 2026-12-08 for Andrew's approval. The canon outline is still `../outline.md`; nothing here changes the bible, the log or any chapter until Andrew says yes.
+**Status: proposal only, not canon,** except where marked canon below. **Update 2026-12-08:** the bucket clue (questions 7 and 9b) is now canon (Andrew said yes): Ch 3, outline and log. Question 9a was settled separately by the Ch 3 death rework (commit 3a445de). Written 2026-12-08 for Andrew's approval. The canon outline is still `../outline.md`; nothing here changes the bible, the log or any chapter until Andrew says yes.
 
 **Built on:** the continuity log as of 2026-12-08, the T4 cruet method, Vance's heart condition, the two-families town-name story, and Andrew's kitchen-suspects pick as written into the outline and log today (commit af47b1b): Annika in the back door at about 11:45 with a bud vase of blue delphinium, the Mayor down the hall at about 12:35, Sterling out of the kitchen with "never left the tent" kept in Ch 16.
 
