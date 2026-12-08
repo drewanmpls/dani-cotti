@@ -98,6 +98,33 @@
 
 ---
 
+## Part 2b: Messier rhythm (Andrew's rules for Ch 7 onward, 2026-12-08)
+Andrew's notes from the Gemini and Grammarly critique: beats and clue drops were too even and tidy, scenes ended on aphorisms, and Ch 7 onward should vary shape, let some beats run lopsided, and add red herrings and stray talk. Here is how the outline above builds that in. Beat sheets should keep it; a chapter-writer will smooth it out unless the beat sheet says not to.
+
+**Uneven chapters on purpose.**
+- Long and crowded: Ch 9 (inspector, sign, town-name story, thin dinner, the notebook, the missing bottle), Ch 13 (Annika, Marco, the lab, the bucket grumble all tangled together) and Ch 19 (Babs at length; she gets the story slightly wrong and Roz corrects one detail). About 3,300 to 3,500 words.
+- Short and plain: Ch 10 (procedural, about 1,800), Ch 17 (the break-in and Wren's report, about 1,900), Ch 21 (the climb, no banter).
+- Ch 15 gets interrupted: Dani starts the butcher-paper timeline, then a walk-in compressor dies and Theo and Marco need him, and he finishes the timeline at midnight half-sure of it.
+
+**Clue drops buried, not spotlit.**
+- Ch 9: the stranger's cannoli card is one item in a list of six cards Dani copies, between the anchovy raffle ticket and a pie crust card with a coffee ring.
+- Ch 13: the bucket remark and the empty-restroom remark come up in the middle of Marco's panic and get talked over.
+- Ch 14: Babs's binder line is one of several things she says to the Duluth reporter, most of them about the 1989 rain.
+- Move the wristband color from Ch 20 to Ch 18 (Wren mentions in passing that the scrap is "the gold kind, like the staff wore"), so Ch 20 isn't a list.
+
+**More red herrings (all small, all cleared).**
+- **The Friday produce driver** (Ch 4 list: "I'd have to find the slip"). Ch 10: Dani finds the slip, a substitute driver he's never seen. Ch 11 or 12: Wren tracks him down; he was in Grand Marais all Saturday with a flat. Dead end that costs Dani half a day.
+- **A podcast fan** who drives up from the Cities, says he's Vance's producer and asks for "Julian's last meal" at Monday's dinner (Ch 9). Dani suspects him through Ch 10. Ch 12: Leo says the real producer is in Brooklyn and this guy has done it at two other crime scenes. Funny and useless.
+- **Dani gets it wrong out loud.** Ch 16 or the end of Ch 15: Dani tells Leo the Mayor did it. Leo, flat: the BCA already checked her garden bed, and the gaps are from a deer. It costs Dani with Leo for a couple of chapters, which gives the slow burn a setback. (Check against canon's "fresh gaps" hook in Ch 13: the gaps can still be real, just not proof.)
+
+**Stray talk that goes nowhere, one or two a chapter.**
+- Babs and Roz fighting over a crossword clue that runs through Ch 9, 13 and 19 and is never solved on the page.
+- Leo's meatball verdict, deferred three times (Ch 12, Ch 16, Ch 22) before Ch 24.
+- Wren's cousin in Superior and the focaccia, Walt's chub, WalleyeDad posting again, Theo's opinion of Marco's knife work.
+- Dottie crossing the street, then crossing back in Ch 23.
+
+**Endings on action, not on a line.** The hooks in the table are written as something done or found. Keep them that way in the beat sheets.
+
 ## Part 3: Page changes this proposal needs in Ch 1 to 6
 All small; none changes a clue already planted.
 1. **Ch 3:** Annika sets a bucket of spare lupine by the side station at 11:00 ("I'll grab it later"). One line. This is the only plant this proposal adds beyond the ones canon already lists for Ch 3 (the bud vase on Table Four, the Mayor's 12:35 walk, Vance's heart pill).
