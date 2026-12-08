@@ -170,3 +170,7 @@ Prose-only revision answering an outside critique (stock similes, "that's a diff
 - **Ch 5:** Dani's old Strib editor took a buyout before his layoff and lives in Albuquerque; a commenter called WalleyeDad. Lighthouse jigsaw in the Kowalskis' spare room. Dottie's funeral lemon bar was from a magazine. Roz stays home during the Harbor Street walk. Dani writes Marco on the suspect receipt and crosses him out. The Plymouth/Maple Grove place names are gone.
 - **Ch 6:** The cookie tin is described as a faded Christmas tin with sleighs and a red horse (still Swedish in spirit; not named). The radio reads the marine forecast. The chapter now ends with Dani asking how hot Babs's oven gets ("I'm going to need to bake something"), which leads into Ch 7's focaccia cover. Doreen Prill and the afghan are unchanged.
 - **Cover file:** `bible/covers/book1-crime-and-carpaccio.jpg` spells the title "CARPACCHIO". The EPUBs use the corrected cover from the earlier EPUB build.
+
+### Canon detail: Nonna's cardigan (Andrew, 2026-12-08)
+- Daniele's Fair Isle cardigan (hole starting at one elbow) was Nonna's. He wears it because it reminds him of her. Show it quietly: a touch of the sleeve, someone else noticing, never explained in a speech. Ch 1-6 already mention the cardigan; do not retcon those lines, let later chapters carry the meaning. (He packed it in Ch 4 and wears it on the page in Ch 5.)
+
