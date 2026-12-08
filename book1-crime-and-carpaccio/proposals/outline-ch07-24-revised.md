@@ -115,7 +115,7 @@ Andrew's notes from the Gemini and Grammarly critique: beats and clue drops were
 **More red herrings (all small, all cleared).**
 - **The Friday produce driver** (Ch 4 list: "I'd have to find the slip"). Ch 10: Dani finds the slip, a substitute driver he's never seen. Ch 11 or 12: Wren tracks him down; he was in Grand Marais all Saturday with a flat. Dead end that costs Dani half a day.
 - **A podcast fan** who drives up from the Cities, says he's Vance's producer and asks for "Julian's last meal" at Monday's dinner (Ch 9). Dani suspects him through Ch 10. Ch 12: Leo says the real producer is in Brooklyn and this guy has done it at two other crime scenes. Funny and useless.
-- **Dani gets it wrong out loud.** Ch 16 or the end of Ch 15: Dani tells Leo the Mayor did it. Leo, flat: the BCA already checked her garden bed, and the gaps are from a deer. It costs Dani with Leo for a couple of chapters, which gives the slow burn a setback. (Check against canon's "fresh gaps" hook in Ch 13: the gaps can still be real, just not proof.)
+- **Dani gets it wrong out loud.** Ch 16 or the end of Ch 15: Dani tells Leo the Mayor did it. Leo, flat: the gaps in her monkshood bed are real, but forty people went through that garden for the festival brunch, and her own staff are in and out of the house every day. A hole in the dirt isn't proof. It costs Dani with Leo for a couple of chapters, which gives the slow burn a setback, and it quietly sets up Ch 20: Chloe is one of the staff in and out of that house.
 
 **Stray talk that goes nowhere, one or two a chapter.**
 - Babs and Roz fighting over a crossword clue that runs through Ch 9, 13 and 19 and is never solved on the page.
