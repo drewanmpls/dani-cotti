@@ -132,3 +132,16 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 | Mayor's permit review threat; Sterling watching the building | Ch 5 | Ch 14, 16 |
 | Vance never reviewed Nonna's Table; photo of Julian and Gina | Ch 6 | Ch 18, 19 |
 | Arvo left Hank in Oct 1992 | Ch 6 | Ch 11 |
+
+### Line-edit changes and additions (Ch 4-6, 2026-12-08)
+- Ch 4: Leo asks "You didn't think to call it in?" about the fuel-dock fight (he hadn't seen Daniele since). Wren measures the pitcher first, then covers and boxes it. Only Chloe walked the kitchen Friday (fire marshal's checklist). Chloe's statement: Leo asks for tomorrow, Chloe says the Mayor has Sunday events, "Monday, then. Morning." The Lindqvists' mother waits out back at 6 p.m. Wren was right outside the kitchen door during Leo's "That'd be a lie" speech. Chloe shows no reaction to the delay (the line editor cut four lines that pointed at her).
+- Ch 5: the pocketed cardigan hangs in the sealed apartment; Babs says "The Contessa" (it sits on the back counter at Purl & Page). Daniele was interviewed by two state investigators (a woman and a man), three times since Saturday.
+- Ch 6: Babs went to the library before Friday's fish fry to check Vance's book-jacket photo. Babs sits on the stool behind the register only for a long story (bad hip). Roz was in Milwaukee for the third day of the 1989 rain. Babs guessed about Hank's mood: "Maybe somebody phoned. Maybe somebody sent a letter." Ch 11 must answer this.
+
+### Open questions added by the Ch 4-6 edit
+- **When Aunt Gina died:** Ch 6 implies about 1992 or 1993 (Daniele knew her only by her handwriting). Proposed: Gina died in 1993; confirm with Andrew.
+- **Present year:** the 1989 and 1992 dates imply roughly 2026; "thirty years" figures (Vance's career, Gina's recipe) depend on it.
+- **Daniele's church:** Ch 5 has a fellow parishioner, Dottie, and the family has a rosary and a ceramic saint, so Catholic; the Lutheran altar guild only sends banana bread. Confirm.
+- **The Mayor's opportunity** near the side station is still unplanted (needed before Ch 15).
+- **Monkshood source** (Ch 13) and the **Chloe/Vance link** (PR client, grant paperwork) are still to be shown before the reveal.
+
