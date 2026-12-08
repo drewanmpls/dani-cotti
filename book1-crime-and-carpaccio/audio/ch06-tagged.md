@@ -6,13 +6,13 @@ The first shot came out of the Contessa at ten past three, a thin dark thread wi
 
 "It looked fine."
 
-[sharp, folksy] "It looked *fine*. I don't serve fine." She knocked the puck out of the portafilter, thumped it into the bin and started over.
+"It looked *fine*. I don't serve fine." She knocked the puck out of the portafilter, thumped it into the bin and started over.
 
-Purl & Page was closed for the day, the sign turned, the blinds half down against the glare off Harbor Street. The Contessa lived on the back counter between the register and the cat-themed bookmarks: a dented chrome Gaggia from 1983 with a pressure gauge that had not told the truth since the Reagan administration. Babs had bought it off a Duluth restaurant going out of business and had coaxed it along ever since, the way you handle an old dog or a Lutheran uncle. A radio on the shelf played something with an accordion in it, just loud enough to hear. Skeins of wool leaned in their cubbies. Past the front window, the lake went on being enormous.
+Purl & Page was closed for the day, the sign turned, the blinds half down against the glare off Harbor Street. The Contessa lived on the back counter between the register and the cat-themed bookmarks: a dented chrome Gaggia from 1983 with a pressure gauge that had not told the truth since the Reagan administration. Babs had bought it off a Duluth restaurant going out of business and had coaxed it along ever since, the way you handle an old dog or a Lutheran uncle. A radio on the shelf was playing something with an accordion in it, just loud enough to hear. Past the front window the lake went on being enormous.
 
 Roz sat in the window seat with her boots up on a cushion and the Sunday crossword folded to a quarter, a pencil behind her ear and another in her hand. She had not looked up when I came in. She had lifted two fingers off the newspaper, which in Roz is a full greeting.
 
-[sharp, folksy] "Sit," said Babs. "You look like a man who's been interviewed."
+"Sit," said Babs. "You look like a man who's been interviewed."
 
 "Three times since yesterday. Leo, then a very polite woman from the state, then a very polite man from the state." I sat on the footstool by the sock yarn. "The state ones asked me what was on the plate. I told them. They wrote it down. Then they asked me again, in a different order."
 
@@ -34,7 +34,7 @@ Babs didn't say anything. She took off her glasses, let them drop to the end of 
 
 * * *
 
-[sharp, folksy] "His name was Julian Väänänen," said Babs. "Vance came later. Vance is what you call yourself when you get to the Cities and find out nobody can spell the first one."
+"His name was Julian Väänänen," said Babs. "Vance came later. Vance is what you call yourself when you get to the Cities and find out nobody can spell the first one."
 
 [deadpan] "Six dots," said Roz, to the crossword. "Not sorry about one of them."
 
@@ -42,9 +42,9 @@ Babs didn't say anything. She took off her glasses, let them drop to the end of 
 
 [flat] "Three days," said Roz.
 
-[sharp, folksy] "It rained four. You were in Milwaukee."
+"It rained four. You were in Milwaukee."
 
-[dry, unhurried] "I was in Milwaukee for the *third*."
+"I was in Milwaukee for the *third*."
 
 "Fine. It rained four days where I was." Babs turned back to me. "That kid carried plates through that dining room for three summers and never dropped one. Skinny. Ears. Didn't say much, which, I'll tell you, is not how I remember him in print."
 
@@ -74,7 +74,7 @@ She got up, went behind the counter and bent down out of sight. I heard a drawer
 
 It was a color photograph gone soft at the edges, the reds turned orange the way they do. A narrow boy in a white apron too big for him, standing at a steel prep table, holding a tray of cannoli in front of him as though he'd been told to guard it. His hair was dark and wet-combed. His ears were, in fact, a feature. He was not smiling for the camera. He was trying not to smile, which is different.
 
-On his shoulder, coming in from the left edge of the frame and cut off at the wrist, was a woman's hand. Square knuckles. A thin gold band. A smear of something pale across the back of the thumb that I decided, without any evidence, was flour.
+On his shoulder, coming in from the left edge of the frame and cut off at the wrist, was a woman's hand. Square knuckles and a thin gold band. Across the back of the thumb was a pale smear that I decided, on no evidence at all, was flour.
 
 "Turn it over," Babs said.
 
@@ -82,33 +82,33 @@ On the back, in blue ballpoint, in handwriting I knew from forty recipe cards in
 
 I read it twice. The second time I read it the way you read a note someone has left on your own refrigerator.
 
-I had only ever known Aunt Gina by her handwriting. That is not a figure of speech. I knew her as a slant to the *t*, a habit of underlining one word per card, a voice that said *walk away* and *dimple it like you mean it* and *lemon goes sad.* I had never found a photograph of her in the apartment. I had come north with a binder and a firm sense that she would have taken the spoon out of my hand. I had not known she could put a hand on a boy's shoulder.
+I had only ever known Aunt Gina by her handwriting, and I mean that literally. She was a slant to the *t* and one underlined word per card. She was a voice that said *walk away* and *lemon goes sad.* There wasn't a single photograph of her in the apartment. I'd come north with her binder and a strong feeling she'd have taken the spoon out of my hand, and it had never occurred to me she could put a hand on a boy's shoulder.
 
 [softly] "She fed him," said Babs. "Nearly every night he worked. Julian never seemed to have supper at home. Arvo was out on the boat or at the Anchor, and the mother was long gone. Gina wouldn't make a thing of it. She'd just put a bowl down at the end of the prep table and say, *Eat before you carry.* She taught that boy to taste. Not to cook, particularly. To taste. She'd put a spoon in front of him and say, *What's missing?* and wait."
 
-[dry, unhurried] "He licked the ricotta bowl clean," said Roz, from the window seat. "Lemon zest and all. Summer of eighty-nine. I saw it."
+"He licked the ricotta bowl clean," said Roz, from the window seat. "Lemon zest and all. Summer of eighty-nine. I saw it."
 
 "You did not see it, you were in Milwaukee."
 
 "Before Milwaukee."
 
-I sat holding the photograph. I had read Julian Vance for years, on a Lake Street patio on Sunday mornings with a sweating glass of iced coffee and the paper folded to his column, and I had admired the way he could kill a restaurant in a single paragraph and make the corpse look like it had asked for it. I had hated him a little and read him anyway, which is what a column is for. I had felt the honest envy of a man who wrote for a weekly and wished he could be that cruel and that clean.
+I sat holding the photograph. For years I'd read Julian Vance on a Lake Street patio on Sunday mornings, with a sweating glass of iced coffee and the paper folded to his column. He could kill a restaurant in one paragraph and make the corpse look like it had asked for it. I hated him a little and read him anyway, which is what a column is for. I'll admit there was envy in it, too. I worked the same beat, and some weeks I wished I could be that cruel and that clean.
 
 And he had been this boy. Taught to taste by the woman whose binder I used every day. He knew about the lemon zest in the ricotta because he had stood there while it went in.
 
-He had walked into my restaurant, ordered a Barolo, and not said a word about any of it.
+He'd walked into my restaurant and ordered a Barolo and never said a word.
 
 [quietly] "He bought a reservation," I said. "In his own name."
 
 [dry] "Nobody ever said the man wasn't brave," said Babs. "Just that he was a pill."
 
-I did not want to feel sorry for him. I tried not to, the way you try on a coat you have already decided not to buy, and it didn't take. I put the photograph face up on the counter and drank the rest of the espresso, which had gone cold and tasted of nothing.
+I did not want to feel sorry for him. That didn't seem to matter. I put the photograph face up on the counter and drank the rest of the espresso, which had gone cold and tasted like nothing.
 
 * * *
 
 "What about his father?" I said. "You said Arvo crewed."
 
-[sharp, folksy] "For Hank Olson," said Babs. "Eleven years, on the old *Lucky Strike*, before Hank had the new one. Well. The *newer* one. She's still thirty years old."
+"For Hank Olson," said Babs. "Eleven years, on the old *Lucky Strike*, before Hank had the new one. Well. The *newer* one. She's still thirty years old."
 
 "Thirty-one," said Roz.
 
@@ -118,7 +118,7 @@ I did not want to feel sorry for him. I tried not to, the way you try on a coat 
 
 Babs turned around. "What?"
 
-[dry, unhurried] "October of 'ninety-two. Not 'ninety-three." Roz had not looked up from the paper. She made a small mark with the pencil. "The lake was early that year. First gale came the second week of October, and Arvo's name wasn't on the crew list the day after. I was working out of Duluth. We watched the ore boats come in under the Lift Bridge with ice on the rails. Nineteen ninety-two."
+"October of 'ninety-two. Not 'ninety-three." Roz had not looked up from the paper. She made a small mark with the pencil. "The lake was early that year. First gale came the second week of October, and Arvo's name wasn't on the crew list the day after. I was working out of Duluth. We watched the ore boats come in under the Lift Bridge with ice on the rails. Nineteen ninety-two."
 
 "You remember the ore boats and not the rain."
 
@@ -166,7 +166,7 @@ It came to me while I was holding the cold cup, more an itch than a thought. I s
 
 [dry] That was all. She did not look up. She did, however, stop writing.
 
-I used to love this moment in a review, when you realize the restaurant is not doing what it says on the menu. I did not love it today. What was on this menu was a woman with flour on her thumb, a boy with a tray of cannoli, and thirty years of a man deciding not to write a sentence.
+I used to love this moment in a review, when you realize the restaurant isn't doing what it says on the menu. Today I could have done without it. What was on this menu was a woman with flour on her thumb, a boy with a tray of cannoli, and thirty years of a man deciding not to write a sentence.
 
 * * *
 
@@ -174,7 +174,7 @@ I used to love this moment in a review, when you realize the restaurant is not d
 
 "What things?"
 
-"Vance's. His bag, his clothes, his laptop. Whatever he had at the Inn." I did not know why I was asking, except that a man's belongings are a kind of menu too. "Has anyone gone through them?"
+"Vance's. His bag, his laptop. Whatever he had at the Inn." I couldn't have told you why I was asking. Habit, maybe. You learn a lot about a man from what he packs. "Has anyone gone through them?"
 
 Babs gave me a very careful look. [careful] "They're at the Harbor Point Inn. In the suite. Nobody's cleared it."
 
@@ -182,7 +182,7 @@ Babs gave me a very careful look. [careful] "They're at the Harbor Point Inn. In
 
 "Leo's been in. The state people have been in. But the Inn's full to the rafters for the festival, you know that, and the family hasn't been reached. A sister, I heard. In Arizona. Somewhere with a golf course. The Inn won't touch his things until the sister says, and the sister's not picking up, so they're sitting there like a cold plate nobody's cleared." She picked up her knitting from the counter, a half-finished thing in oatmeal wool. "It's very sad."
 
-[dry] "The Inn has a front desk, a housekeeping staff and one master key," I said. "It can't keep a room sealed against a housekeeper with a vacuum. Somebody's going to go in there tomorrow to change the sheets."
+[dry] "The Inn has one master key and a housekeeper with a vacuum," I said. "Somebody's going in there tomorrow to change the sheets."
 
 "Hm," said Babs.
 
@@ -192,7 +192,7 @@ Babs gave me a very careful look. [careful] "They're at the Harbor Point Inn. In
 
 "Babs."
 
-[pleasant, neutral] "Dani, honey." She had her needles going now, the ball of wool in her lap, the beaded chain of her glasses swinging against her chest. She knit four stitches without looking at them. "I have never in my life aided or abetted anything. I'm a seventy-year-old woman with a yarn shop and a bad hip. But I will say that Doreen Prill works the front desk at the Inn, nights. And Doreen Prill owes me an afghan."
+"Dani, honey." She had her needles going now, the ball of wool in her lap, the beaded chain of her glasses swinging against her chest. She knit four stitches without looking at them. "I have never in my life aided or abetted anything. I'm a seventy-year-old woman with a yarn shop and a bad hip. But I will say that Doreen Prill works the front desk at the Inn, nights. And Doreen Prill owes me an afghan."
 
 I waited. She went on knitting.
 
@@ -202,6 +202,6 @@ From the window seat, Roz said, without raising her head, [deadpan] "Ten letters
 
 I looked at Roz. She was studying the crossword with great concentration, pencil hovering a quarter inch above a row of empty squares, like a woman who had never heard of Doreen Prill in her life.
 
-I had come in for an espresso. I looked at the Contessa ticking on the back counter, at the photograph with a cut-off hand on a boy's shoulder, at the two women who had known all of this since Friday and had waited for me to ask. I had just been recruited, again, for a job nobody had offered me, by two people who would deny it under oath.
+I had come in for an espresso. The Contessa ticked on the back counter. The photograph lay face up beside it, the cut-off hand still on the boy's shoulder, and the two women who had known all this since Friday had sat and waited for me to ask. Somehow I'd been hired for a job nobody had offered me, by two people who would deny it under oath.
 
 [deadpan] "Doreen Prill," said Babs, to the knitting. "Owes me an afghan."
