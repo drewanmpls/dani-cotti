@@ -97,6 +97,15 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Geography fixes from the map review (Andrew decided, 2026-12-08):**
   1. Distance: about 95 miles from Duluth (bible, style guide, log updated).
   2. Ch 4: Leo "looked across the park toward the lake" (was "up the street").
+- **Plot holes from the critic's read of the outline (2026-12-08, Andrew agreed to log; fixes are suggestions, not canon):**
+  1. **Binder and flash drive (Ch 17-19):** Ch 18 deduces the drive is in the binder, but Ch 17 already stole it, so what does Ch 19 decode? And how did the thief know to take the binder? Suggested: a coded note on one of Gina's cards points to where the drive is hidden; the theft loses the original, Dani's backup transcription saves him.
+  2. **Why the lighthouse (Ch 21):** nothing sends Chloe there in a storm. Suggested: the drive's hiding place is the lighthouse, so she and Dani race for the same thing.
+  3. **Vance's suite (Ch 7-8):** police would search a murder victim's room by Sunday. Suggested: the BCA took the laptop; Doreen lets Dani in to collect something; he finds paper files they skipped.
+  4. **Leo's slip (Ch 12):** a chief telling the prime suspect where the poison was strains belief, and Ch 4 already shows the cruet measured. Suggested: the slip is something new, such as the dose or how fast it acts.
+  5. **Monday reopening (Ch 9):** Ch 5 puts the food permit under review "effective immediately," yet Dani serves dinner Monday. Suggested: the review stalls in paperwork, or Monday is a quiet family meal, not a real service.
+  6. **Hank's secret (Ch 11):** exposing the 1990s smuggling run also exposes Vance's own father. Needs a line on why Vance would do it, or why he wouldn't.
+  - Raised separately in the kitchen-suspects work: where the poured-off dressing went (drain clue); the NO TRUFFLE ticket is readable from the hall, so Chloe should see it before dry storage unless she notices it on her way out; aconite onset is slower than one bite (numbness in 10-40 minutes, death later).
+  - Outline pronoun leftovers for Dani fixed (Ch 7, 8, 12, locked decisions).
 - **Poison delivery change (Andrew, 2026-12-08):** the poisoned dressing is no longer a shared pitcher. Dani hand-makes a small Table Four batch (Aunt Gina's card, no truffle) in Nonna's little chipped glass cruet, taped "T4"; everyone else's dressing comes from squeeze bottles. Ch 1 plants the cruet (Nonna's dressing for the tables she cared about) and the truffle oil "saved for occasions." Ch 1, 3, 4, 5 and the audio copies updated.
   3. Town-name history (Andrew picked, 2026-12-08): in 1902 the two founding fishing families couldn't agree on Haugen's Landing vs. Sundberg Cove for the post office, so the town named itself for the ridges nobody owned. Not on the page yet; Babs should tell it in a later chapter. Family names are placeholders.
   4. Lighthouse planted on Ch 1's first page (bedroom window) and in the Ch 5 jigsaw. It's a tower on the point.
