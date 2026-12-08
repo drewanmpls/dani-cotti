@@ -6,6 +6,9 @@ The project manager updates this after every chapter. Writers and editors read i
 
 > Book 1 is 24 chapters (~65,000 words). The original Ch 1 is archived at `book1-crime-and-carpaccio/source/old-ch01-murder.md` and was reworked into Ch 3.
 
+### Setting rename (2026-12-08, Andrew)
+- The town is now **Sawtooth Cove** (was "Knife River Cove," too close to the real town of Knife River). It sits in Cook County on Highway 61 between Tofte and Grand Marais, about 90 miles from Duluth. Duluth and Superior stay as the region's city, but state help and TV arrive hours later, not minutes. Geography changes beyond the name: Wren grew up in Grand Marais (was Two Harbors); the Lindqvists' mother comes from Silver Bay (was Two Harbors), 50 min to 2 hr; the other evidence kit is in Grand Marais; parade band is the Cook County High School band; Vance's first newsroom (Duluth) is "an hour and a half" from Nonna's Table (was half an hour). Vance's Two Harbors diner and Grand Marais smokehouse reviews stay.
+
 ### Decided facts (not yet on the page)
 - **Killer:** Chloe Park (embezzling from the harborfront redevelopment grant; Vance found out). Keep this out of every chapter until Ch 22.
 - **Vance's birth name:** Julian Väänänen, a fisherman's son; bused tables at Nonna's Table as a teen; Aunt Gina fed him; his father crewed for Hank Olson.
@@ -52,7 +55,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Annika Halvorsen:** florist; denim jacket, crown of braids; flower stand at the fish fry. Centerpieces: yarrow, daisies, lupine.
 - **Babs Kowalski:** 70, five foot nothing, silver bob, reading glasses on a beaded chain, traffic-cone-orange windbreaker. Reads menus upside down (since 1979). Niece listens to Vance's podcast. On Hank: "temper of a cold engine," in a mood since Tuesday.
 - **Leo Moretti [Daniele revision]:** openly gay; grew up in Superior, Wisconsin, grandmother in Duluth's West End (Twentieth Avenue West), made meatballs on Sundays, "a Duluth thing"; last boyfriend stayed in Duluth (Babs, Ch 1); Bulldogs hockey, no ring. Chief; ex-Duluth homicide; tall, late thirties, dark hair silver at the temples, Duluth gravel voice. Reads sports page and police blotter, not Dani's column. Pays exact change. "I don't judge food in front of the cook." Grandmother's meatballs. Steered a drunk tourist in a Packers jersey from the boardwalk edge. Calls him "Mr. Conti" in Ch 2, "Dani" at the end of Ch 3; Dani calls him "Chief."
-- **Mayor Evelyn Thorne:** fifties, pearl studs, cream blazer (peach cardigan at the fish fry). Ran on "Vision." Grant covers a new boardwalk, fuel dock and pavilion. Parade convertible banner: KNIFE RIVER COVE: THE NORTH SHORE'S NEXT GREAT ADDRESS. Green salad, no croutons, dressing on the side.
+- **Mayor Evelyn Thorne:** fifties, pearl studs, cream blazer (peach cardigan at the fish fry). Ran on "Vision." Grant covers a new boardwalk, fuel dock and pavilion. Parade convertible banner: SAWTOOTH COVE: THE NORTH SHORE'S NEXT GREAT ADDRESS. Green salad, no croutons, dressing on the side.
 - **Chloe Park:** Mayor's assistant, four months up from a Twin Cities PR firm. Slim, black clothes, ponytail, leather tote, phone, clipboard and little gray pen. Handles every page of the grant paperwork ("Fewer errors."). Gold FESTIVAL STAFF band (left wrist). Restrooms by the tent are "a disaster."
 - **Victor Sterling:** tall, silver-haired, navy suit. Sterling Harbor Partners (cream stationery, gray capitals); three offer letters. Dani had never met him before Ch 2. Raised a glass to her at the fish fry and from the VIP tent during the parade.
 - **Hank Olson:** big, bearded, Carhartt; 40 years fishing; argued with Vance Friday night, nearly shoved him, went below and slammed the hatch.
@@ -107,10 +110,10 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 | 6 | Sunday | ~3:10 to ~5:00 p.m. | Purl & Page after closing. Babs tells Julian Väänänen's history; 1989 photo; Arvo and Hank; Roz corrects October '93 to '92; Vance never reviewed Nonna's Table; his things are still in the Inn suite; Doreen Prill owes Babs an afghan. |
 
 ### New names and facts
-- **Wren Halloran:** late twenties, blond braid under her cap; "Uff da, Chief," "You bet"; cousin in Superior drives up for the focaccia; the department's other evidence kit is "in Two Harbors getting its tires rotated."
+- **Wren Halloran:** late twenties, blond braid under her cap; "Uff da, Chief," "You bet"; cousin in Superior drives up for the focaccia; the department's other evidence kit is "in Grand Marais getting its tires rotated."
 - **Babs's first name is Betty** (Roz calls her that). Hank didn't take the boat out Sunday (first time since his knee). Babs's cousin **Lorraine** in Superior. Babs's part-time girl at the Purl & Page register on Sundays (unnamed). Babs has come through the restaurant's back door for tea since 1998. Babs has a bad hip.
 - **Marge** (Lutheran altar guild; the church "isn't taking sides until Leo does"); **Dottie** (churchgoer who crosses the street); **Walt** (bait shop; chub).
-- **The Lindqvists' mother** drives a Buick, comes from Two Harbors for Theo. Leo wants Theo back Monday with her.
+- **The Lindqvists' mother** drives a Buick, comes from Silver Bay for Theo (50 minutes to two hours on Highway 61 in July). Leo wants Theo back Monday with her.
 - **Podcast:** 111,000 subscribers; #JusticeForJulian trending in the Twin Cities. Duluth paper headline CHEF'S COLD DISH: CRITIC DIES AT TABLE FOUR; Duluth TV van on Harbor Street. 17 new one-star reviews (11 from people who never visited); all 40 festival bookings cancelled.
 - **Vance's truffle-oil column** ran in the weekend section four years ago.
 - **Julian Väänänen:** born "up the hill on Fourth," three streets from Purl & Page; mother "long gone." Bused tables at Nonna's Table three summers from 1989 (age 15). Photo from the Fourth of July festival 1989 in a Swedish Christmas cookie tin, Gina's gold-banded hand on his shoulder; back reads *J., the best hands I ever had in a kitchen.* Gina gave the tin to Babs to hold; Babs thinks it was meant for someone. Gina's rules: "Eat before you carry," "What's missing?" Babs learned Vance's identity by the podcast, the booking and his book-jacket photo at the library.

@@ -16,7 +16,7 @@ The front door rattled. Leo unlocked it, let in a woman in a navy uniform with a
 
 "I did."
 
-"This is the big kit." She was in her late twenties, with a blond braid pinned up under her cap and a face that was already trying not to grin at something. "The big kit is also the only kit. Dispatch says the other one's in Two Harbors getting its tires rotated." She looked around the room, and the grin went away. "Oh. Oh, geez. Okay."
+"This is the big kit." She was in her late twenties, with a blond braid pinned up under her cap and a face that was already trying not to grin at something. "The big kit is also the only kit. Dispatch says the other one's in Grand Marais getting its tires rotated." She looked around the room, and the grin went away. "Oh. Oh, geez. Okay."
 
 "Officer Halloran," Leo said. "Mr. Conti."
 
@@ -142,7 +142,7 @@ It was a small thing. I noticed it more than I wanted to.
 
 "Someone had to say something."
 
-I asked Leo whether a sixteen-year-old could have a parent in the room. "Already done," he said. "Their mother's driving up from Two Harbors." On Highway 61 in July that can take forty minutes or an hour and a half, depending on how many campers are towing how many boats. Somewhere on that road a woman I had never met was doing seventy-five in a Buick.
+I asked Leo whether a sixteen-year-old could have a parent in the room. "Already done," he said. "Their mother's driving up from Silver Bay." On Highway 61 in July that can take fifty minutes or two hours, depending on how many campers are towing how many boats. Somewhere on that road a woman I had never met was doing seventy-five in a Buick.
 
 Roz Kowalski was at the tape. She stood on the sidewalk on the far side of it with her hands in the pockets of her peacoat and the dented steel thermos from last night tucked into one elbow. Wren looked at Leo. Leo looked at the thermos, for rather longer than he needed to, and nodded.
 
@@ -200,7 +200,7 @@ The state crime-scene team out of Duluth showed up at six in two white vans. I h
 
 Leo told me and Marco in the kitchen, with the door half shut.
 
-"The restaurant's sealed. Through the weekend, at least. You're not under arrest. You're not to leave the Cove, either of you." He looked at Marco. "Your mother's waiting out back. She can take Theo home to Two Harbors tonight, and I'll want him back on Monday, with her."
+"The restaurant's sealed. Through the weekend, at least. You're not under arrest. You're not to leave the Cove, either of you." He looked at Marco. "Your mother's waiting out back. She can take Theo home to Silver Bay tonight, and I'll want him back on Monday, with her."
 
 [nervously] "Are we," Marco said. "Chief. Are we suspects?"
 

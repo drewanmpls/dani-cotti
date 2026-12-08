@@ -2,7 +2,7 @@
 
 **Target:** about 65,000 words in 24 chapters of roughly 2,700 words (1,800 to 3,500 is fine; vary with the scene).
 
-**Setting:** Knife River Cove Summer Harbor Festival, July. **Victim:** Julian Vance, syndicated Twin Cities food critic. **Poison:** aconite (monkshood) in the lemon-caper dressing. **Killer:** Chloe Park, the Mayor's assistant.
+**Setting:** Sawtooth Cove Summer Harbor Festival, July. **Victim:** Julian Vance, syndicated Twin Cities food critic. **Poison:** aconite (monkshood) in the lemon-caper dressing. **Killer:** Chloe Park, the Mayor's assistant.
 
 ## Locked decisions (Andrew, 2026-12-07)
 - The murder closes **Chapter 3**. Chapters 1 and 2 establish Dani, the town and the cast. Dani meets Leo **before** the murder.
@@ -44,7 +44,7 @@ Items marked **(new)** are additions to the original 12-chapter outline. They ar
 | 18 | The Leather Sleeve | (new) **Thursday.** Dani remembers Vance's thumb on the sleeve and the binder found closed, and deduces he slipped an encrypted flash drive into it before he sat down to eat. | Outline |
 | 19 | Reading Between the Lines | (new) Using his backup transcription of Aunt Gina's notes, Dani decodes the drop location Vance left behind. | Outline |
 | 20 | Small Craft Advisory | (new) The last pieces click (the wristband, the grant numbers, who knew about the truffle ticket) and point to Chloe. A Lake Superior summer squall rolls in. | Outline |
-| 21 | Out of the Frying Pan | Dani tracks the killer to the Knife River Cove Lighthouse in the storm. | Outline |
+| 21 | Out of the Frying Pan | Dani tracks the killer to the Sawtooth Cove Lighthouse in the storm. | Outline |
 | 22 | Just Desserts | Cornered atop the lighthouse, Chloe confesses to the embezzlement scheme tied to the harborfront redevelopment grant and to killing Vance, just before Leo arrives to arrest her. | Outline |
 | 23 | Leftovers | (new) Aftermath: the Mayor's fallout, Hank's secret, Sterling still circling Harbor Street, Marco and Annika. | Outline |
 | 24 | Family Style | Nonna's Table reopens to a packed room. Leo stops by after his shift for late pasta, sparks fly over homemade tiramisu, and the book closes with Aunt Gina's carpaccio recipe. | Outline |

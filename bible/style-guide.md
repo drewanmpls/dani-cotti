@@ -11,16 +11,16 @@
 - No profanity stronger than "damn" or "hell," and use those sparingly.
 - Romance with Leo is a slow burn: banter, tension and glances, closed door.
 - Poisons and methods stay vague. Name the poison, describe the symptoms in general terms, and never give amounts or preparation.
-- The community is the heart of the series. Every chapter should make Knife River Cove feel like a place you'd want to visit.
+- The community is the heart of the series. Every chapter should make Sawtooth Cove feel like a place you'd want to visit.
 
 ## Setting texture
 - Lake Superior is always present: cold water, wind, fog, light on the water, gulls, ore boats on the horizon.
-- Use real North Shore flavor (Highway 61, Two Harbors, Duluth, smoked fish, lefse, the Cities) without naming real private businesses.
+- Use real North Shore flavor (Highway 61, Tofte, Grand Marais, Duluth, smoked fish, lefse, the Cities) without naming real private businesses.
 - Food scenes are sensory and specific. Aunt Gina's recipe cards appear as short italic quotes in her voice.
 
 ## Minnesota and Twin Cities texture (Andrew, 2026-12-07)
 - Weave in more Minnesota and Twin Cities references, a few per chapter, as natural asides: the Cities versus the North Shore, Minneapolis and St. Paul, Edina, Lake Street, the chain of lakes, the Mississippi, the Star Tribune and City Pages era of the alt-weekly, the Vikings, Twins and Wild, the State Fair (and food on a stick), hotdish and church-basement potlucks, Lutheran everything, lefse, wild rice, walleye, "Minnesota nice" and the polite way it hides a grudge, "uff da," "you bet," the Duluth rivalry, the drive up Highway 35 and 61, lake-effect cool while the Cities swelter.
-- **Duluth and Superior are close (Andrew, 2026-12-07).** Knife River Cove is a short drive up the shore from Duluth, with Superior, Wisconsin across the bridge. Use them as the nearby "big town": the Aerial Lift Bridge and ship traffic, Canal Park, the Duluth hillside streets, the Duluth paper and Duluth TV stations, the BCA and medical examiner working out of Duluth, Superior's Wisconsin side (cheaper gas, different liquor laws), Duluth hospitals, ore boats and the harbor. Leo is ex-Duluth homicide, so he knows both.
+- **Duluth and Superior are close (Andrew, 2026-12-07).** Sawtooth Cove is a long drive up the shore from Duluth (about 90 miles, an hour and a half to two hours; Cook County, between Tofte and Grand Marais), with Superior, Wisconsin across the bridge. Use them as the nearby "big town": the Aerial Lift Bridge and ship traffic, Canal Park, the Duluth hillside streets, the Duluth paper and Duluth TV stations, the BCA and medical examiner working out of Duluth, Superior's Wisconsin side (cheaper gas, different liquor laws), Duluth hospitals, ore boats and the harbor. Leo is ex-Duluth homicide, so he knows both. Because of the distance, state help (BCA, medical examiner, TV trucks) arrives hours after a call, and Highway 61 is the only road in or out. Sawtooth texture: the ridges lean like books or saw teeth, gentle slope from the lake and sheer drop on the inland side, birch/spruce/fir, river gorges, Superior Hiking Trail on the ridgelines.
 - Dani is a former Minneapolis critic, so her comparisons should come from Twin Cities restaurants and neighborhoods in general terms. Do not name real private businesses.
 - Keep it light and specific; one telling reference beats a list.
 
@@ -33,7 +33,7 @@
 - Italics for emphasis, inner thoughts, boat names and recipe-card quotes.
 
 ## Representation (LGBT+)
-- Queer and trans characters are ordinary, beloved parts of Knife River Cove. Their identities are part of their lives, never a plot twist, a clue, a secret to be revealed or a joke.
+- Queer and trans characters are ordinary, beloved parts of Sawtooth Cove. Their identities are part of their lives, never a plot twist, a clue, a secret to be revealed or a joke.
 - No queer or trans character is a killer, a murder victim, or killed off. No tragedy built on identity.
 - Never misgender, deadname or "out" anyone, in narration or dialogue. Trans characters are simply introduced as who they are; no backstory about transition unless the character chooses to share it in a scene that is about them, not about the mystery.
 - Warmth over lectures: show the community's acceptance through ordinary moments (Babs and Roz bickering over a crossword, Marco bragging about Theo's knife work), not speeches.

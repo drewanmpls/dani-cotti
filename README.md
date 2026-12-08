@@ -1,6 +1,6 @@
 # The Dani Conti Cozy Mysteries
 
-Working manuscripts for Everett Allen's four-book cozy mystery series set in Knife River Cove, Minnesota, on Lake Superior's North Shore.
+Working manuscripts for Everett Allen's four-book cozy mystery series set in Sawtooth Cove, Minnesota, on Lake Superior's North Shore.
 
 1. **Crime & Carpaccio** (Summer Harbor Festival)
 2. **Specters & Spaghetti** (North Shore Halloween)
