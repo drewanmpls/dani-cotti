@@ -46,7 +46,7 @@ Last summer I tried to cook through it. Nonna, eighty-one and four foot eleven, 
 
 So at eleven-forty I hung up my apron and pulled the cardigan on against the wind and herded Marco, our two servers and Theo, still in his dish apron, out the front door. [softly] It was the first parade without her. I don't know what I'd expected that to feel like. Mostly it felt like standing on a sidewalk.
 
-Harbor Street was packed, most of it families from the Cities in matching festival T-shirts, plus the retirees who'd staked out folding chairs at dawn. Across the street the VIP tent's pennants were snapping, and behind the tent were the masts in the harbor, and behind those the lake, so bright you had to squint.
+Harbor Street was packed, most of it families from the Cities in matching festival T-shirts, plus the retirees who'd staked out folding chairs at dawn. The wind had come around off the lake, and the T-shirt people stood with their arms folded and their hands pulled up into their sleeves. I had my cardigan cuffs down over my knuckles myself. Across the street the VIP tent's pennants were snapping, and behind the tent were the masts in the harbor, and behind those the lake, so bright you had to squint.
 
 "There she is." Babs was at my elbow. I have never once seen her arrive anywhere. "Her Honor."
 
@@ -57,6 +57,10 @@ Mayor Evelyn Thorne rode on the back of a white convertible in the cream blazer 
 [deadpan] "It's a lot of banner for one car," said Theo, drying his hands on his apron.
 
 Chloe Park walked behind the convertible with her tote on her shoulder, typing, a gold FESTIVAL STAFF band on her wrist. When she got even with Nonna's Table she looked up, found me, and stepped out of the parade onto the curb.
+
+[dry] She looked at Theo first. "Eight feet," she said. "I told her four would read fine from the sidewalk."
+
+Theo nodded, very serious.
 
 "Mr. Conti. The Mayor's joining Mr. Vance for lunch at twelve-thirty. She'll want sparkling water, not still, with lemon. She doesn't eat raw garlic."
 
@@ -172,7 +176,7 @@ Vance chewed slowly. He swallowed. He touched the corner of his mouth with his n
 
 * * *
 
-Every table was full and the line went out the door past the rooster. I had three lake trout going, and a walleye sandwich for a man at Table Nine who wanted to know if the walleye was local, and a ticket for a kids' spaghetti with the sauce in a separate cup.
+Every table was full and the line went out the door past the rooster. I had three lake trout going, and a walleye sandwich for a man at Table Nine who wanted to know if the walleye was local.
 
 Marco came through the doors with an empty pitcher.
 

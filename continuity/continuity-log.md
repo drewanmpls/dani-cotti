@@ -149,7 +149,7 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 - **Babs's first name is Betty** (Roz calls her that). Hank didn't take the boat out Sunday (first time since his knee). Babs's cousin **Lorraine** in Superior. Babs's part-time girl at the Purl & Page register on Sundays (unnamed). Babs has come through the restaurant's back door for tea since 1998. Babs has a bad hip.
 - **Marge** (Lutheran altar guild; the church "isn't taking sides until Leo does"); **Dottie** (churchgoer who crosses the street); **Walt** (bait shop; chub).
 - **The Lindqvists' mother** drives a Buick, comes from Silver Bay for Theo (about 40 miles; 45 minutes to an hour and a half on Highway 61 in July, fixed 2026-12-08). Leo wants Theo back Monday with her.
-- **Podcast:** 111,000 subscribers; #JusticeForJulian trending in the Twin Cities. Duluth paper headline CHEF'S COLD DISH: CRITIC DIES AT TABLE FOUR; Duluth TV van on Harbor Street. 17 new one-star reviews (11 from people who never visited); all 40 festival bookings cancelled.
+- **Podcast:** 111,000 subscribers; #JusticeForJulian trending in the Twin Cities. Duluth paper headline CHEF'S COLD DISH: CRITIC STRICKEN AT TABLE FOUR; Duluth TV van on Harbor Street. 17 new one-star reviews (11 from people who never visited); all 40 festival bookings cancelled.
 - **Vance's truffle-oil column** ran in the weekend section four years ago.
 - **Julian Väänänen:** born "up the hill on Fourth," three streets from Purl & Page; mother "long gone." Bused tables at Nonna's Table three summers from 1989 (age 15). Photo from the Fourth of July festival 1989 in a Swedish Christmas cookie tin, Gina's gold-banded hand on his shoulder; back reads *J., the best hands I ever had in a kitchen.* Gina gave the tin to Babs to hold; Babs thinks it was meant for someone. Gina's rules: "Eat before you carry," "What's missing?" Babs learned Vance's identity by the podcast, the booking and his book-jacket photo at the library.
 - **Arvo Väänänen:** big hands, same green cap thirty years; crewed 11 years for Hank on the old *Lucky Strike*; drank at the Anchor, end of the bar by the pickled eggs. Left October 1992 (Roz: first gale second week of October; she was working out of Duluth); gone by Christmas with Julian (18) to Superior, then the Cities. Hank's current *Lucky Strike* is 31 years old.
@@ -213,4 +213,12 @@ Andrew said yes to reworking the death scene. Ch 3, Ch 4, their audio copies and
 - **Ch 3 plants:** delphinium bud vase on Table Four; Marco reports the Mayor's walk down the hall and Babs watching; Vance's silver pill case.
 - **Ch 4:** opens as the ambulance leaves for Grand Marais; Leo's hospital call a little after 2:00; the Mayor's statement adds the numb mouth and "the satisfaction" line; Leo's aconite line no longer says "Minutes."
 - **New minor details:** Table Nine (walleye sandwich), the deck oven running hot, a kids' spaghetti order, a phone ringing in a purse at the front tables.
-- **Not changed, flagged for Andrew:** Ch 5's headline "CRITIC DIES AT TABLE FOUR" and the series-bible blurb ("drops dead face-first") now overstate where he died. The proposed bucket line (Annika's spare stems at 11:00) is not written yet; it waits on Andrew.
+- **Not changed, flagged for Andrew:** the series-bible blurb ("drops dead face-first") still overstates where he died. The proposed bucket line (Annika's spare stems at 11:00) is not written yet; it waits on Andrew.
+
+## Chloe's sleeve cover and Ch 5 headline (2026-12-08, Andrew approved)
+- **Ch 3 parade:** the wind has come around off the lake; the crowd stands with arms folded and hands pulled up into their sleeves; Dani has her cardigan cuffs down over her knuckles. So Chloe's later sleeve tug reads as weather. The Ch 20 payoff is the band under the sleeve, not the gesture.
+- **Ch 3 Chloe and Theo:** stepping onto the curb, Chloe speaks to Theo first: "Eight feet. I told her four would read fine from the sidewalk." (the Mayor's banner). Theo nods, very serious. Her one warm beat so far.
+- **Ch 3 kitchen:** the kids' spaghetti ticket was cut for length; the Table Nine walleye sandwich stays.
+- **Ch 4:** Chloe's entrance no longer mentions sleeves ("black blouse" only).
+- **Ch 5:** Duluth headline is now CHEF'S COLD DISH: CRITIC STRICKEN AT TABLE FOUR (he died at the hospital).
+- **Open:** making sleeve-tugging Chloe's habit from Ch 1 (critic's fuller fix) is not done; Andrew approved the Ch 3 cover only.

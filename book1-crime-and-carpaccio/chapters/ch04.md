@@ -24,7 +24,7 @@ The front door rattled. Leo unlocked it and let in a woman in a navy uniform wit
 
 I said I was glad. It was the first normal thing I'd said in half an hour.
 
-The door rattled again. Chloe Park this time, ponytail pulled tight, tote on her shoulder, black blouse with the sleeves down to her wrists. She'd come over from the VIP tent. She looked at the room, at the Mayor in the corner, at the yellow tape Wren was already unrolling, and walked straight across to Leo.
+The door rattled again. Chloe Park this time, ponytail pulled tight, tote on her shoulder, black blouse. She'd come over from the VIP tent. She looked at the room, at the Mayor in the corner, at the yellow tape Wren was already unrolling, and walked straight across to Leo.
 
 "Chief Moretti. Chloe Park, Mayor Thorne's office." She held out a card. "The Mayor will cooperate fully. Any questions can go through my office."
 
