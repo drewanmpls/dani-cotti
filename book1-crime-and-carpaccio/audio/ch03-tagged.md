@@ -4,9 +4,9 @@ At five o'clock on festival Saturday, I had Nonna's biggest cast-iron skillet sm
 
 A beef tenderloin crusted in cracked black pepper and North Shore rosemary waited on the board. The skillet had to be past hot. It had to be the kind of hot that makes you respect it. I laid the beef down and counted forty-five seconds a side, turning it with tongs, while the window over the sink went from black to gray to pink.
 
-Then into the freezer to firm up, and later into the reach-in, wrapped tight, where it would wait for noon. Aunt Gina's method. Aunt Gina's recipe. Seared hard, chilled harder, sliced thin enough to read a newspaper through.
+Then it went into the freezer to firm up, and later into the reach-in, wrapped tight, to wait for noon. Aunt Gina's method: sear it hard, chill it harder, slice it thin enough to read the paper through.
 
-Julian Vance had a table at twelve-thirty. I had watched him laugh at Hank Olson on the fuel dock the night before, and I had not slept especially well since. [dry] I told myself it was the festival.
+Julian Vance had a table at twelve-thirty. I'd watched him laugh at Hank Olson on the fuel dock the night before and hadn't slept much since. [dry] I blamed the festival.
 
 I went upstairs, drank my coffee standing at the window, and watched the first charter boats slip out past the breakwall. Then I went back down to work.
 
@@ -14,9 +14,9 @@ I went upstairs, drank my coffee standing at the window, and watched the first c
 
 By eleven the rooster was wedged against the front door, because the first rule of a July Saturday on the North Shore is to let the lake in.
 
-Minneapolis was sweltering under a ninety-degree heat advisory, and Knife River Cove sat at seventy-two. That was the whole reason half the Twin Cities had crawled up Highway 61 bumper to bumper (my parents had been invited and had, for once, declined) for the Summer Harbor Festival. They came for the cool air, the smoked fish, the regatta and the fudge. If they were lucky, they came for lunch at Nonna's Table.
+Minneapolis was sweltering under a ninety-degree heat advisory, and Knife River Cove sat at seventy-two. That was the whole reason half the Twin Cities had crawled up Highway 61 bumper to bumper for the Summer Harbor Festival (my parents had been invited and had, for once, declined). They came for the cool air and the fudge. The lucky ones got lunch at Nonna's Table.
 
-The kitchen smelled the way a kitchen should on a festival Saturday: garlic going golden in olive oil, San Marzanos breaking down into Sunday gravy, focaccia blistering in the deck oven. The garlic braids over the pass swung every time someone opened the back door.
+Garlic was going golden in olive oil, and the San Marzanos had been breaking down into Sunday gravy since nine. The focaccia blistered in the deck oven. Every time somebody opened the back door, the garlic braids over the pass swung.
 
 I made the lemon-caper dressing last, the way Aunt Gina's card insisted. *Never ahead. Lemon goes sad.*
 
@@ -52,11 +52,11 @@ Last summer I had tried to cook straight through it. Nonna, eighty-one years old
 
 So at eleven-forty I wiped my hands, hung up the apron, pulled my cardigan on against the wind off the water, and herded Marco, our two servers and Theo, still in his dish apron, out the front door. [softly] It was the first parade without her. I stood a little straighter anyway.
 
-Harbor Street was packed. Families from the Cities in matching festival T-shirts, kids with cotton candy, retirees in folding chairs they had staked out at dawn. Across the street, the white peaks of the VIP tent fluttered with their blue-and-gold pennants. Beyond it the harbor was a forest of masts, and past that the lake, bright enough to make you squint.
+Harbor Street was packed, mostly with families from the Cities in matching festival T-shirts. Retirees had staked out folding chairs at dawn. Across the street the white VIP tent snapped its blue-and-gold pennants, and behind it the harbor was all masts, and behind that was the lake, bright enough to make you squint.
 
-[sharp, folksy] "There she is." Babs appeared at my elbow, as she always did, without any visible means of arrival, her glasses already riding low on their beaded chain. "Her Honor approaches."
+"There she is." Babs was at my elbow. She has never once been seen arriving anywhere. "Her Honor approaches."
 
-Mayor Evelyn Thorne rode on the back of a white convertible, waving with the precise rotating wrist of a woman who had practiced. Cream blazer, enormous sunglasses. The banner on the side of the car read **KNIFE RIVER COVE: THE NORTH SHORE'S NEXT GREAT ADDRESS.**
+Mayor Evelyn Thorne rode on the back of a white convertible in the cream blazer and enormous sunglasses, waving with a rotating wrist she had clearly practiced. The banner on the side of the car read **KNIFE RIVER COVE: THE NORTH SHORE'S NEXT GREAT ADDRESS.**
 
 [muttering] "Had it printed in Duluth," Babs muttered. "The North Shore's next great address, and she couldn't find a sign shop in it."
 
@@ -64,7 +64,7 @@ Mayor Evelyn Thorne rode on the back of a white convertible, waving with the pre
 
 Chloe Park walked behind the car with her tote on her shoulder, typing as she went, a gold FESTIVAL STAFF band on her wrist. Level with Nonna's Table, she glanced up, found me, and stepped out of the parade.
 
-[brisk, professional] "Mr. Conti." She stepped up onto the curb. "The Mayor is joining Mr. Vance for lunch at twelve-thirty. She'll want sparkling water, not still, with lemon. And she doesn't eat raw garlic."
+"Mr. Conti." She stepped up onto the curb. "The Mayor is joining Mr. Vance for lunch at twelve-thirty. She'll want sparkling water, not still, with lemon. And she doesn't eat raw garlic."
 
 "Noted," I said.
 
@@ -82,7 +82,7 @@ A long air horn answered it from the harbor. Babs and I both turned. Out at the 
 
 "Worse than usual. And look who's watching him."
 
-I followed her nod to the VIP tent. Just outside its open flap, a glass of something sparkling in his hand, stood Victor Sterling in another navy suit. He was not watching the parade. He was watching the harbor. Then, as if he had felt us looking, his gaze slid across Harbor Street, over the walleye float, and landed on my restaurant. He raised his glass half an inch, the same toast as last night, and went back inside the tent.
+I followed her nod to the VIP tent. Victor Sterling stood just outside the flap in another navy suit, with a glass of something sparkling. He wasn't watching the parade. He was watching the harbor. Then, as if he'd felt us looking, his eyes came across Harbor Street, over the walleye float, and stopped on my restaurant. He raised his glass half an inch, the same toast as last night, and went back inside the tent.
 
 [dry] Twice in two days. I was starting to feel like a line item.
 
@@ -110,7 +110,7 @@ I didn't answer, mostly because Chloe Park had just come back out my front door.
 
 Julian Vance arrived at twelve twenty-seven, which I suspect he considered fashionably early.
 
-In daylight he was even shorter than his headshot, the way men with headshots always are, and he had dressed for the North Shore the way Minneapolis men think you dress for the North Shore: oatmeal linen blazer, white shirt open at the collar, loafers with no socks, very expensive sunglasses pushed up into artfully windblown hair. He paused in the doorway to let his eyes adjust and surveyed the dining room the way a cat surveys a bird feeder.
+In daylight he was shorter than his headshot. Men with headshots always are. He'd dressed for the North Shore the way Minneapolis men think you dress for the North Shore: oatmeal linen blazer, white shirt open at the collar, loafers with no socks, very expensive sunglasses pushed up into hair that had been arranged to look windblown. He stopped in the doorway to let his eyes adjust and looked over the dining room like a cat at a bird feeder.
 
 The room went quieter. Nobody is ever silent at a festival lunch, but forks slowed. The table of retired teachers from Edina by the window stopped arguing about pickleball. I had grown up three streets from their school district and knew the matching visors on sight.
 
@@ -118,7 +118,7 @@ I met him at the host station myself. If he had seen me on the dock last night, 
 
 "Mr. Vance. Welcome to Nonna's Table."
 
-[smug, drawling] "Danielle Conti." He said my name as if tasting it and finding it underseasoned.
+"Danielle Conti." He said my name as if tasting it and finding it underseasoned.
 
 [flat] "Daniele," I said. "Dani, if you like."
 
@@ -136,7 +136,7 @@ Then he was himself again. He let go of the binder and smoothed his blazer. "I k
 
 I walked him to Table Four.
 
-Table Four is the best table in the house, a two-top tucked under the arched window, with a red-and-white checkered cloth and a view straight out over the marina to the festival tent and the open lake beyond. My grandmother used to save it for anniversaries and proposals. I tried not to think about that as Julian Vance settled into the chair facing the room (so he could watch everyone, I assumed) and ordered a bottle of Barolo without looking at the wine list.
+Table Four is the best table in the house, a two-top tucked under the arched window with a view straight out over the marina to the lake. My grandmother used to save it for anniversaries and proposals. I tried not to think about that as Julian Vance settled into the chair facing the room (so he could watch everyone, I assumed) and ordered a bottle of Barolo without looking at the wine list.
 
 Mayor Thorne arrived three minutes later, minus the parade sunglasses, and kissed the air near his cheek. They put their heads together at once. Whatever they were saying, neither of them was enjoying it. The Mayor's smile was so tight I could practically hear her molars.
 
@@ -146,13 +146,13 @@ On my way back to the kitchen I passed the host station. Aunt Gina's binder was 
 
 * * *
 
-[fast, anxious] "He ordered the carpaccio," Marco reported, bursting through the swinging doors. "And the Mayor ordered a green salad, no croutons, dressing on the side, and he made a face about it, and then they started whispering again. Dani. *Dani.* Babs is at the counter pretending to read a menu and she's holding it upside down."
+"He ordered the carpaccio," Marco reported, bursting through the swinging doors. "And the Mayor ordered a green salad, no croutons, dressing on the side, and he made a face about it, and then they started whispering again. Dani. *Dani.* Babs is at the counter pretending to read a menu and she's holding it upside down."
 
 [deadpan] "Babs has been reading menus upside down since 1979. It's a technique." I pulled the tenderloin from the cooler. "Get the plates."
 
 He got the plates, chilled in the freezer for exactly this purpose. I unwrapped the beef, picked up my grandmother's carbon-steel slicing knife, and went to work.
 
-Slicing carpaccio is the closest I get to meditating. You can't rush it, and you can't think about anything else, or you will lose the tip of a finger. The knife goes through the cold beef in one long draw, and a ribbon thin enough to see the light through peels away and curls against the blade. You lay it on the plate. You do it again. You overlap the slices like scales until the plate is gone under them.
+Slicing carpaccio is the closest I get to meditating. You can't rush it and you can't think about anything else, or you lose the tip of a finger. The knife goes through the cold beef in one long draw, and a ribbon thin enough to see the light through peels away and curls against the blade. You lay it on the plate. You do it again. You overlap the slices like scales until the plate is gone under them.
 
 I pressed the slices flat with the back of a spoon. Then I carried the plate out to the marble side station, gave the pitcher a quick stir, and drizzled the dressing over the beef in a slow, even spiral. A handful of baby arugula. Lemon wedges on the side. And last, long, pale curls of twenty-four-month Parmigiano-Reggiano, shaved from the wedge with a vegetable peeler the way Nonna always did it.
 
@@ -166,7 +166,7 @@ Vance was swirling his Barolo and scrolling through his phone. Across from him, 
 
 "Beef carpaccio," I said, setting the plate down. "Aunt Gina's recipe. Seared tenderloin, lemon-caper dressing, arugula, aged Parmigiano."
 
-[smug, drawling] "Ah. The chef himself," Vance drawled, still not looking up. "Let's see if North Shore charm translates to actual Italian technique."
+"Ah. The chef himself," Vance drawled, still not looking up. "Let's see if North Shore charm translates to actual Italian technique."
 
 He set the phone face-down. He picked up his fork. He speared a fold of carpaccio with a curl of cheese and a single leaf of arugula, and he took a bite.
 
@@ -174,13 +174,13 @@ Nobody near Table Four was eating. Not the Edina teachers. Not Babs, whose menu 
 
 Vance chewed slowly, his expression unreadable. He swallowed. He dabbed the corner of his mouth with his napkin.
 
-[dry, deliberate] "The lemon," he said, "is aggressive."
+"The lemon," he said, "is aggressive."
 
 I had heard worse. I opened my mouth to say so.
 
 Then I saw his face.
 
-He was frowning, but not the way critics frown. He touched his lips with two fingers, as if checking they were still there. [confused, uncertain] "That's odd," he said, in an entirely different voice. "My mouth is... it's tingling. It's gone numb."
+He was frowning, but not the way critics frown. He touched his lips with two fingers, as if checking they were still there. "That's odd," he said, in an entirely different voice. "My mouth is... it's tingling. It's gone numb."
 
 [concerned] "Julian?" Mayor Thorne set down her fork. Her practiced smile faltered. "Julian, are you all right?"
 
@@ -204,23 +204,23 @@ Outside, the marching band was still playing.
 
 The sirens came up Harbor Street four minutes later, threading through the parade crowd. Two paramedics hurried in with a stretcher. Behind them, ducking under the garlic braids in the doorway, came Leo Moretti.
 
-Same navy uniform shirt. The afternoon before, he had looked at my sign with mild disapproval. Now he took in the room in one long, unhurried sweep: the overturned chair, the broken glass, the wine spreading across the cloth, the man slumped over the plate. He looked like a man putting every object in the room into its place.
+Same navy uniform shirt. The afternoon before, he had looked at my sign with mild disapproval. Now he took in the room in one slow sweep: the chair on its back, the broken glass, the wine soaking the cloth, the man slumped over the plate. I could almost watch him file each one.
 
 Then his eyes found me, standing beside it all in my apron and cardigan, still holding the vegetable peeler I didn't remember picking up. I put it down. It did not help.
 
 "Nobody leaves," he said to the room, low and even. "Nobody touches anything on that table."
 
-[wry, shaken] He still owed me a verdict on the meatballs. It occurred to me, in the stupid way things occur to you at the worst possible moment, that this was going to hold it up.
+He still owed me a verdict on the meatballs. It occurred to me, in the stupid way things occur to you at the worst possible moment, that this was going to hold it up.
 
 Yesterday I had been Mr. Conti.
 
-[low, gentle] "Dani," he said, quieter, and only for me.
+"Dani," he said, quieter, and only for me.
 
 "Chief."
 
 He looked down at the carpaccio, at the curl of Parmigiano beside Julian Vance's still face. Then back up.
 
-[low, even] "I need you to tell me exactly what was on that plate."
+"I need you to tell me exactly what was on that plate."
 
 I opened my mouth to answer. Beef, lemon, olive oil, capers, arugula, cheese. Aunt Gina's recipe, the same as it had been for thirty years.
 

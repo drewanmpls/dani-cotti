@@ -151,3 +151,9 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 - **(superseded)** Ch 1 says "a Minneapolis weekly" (and Ch 3 and Ch 5 reference a goodbye column, "Sometimes you stop judging the meal and start making it," plus the line "left the paper"). To match, change "weekly" to the big paper, and a layoff makes the goodbye column a farewell piece. Ch 5's "Star Tribune-adjacent" headline joke and the "when I was at the paper" line in Ch 5 already fit. Real-event details await the research thread; update Ch 1, Ch 3 and Ch 5 together once Andrew confirms how explicit to be about the real paper.
 
 - **Research note (from the outline thread, 2026-12-08, unverified by me):** the real paper's layoffs run buyouts first, then cuts by seniority within specialty under a union contract. The newest known round (June 2026) spared writers, so Daniele's layoff should be tied to an earlier, unnamed round about two years ago. Suggested approach: keep the paper generic ("the big paper in Minneapolis") and do not name real events or people. Awaiting Andrew's call on naming.
+
+### Prose revision pass, Ch 1-6 (Opus, 2026-12-08)
+- Sentence-level pass for rhythm and patterned phrasing (triads, stacked time setups, stock similes, tidy closing lines). No plot, clue, timeline or character facts changed; all clue lines in the tables above still on the page.
+- Ch 6 fix: removed a leftover "a man who wrote for a weekly" (contradicted the Strib canon). Now: "I worked the same beat."
+- Ch 1 backstory paragraph reordered: six years at the Strib, buyouts and layoffs, came north "two years ago," Nonna died last fall. Same facts.
+- Ch 2: Leo's description and the fish-fry paragraph trimmed; no details that matter to the plot removed (Packers fan, wristbands, Sterling's toast, Hank at the beer tent all intact).
