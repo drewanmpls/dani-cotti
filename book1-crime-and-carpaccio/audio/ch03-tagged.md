@@ -122,7 +122,7 @@ I met him at the host station myself. If he had seen me on the dock last night, 
 
 [flat] "Daniele," I said. "Dani, if you like."
 
-[smug] "Of course." He smiled like a man who had known all along, and went on. "The critic turned cook. I read your little goodbye column. Very moving. 'Sometimes you stop judging the meal and start making it.' I nearly wept." He had not. "I've been dying to see what you've done with the place."
+[smug] "Of course." He smiled like a man who had known all along, and went on. "The critic turned cook. I read your little goodbye column, the one they let you run on your way out the door. Very moving. 'Sometimes you stop judging the meal and start making it.' I nearly wept." He had not. "I've been dying to see what you've done with the place."
 
 "Mostly I've tried not to ruin it."
 
