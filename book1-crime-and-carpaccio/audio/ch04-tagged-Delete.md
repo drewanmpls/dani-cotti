@@ -2,7 +2,7 @@
 
 Leo Moretti locked my front door himself. The deadbolt made a sound I'd never heard it make in two summers, a hard flat click, and I realized I had never once locked that door during the day.
 
-The paramedics carried the stretcher out past the garlic braids. Nobody was telling them to hurry anymore. Outside, the band had gone on to "Roll Out the Barrel," and a kid in face paint pressed his nose against the window until his mother pulled him off.
+The paramedics had just run Julian Vance out past the garlic braids on the stretcher, one of them still working on him, and the siren had gone off up Harbor Street toward the highway and the hospital in Grand Marais. Outside, the band had gone on to "Roll Out the Barrel," and a kid in face paint pressed his nose against the window until his mother pulled him off.
 
 "Everybody stay where you are," Leo said. Nobody had moved.
 
@@ -24,7 +24,7 @@ The front door rattled. Leo unlocked it and let in a woman in a navy uniform wit
 
 I said I was glad. It was the first normal thing I'd said in half an hour.
 
-The door rattled again. Chloe Park this time, ponytail pulled tight, tote on her shoulder, black blouse with the sleeves down to her wrists. She'd come over from the VIP tent. She looked at the room, at the Mayor in the corner, at the yellow tape Wren was already unrolling, and walked straight across to Leo.
+The door rattled again. Chloe Park this time, ponytail pulled tight, tote on her shoulder, black blouse. She'd come over from the VIP tent. She looked at the room, at the Mayor in the corner, at the yellow tape Wren was already unrolling, and walked straight across to Leo.
 
 "Chief Moretti. Chloe Park, Mayor Thorne's office." She held out a card. "The Mayor will cooperate fully. Any questions can go through my office."
 
@@ -34,7 +34,15 @@ Leo didn't take the card. [firm] "Through me. She stays."
 
 * * *
 
-"Walk me through it," Leo said. "Don't touch anything."
+Leo's phone went a little after two. He took it by the swinging doors with his back to the room, said "Moretti," and then nothing for a long time, and then "Okay. Thanks."
+
+He came over to Table Seven and crouched beside it so his head was lower than mine.
+
+[quietly] "That was the hospital," he said. "He died about twenty minutes ago. They couldn't get his heart to settle."
+
+I'd known since the floor, I think. I sat there anyway with my hands flat on Table Seven. Somebody's phone was ringing in a purse by the front wall, and nobody answered it. Across the room the Mayor had been watching Leo's face. She didn't ask. Chloe put a hand on her arm.
+
+Leo stood up. "Walk me through it," he said. "Don't touch anything."
 
 Wren had been working Table Four with her camera and a roll of paper evidence bags, and she caught up with us at the swinging doors. The deck oven was still warm. The arugula was where Marco had left it. Somebody's apron was on the floor and I wanted very badly to pick it up.
 
@@ -74,11 +82,11 @@ He didn't answer that. He unclipped the ticket by one corner and dropped it into
 
 He wrote that down.
 
-Then he turned to the marble side station, and to Nonna's pitcher sitting on it, and I told him before he could ask. Filled to the brim at eleven. Two tablespoons on one plate, three at the outside. A little under half now.
+Then he turned to the marble side station, and to Nonna's cruet sitting on it, and I told him before he could ask. Table Four's dressing, made by hand, nobody else's. Filled to the shoulder at eleven. Two tablespoons on one plate, three at the outside. A little under half now.
 
 "Wren measured it," he said. "I saw."
 
-He didn't say what it meant and I didn't ask him. She'd done it first thing, before she touched Table Four, with a funnel and a graduated jar. Now she photographed the pitcher from four sides with a steel ruler standing next to it, covered the top with plastic wrap, and boxed it. She glanced at me once on the way past, quick, not unkind, and went back to work.
+He didn't say what it meant and I didn't ask him. She'd started in the kitchen, before she touched Table Four, and measured every open bottle on the side station with a funnel and a graduated jar, not just mine. Now she photographed the cruet from four sides with a steel ruler standing next to it, covered the top with plastic wrap, and boxed it. She glanced at me once on the way past, quick, not unkind, and went back to work.
 
 * * *
 
@@ -122,7 +130,13 @@ He was on the bench by the walk-in with a clipboard Wren had given him to write 
 
 "Nobody thinks anything yet," Wren said. She'd got down on his level, eye to eye. "Marco. Breathe out first. That's the trick. Everybody forgets to breathe out."
 
-Marco stood up to do it, which was a mistake. His knees went. Wren hooked the stool with her foot and slid it under him without looking, and Leo, from the doorway, said "Get him some water," and she was already up and running the tap.
+Marco stood up to do it, which was a mistake. His knees went. Wren hooked the stool with her foot and slid it under him without looking, and Leo, from the doorway, said "Get him some water."
+
+Chloe Park was behind him in the hall. She'd gone up front for the Mayor's sparkling water, and she had that glass in one hand and a plastic cup of tap water in the other before Wren was off her heels. She came in past Leo's elbow, and he let her. She crouched by the stool, put the cup in Marco's hands and kept her hand around his until he had hold of it.
+
+[gently] "Small sips," she said. "You're okay. Everybody shakes."
+
+Then she took the Mayor's glass back out to the corner.
 
 "For the record," Theo said, from the other end of the bench, [deadpan] "I did say it was a lot of banner for one car." He had his knife roll in his lap.
 
@@ -130,7 +144,7 @@ Marco stood up to do it, which was a mistake. His knees went. Wren hooked the st
 
 "Somebody had to say something."
 
-I asked Leo whether a sixteen-year-old was allowed a parent in the room. "Already done," he said. "Their mom's driving up from Silver Bay." On 61 in July that's fifty minutes or two hours, depending how many campers are towing how many boats, and somewhere on that road a woman I had never met was doing seventy-five in a Buick and probably praying.
+I asked Leo whether a sixteen-year-old was allowed a parent in the room. "Already done," he said. "Their mom's driving up from Silver Bay." On 61 in July that's forty-five minutes or an hour and a half, depending how many campers are towing how many boats, and somewhere on that road a woman I had never met was doing seventy-five in a Buick and probably praying.
 
 Roz Kowalski was on the far side of the tape on the sidewalk, hands in the pockets of her peacoat, the dented thermos from last night tucked into her elbow. Wren looked at Leo. Leo looked at the thermos for longer than he needed to, and nodded.
 
@@ -162,9 +176,13 @@ The Mayor had Wren in front of her. She had taken the blazer off and was holding
 
 [quietly] "He was hard to please." A pause. "I'd hoped to change that."
 
+"When did he first say something was wrong?"
+
+[shaken] "A few minutes in. His mouth. He said it was the capers." She looked at the folded blazer. "[flat] I asked him to stop eating it. Twice. He said he wasn't going to give the kitchen the satisfaction."
+
 "You ordered a salad."
 
-[pleading] "The green salad. No croutons. The house vinaigrette, in a ramekin, on the side." She said it like she was asking for something. The house vinaigrette is a plain red wine one I keep in a bottle in the walk-in with masking tape on the neck. I'd made it Thursday. It had nothing to do with the pitcher. I'd have bet the restaurant on that, and I supposed I was.
+[pleading] "The green salad. No croutons. The house vinaigrette, in a ramekin, on the side." She said it like she was asking for something. The house vinaigrette is a plain red wine one I keep in a bottle in the walk-in with masking tape on the neck. I'd made it Thursday. It had nothing to do with the cruet. I'd have bet the restaurant on that, and I supposed I was.
 
 "Did you taste anything off his plate?"
 
@@ -214,7 +232,7 @@ Babs and Roz were waiting on the sidewalk. The sun was low and coming straight d
 
 "Does it matter?"
 
-It didn't. I was about to say so when I saw Leo over by the squad car on the phone, his back half turned and his head down. He listened a long time. He said "Yeah" twice and "When?" once. Then he put the phone away and looked up the street toward the lake for a while before he came over.
+It didn't. I was about to say so when I saw Leo over by the squad car on the phone, his back half turned and his head down. He listened a long time. He said "Yeah" twice and "When?" once. Then he put the phone away and looked across the park toward the lake for a while before he came over.
 
 He stopped a few feet off, near enough that Roz found something to look at down the street and Babs studied her own sleeve.
 
@@ -226,7 +244,7 @@ His eyebrows went up a little. "You know it?"
 
 "Agatha Christie. And one very bad Gothic novel."
 
-"It's fast. Minutes. Whatever it was, it got into him at that table."
+[quietly] "It doesn't give you long. The mouth goes numb first, then it gets to the heart. Whatever it was, it got into him at that table."
 
 He didn't say what it was in. He let that sit there between us.
 

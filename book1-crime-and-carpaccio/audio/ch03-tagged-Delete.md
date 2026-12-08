@@ -16,9 +16,9 @@ Minneapolis was under a heat advisory, ninety-something and wet, and Sawtooth Co
 
 I made the lemon-caper dressing last, the way Gina's card said to. *Never ahead. Lemon goes sad.*
 
-Cold-pressed olive oil, fresh lemon juice, a spoonful of brined capers bruised under the flat of a knife, flaky salt, cracked pepper. I whisked it in Nonna's chipped glass pitcher and filled it to the brim, since I had a whole day of antipasti ahead of me and didn't plan to make it twice, and set it out on the marble side station just outside the swinging doors, where we finish the cold plates and the servers can reach them.
+The everyday batch went in the blender and into two squeeze bottles for the line, a minute's work. Table Four got the card. Cold-pressed olive oil, fresh lemon juice, a spoonful of brined capers bruised under the flat of a knife, flaky salt, cracked pepper, whisked by hand in a bowl and funneled into Nonna's little chipped glass cruet, enough for four plates in case he sent one back. I filled it to the shoulder, tore off a strip of masking tape, wrote T4 on it and stuck it on the neck, and set it out on the marble side station just outside the swinging doors, where we finish the cold plates and the servers can reach them.
 
-Marco looked into the pitcher. "No truffle oil?"
+Marco looked into the cruet. "No truffle oil?"
 
 [firm] "Not for him." Gina's card allowed a teaspoon if the occasion was worth it, and I had decided this one wasn't. "Julian Vance wrote a whole column once calling truffle oil a crutch. If he wants to be impressed he can be impressed by beef and lemon."
 
@@ -34,7 +34,7 @@ The bell on the back door went. Marco straightened up so fast he nearly put a ho
 
 [flustered] "I've got those. I've got. Here." Marco took the jars off her one at a time, very carefully. "The lupine looks great," he said, and then, hearing himself, "Again. It looks great again."
 
-Annika smiled at him and went back out the way she came. Marco stood holding a mason jar in each hand, and I found something to do with the bread.
+Annika smiled at him. Then she nudged a white bucket of spare lupine through the swinging doors with her foot and under the marble side station. "Spares, in case anything droops. I'll get the bucket later." She went back out the way she came. Marco stood holding a mason jar in each hand, and I found something to do with the bread.
 
 * * *
 
@@ -46,7 +46,7 @@ Last summer I tried to cook through it. Nonna, eighty-one and four foot eleven, 
 
 So at eleven-forty I hung up my apron and pulled the cardigan on against the wind and herded Marco, our two servers and Theo, still in his dish apron, out the front door. [softly] It was the first parade without her. I don't know what I'd expected that to feel like. Mostly it felt like standing on a sidewalk.
 
-Harbor Street was packed, most of it families from the Cities in matching festival T-shirts, plus the retirees who'd staked out folding chairs at dawn. Across the street the VIP tent's pennants were snapping, and behind the tent were the masts in the harbor, and behind those the lake, so bright you had to squint.
+Harbor Street was packed, most of it families from the Cities in matching festival T-shirts, plus the retirees who'd staked out folding chairs at dawn. The wind had come around off the lake, and the T-shirt people stood with their arms folded and their hands pulled up into their sleeves. I had my cardigan cuffs down over my knuckles myself. Across the street the VIP tent's pennants were snapping, and behind the tent were the masts in the harbor, and behind those the lake, so bright you had to squint.
 
 "There she is." Babs was at my elbow. I have never once seen her arrive anywhere. "Her Honor."
 
@@ -57,6 +57,10 @@ Mayor Evelyn Thorne rode on the back of a white convertible in the cream blazer 
 [deadpan] "It's a lot of banner for one car," said Theo, drying his hands on his apron.
 
 Chloe Park walked behind the convertible with her tote on her shoulder, typing, a gold FESTIVAL STAFF band on her wrist. When she got even with Nonna's Table she looked up, found me, and stepped out of the parade onto the curb.
+
+[dry] She looked at Theo first. "Eight feet," she said. "I told her four would read fine from the sidewalk."
+
+Theo nodded, very serious.
 
 "Mr. Conti. The Mayor's joining Mr. Vance for lunch at twelve-thirty. She'll want sparkling water, not still, with lemon. She doesn't eat raw garlic."
 
@@ -104,7 +108,7 @@ Julian Vance came in at twelve twenty-seven.
 
 He was shorter in daylight than he'd been in his headshot, which is true of everyone with a headshot. He'd dressed for the North Shore the way men from Minneapolis think you dress for it: oatmeal linen blazer, white shirt open at the collar, loafers and no socks, sunglasses pushed up into hair arranged to look like wind had done it. He stopped in the doorway to let his eyes adjust and took a long look around the dining room.
 
-The room got quieter. Nobody stops talking at a festival lunch, but the forks slowed down. The retired teachers from Edina at the window table stopped arguing about pickleball. I'd grown up three streets from their school district and knew the matching visors on sight.
+The room got quieter. Nobody stops talking at a festival lunch, but the forks slowed down. The retired teachers from Edina at the window table stopped arguing about pickleball. I'd grown up in their school district and knew the matching visors on sight.
 
 I met him at the host station. If he'd seen me on the dock last night, his face didn't show it.
 
@@ -128,7 +132,7 @@ Then he was back. He took his hand off the binder and smoothed his blazer. "I kn
 
 I walked him to Table Four.
 
-It's the best table in the house, a two-top tucked under the arched window with the marina and the lake right outside it. My grandmother used to save it for anniversaries and proposals. I tried not to think about that while Julian Vance sat down in the chair facing the room and ordered a bottle of Barolo without opening the wine list.
+It's the best table in the house, a two-top tucked under the arched window, with Harbor Park and the marina and the lake right outside it. My grandmother used to save it for anniversaries and proposals. Somebody had set a bud vase on it, one stem of blue delphinium in a glass about the size of a shot glass. One of Annika's from the morning, I figured, and Marco showing off for her. I tried not to think about the proposals while Julian Vance sat down in the chair facing the room and ordered a bottle of Barolo without opening the wine list.
 
 The Mayor came three minutes later without the parade sunglasses and kissed the air near his cheek, and they put their heads together right away. Whatever it was, neither of them was enjoying it. Her smile was tight enough that I could see the cords in her neck.
 
@@ -138,7 +142,7 @@ On my way back to the kitchen I passed the host station. Gina's binder was close
 
 * * *
 
-"He ordered the carpaccio," Marco said, coming through the swinging doors. "And the Mayor's having a green salad, no croutons, dressing on the side, and he made a face about it, and then they started whispering again. Dani. *Dani.* Babs is at the counter pretending to read a menu and it's upside down."
+"He ordered the carpaccio," Marco said, coming through the swinging doors. "And the Mayor's having a green salad, no croutons, dressing on the side, and he made a face about it, and then they started whispering again. Dani. *Dani.* Babs is at the counter pretending to read a menu, and it's upside down, and the Mayor just went down the hall to the restroom and Babs watched her the whole way over the top of it."
 
 [deadpan] "She's been reading menus upside down since 1979. It's a technique." I took the tenderloin out of the reach-in. "Plates."
 
@@ -146,7 +150,7 @@ He got the plates, which had been chilling in the freezer for exactly this. I un
 
 Slicing carpaccio is as close as I get to meditating. You can't hurry it and you can't think about anything else, or you lose the end of a finger. The knife goes through the cold beef in one long pull, and a slice thin enough to see light through peels away and curls on the blade, and you lay it down on the plate, and you do it again, overlapping, until the plate is gone under them.
 
-I pressed the slices flat with the back of a spoon. Then I carried the plate out to the marble side station, gave the pitcher a stir, and spooned the dressing over the beef in a slow spiral. Baby arugula. Lemon wedges on the side. Last, long pale curls of twenty-four-month Parmigiano-Reggiano, shaved off the wedge with a vegetable peeler, the way Nonna did it.
+I pressed the slices flat with the back of a spoon. Then I carried the plate out to the marble side station, gave the cruet a shake, and spooned the dressing over the beef in a slow spiral. Baby arugula. Lemon wedges on the side. Last, long pale curls of twenty-four-month Parmigiano-Reggiano, shaved off the wedge with a vegetable peeler, the way Nonna did it.
 
 She would have turned the plate a quarter inch before it went out, just to have the last word. I turned it a quarter inch.
 
@@ -154,7 +158,7 @@ She would have turned the plate a quarter inch before it went out, just to have 
 
 I carried it across the room myself, past the Edina teachers and past Babs and her upside-down menu, under the garlic braids and the oregano, to Table Four.
 
-Vance was swirling his Barolo and scrolling on his phone. Across from him the Mayor was pushing lettuce around her plate.
+The Mayor was back from the restroom and pushing lettuce around her plate. Vance had a little silver pill case open beside the bread board. He tipped a white tablet into his palm, swallowed it with his water and snapped the case shut, and the Mayor watched him do it. He went back to his phone.
 
 "Beef carpaccio," I said, and set it down. "Aunt Gina's recipe. Seared tenderloin, lemon-caper dressing, arugula, aged Parmigiano."
 
@@ -168,33 +172,53 @@ Vance chewed slowly. He swallowed. He touched the corner of his mouth with his n
 
 "The lemon," he said, "is aggressive."
 
-I'd heard worse. I opened my mouth to say so.
+[dry] I said thank you. It seemed to annoy him, and I'm not proud of how much I liked that. Then I went back to the kitchen, because there were eleven tickets on the rail and the deck oven was running hot again.
 
-Then I saw his face. He was frowning, but not like a critic frowns. He put two fingers to his lips. "That's odd," he said, in a different voice entirely. "My mouth is... it's tingling. It's gone numb."
+* * *
 
-[concerned] "Julian?" The Mayor put her fork down. "Julian, are you all right?"
+Every table was full and the line went out the door past the rooster. I had three lake trout going, and a walleye sandwich for a man at Table Nine who wanted to know if the walleye was local.
 
-He didn't answer. His hand went to his chest. He reached for his water and his fingers shook so hard the ice rattled in the glass. He tried to stand, and his knee caught the table leg, and the whole two-top jumped.
+Marco came through the doors with an empty pitcher.
+
+"He's eating it," he said. "Dani. He's eating all of it."
+
+[dry] "Critics do that. Then nobody can say they didn't give it a fair chance."
+
+[nervously] "He says his mouth's gone numb. He told our server the capers are fizzing." Marco held the pitcher under the tap. "He keeps touching his lips. The Mayor asked him twice if he was all right, and he said it was the capers and took another bite."
+
+[flat] "Capers don't fizz."
+
+[panicked] "I know. Now he wants lemon slices in the water. Do we have slices? We have wedges. Is a wedge okay?"
+
+I thought about going out there. I'd like to say I thought about it hard. Mostly I thought that a man who had called my lemon aggressive could get his water from Marco, and I went back to the walleye.
+
+A little before one, out in the dining room, the Mayor said "Julian?" in a voice I'd never heard her use, high and young, and every conversation in the place stopped.
+
+I went out through the doors.
+
+Vance was half out of his chair, gray in the face and shining with sweat, one hand flat on his chest and two fingers at his lips. [shaken] "Something's wrong," he said, to nobody. "My heart's doing something." He tried to get the rest of the way up, and his knee caught the table leg, and the whole two-top jumped.
 
 The Barolo glass tipped over and hit the edge of the bread board, and the bowl snapped off the stem, and the wine ran out across the checkered cloth.
 
 "Call 911!" That was me. I heard it. "Marco! *Now.*"
 
-[shaken] Julian Vance made a sound I'm not going to describe. Then he fell forward, face down into the carpaccio, and his forehead came to rest on the Parmigiano.
-
-[softly] He didn't move after that.
+[shaken] Julian Vance made a sound I'm not going to describe. He folded forward over the table, and his forehead came down on the last curl of Parmigiano on his plate. Then he slid sideways out of the chair and took a corner of the cloth with him onto the terracotta.
 
 * * *
 
 [quietly] The Mayor stood up so fast her chair went over backward. After that I only have pieces.
 
-Doris, one of the Edina teachers, a retired school nurse, pushing past me to put two fingers on his neck, and then looking up, and shaking her head. Marco in the kitchen doorway with the phone at his ear, white as flour, saying *Nonna's Table, Harbor Street, please hurry, please* over and over. Babs walking very calmly to the front door and turning the sign around to CLOSED.
+Doris, one of the Edina teachers, a retired school nurse, down on her knees on the floor beside him with two fingers on his neck. [firm] "There's a pulse," she said. "It's all over the place. Help me turn him." Marco in the kitchen doorway with the phone at his ear, white as flour, saying *Nonna's Table, Harbor Street, he said his mouth was numb and then he fell down, please hurry* over and over. Babs walking very calmly to the front door and turning the sign around to CLOSED.
 
 Outside, the band was still playing.
 
-The sirens came up Harbor Street four minutes later, working their way through the parade crowd. Two paramedics with a stretcher. Behind them, ducking under the garlic braids, Leo Moretti.
+The sirens came up Harbor Street four minutes later, working their way through the parade crowd. Two paramedics with a stretcher. Doris told them what she had in three sentences and got out of the way. One of them knelt and started saying "Julian. Julian, can you hear me," loud and level. The other looked up at the Mayor and asked what he'd eaten and whether he took anything.
 
-Same navy shirt as yesterday. Yesterday he'd looked at my sign like it had disappointed him. Now he looked at the room, slowly, one end to the other: the chair on its back, the broken glass, the wine in the cloth, the man over the plate.
+[shaken] "The carpaccio," the Mayor said. "And a pill. At the table. I don't know what it was."
+
+Behind them, ducking under the garlic braids, came Leo Moretti.
+
+Same navy shirt as yesterday. Yesterday he'd looked at my sign like it had disappointed him. Now he looked at the room, slowly, one end to the other: the chair on its back, the broken glass, the wine in the cloth, the paramedics on the floor, and the plate.
 
 Then he found me, standing next to all of it in my apron and cardigan, holding the vegetable peeler. I didn't remember picking it up. I put it down on the nearest table.
 
@@ -208,10 +232,10 @@ Yesterday I had been Mr. Conti.
 
 "Chief."
 
-He looked down at the carpaccio, at the curl of cheese by Julian Vance's still face, and then back at me. "I need you to tell me exactly what was on that plate."
+He looked down at the plate. There wasn't much left on it: a smear of dressing, a few leaves of arugula, the two lemon wedges he'd never touched. He'd eaten nearly all of it. Then Leo looked back at me. "I need you to tell me exactly what was on that plate."
 
 I started to. Beef, lemon, olive oil, capers, arugula, cheese. Gina's recipe, the same for thirty years.
 
-But past his shoulder, through the open kitchen doors, I could see the marble side station, and Nonna's chipped glass pitcher on it in the noon light. I'd filled it to the brim at eleven. I'd used two tablespoons, maybe, on one plate.
+But past his shoulder, through the open kitchen doors, I could see the marble side station, and Nonna's chipped glass cruet on it in the window light, my strip of tape still on the neck. I'd filled it to the shoulder at eleven. I'd used two tablespoons, maybe, on one plate.
 
 [quietly] It was a little under half full.

@@ -2,7 +2,7 @@
 
 [warm] The bakery down Harbor Street had started its first batch of cardamom rolls, and the smell came up through the floorboards and under my bedroom door.
 
-I lay there and enjoyed the sun on the quilt. Something on the fish-house roof had the gulls in a full riot, the kind of screaming that usually means one of them found a whole bun. Out past the breakwall an ore boat, rust-red, was either moving or not; I gave it a good minute and still couldn't tell. Festival tomorrow. Restaurant today, and tomorrow, and presumably until I died or sold it, and Nonna's clock on the dresser said 6:41, which felt early to be deciding how I felt about any of that.
+I lay there and enjoyed the sun on the quilt. Something on the fish-house roof had the gulls in a full riot, the kind of screaming that usually means one of them found a whole bun. Out past the breakwall an ore boat, rust-red, was either moving or not; I gave it a good minute and still couldn't tell. Across the harbor, at the end of the point, the lighthouse had already switched itself off for the day and stood there white against the water, the way it had every summer morning I'd ever spent in this room. Festival tomorrow. Restaurant today, and tomorrow, and presumably until I died or sold it, and Nonna's clock on the dresser said 6:41, which felt early to be deciding how I felt about any of that.
 
 My grandmother had slept in this room for fifty years. Every summer when I was a kid, my parents put me on the bus north from Edina with a duffel bag while they worked in the Cities, and I used to sneak in here at six to watch her braid her hair. She'd do it without a mirror, talking the whole time, usually about someone at church. Her reading glasses were still on the nightstand. Her rosary still hung on the hook by the door, and the little ceramic saint still stood on the windowsill facing the lake. Nonna said he had kept three generations of Contis off the rocks, and she said it every time a storm came in. I hadn't moved any of it, and I'd stopped pretending I was going to.
 
@@ -12,7 +12,7 @@ I got up, put on jeans and the Fair Isle cardigan with the hole starting at one 
 
 At the bottom, propping the alley door open to the morning, sat the cast-iron rooster. Nonna bought him at a church rummage sale in 1974 for a dollar. He has a chipped comb and a smug look, and he holds the door, which is more than you can say for most things that cost a dollar. I patted his head on the way by. I don't tell people that.
 
-Nonna's glass pitcher sat on the shelf above the prep table, the squat one with the chip in the spout. I filled it at the tap for no reason except that she used to, stood there holding it, and poured it out again.
+Nonna's little glass cruet sat on the shelf above the prep table, the squat one with the chip in the spout. She used it for the dressing she made by hand, for the tables she cared about. I rinsed it at the tap for no reason except that she used to, stood there holding it, and set it back.
 
 * * *
 
@@ -80,7 +80,7 @@ Marco drifted to the front window after that. Annika Halvorsen's flower shop was
 
 He stayed at the window. I went to do inventory.
 
-Dry storage is a narrow room off the back of the kitchen, with a bare bulb on a chain and metal shelving up to the ceiling. Flour on the floor in forty-pound sacks. A wall of San Marzanos. Nonna's oregano hanging from a nail, drying, though it had been dry for a year and I just didn't have the heart. On the top shelf, behind the good anchovies, was the one bottle of imported white truffle oil I allowed myself, small and dark, the gold seal still on it. I counted the anchovies, the capers, the canned tuna nobody ordered, and wrote it all on the back of a delivery slip.
+Dry storage is a narrow room off the back of the kitchen, with a bare bulb on a chain and metal shelving up to the ceiling. Flour on the floor in forty-pound sacks. A wall of San Marzanos. Nonna's oregano hanging from a nail, drying, though it had been dry for a year and I just didn't have the heart. On the top shelf, behind the good anchovies, was the one bottle of imported white truffle oil I allowed myself, saved for occasions, small and dark, the gold seal still on it. I counted the anchovies, the capers, the canned tuna nobody ordered, and wrote it all on the back of a delivery slip.
 
 There's a list in my head of things in this building I keep meaning to fix. The gasket on the walk-in. The third stair. The hot-water tap in the prep sink that runs cold for a full minute first. The bracket on the left side of that top shelf, which had bent outward sometime in the spring and stuck out at an angle and caught my sleeve whenever I reached past it. I added the walk-in gasket to the delivery slip, because that one costs money, and left the rest in my head, where they were comfortable.
 

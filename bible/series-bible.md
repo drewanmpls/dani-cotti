@@ -2,16 +2,19 @@
 
 *By Everett Allen. Starring Daniele "Dani" Conti. Sawtooth Cove, Minnesota.*
 
-**Canon change (Andrew, 2026-12-07):** the protagonist is Daniele "Dani" Conti, a bisexual man (formerly written as Danielle). Leo is openly gay. The .docx v5 still shows the old version; this markdown is current.
+**Canon change (Andrew, 2026-12-07):** the protagonist is Daniele "Dani" Conti, a bisexual man (formerly written as Danielle). Leo is openly gay. This markdown is the only current bible.
 
-Converted from `Everett_Allen_Dani_Conti_Series_Bible-v5.docx`. The Book 1 chapter outline lives in `book1-crime-and-carpaccio/outline.md` and its recipe in `book1-crime-and-carpaccio/recipe.md`.
+Converted from the old v5 .docx, now kept in `bible/archive/` for history only (it still says Knife River Cove and Danielle). The Book 1 chapter outline lives in `book1-crime-and-carpaccio/outline.md` and its recipe in `book1-crime-and-carpaccio/recipe.md`.
 
 ## Setting
-- **Sawtooth Cove, Minnesota:** a fictional salt-and-pine harbor town on Lake Superior's North Shore in Cook County, on Highway 61 between the real towns of Tofte and Grand Marais, roughly 90 miles (an hour and a half to two hours, longer in July traffic) up the shore from Duluth. Real neighbors for texture, never private businesses: Tofte, Lutsen, Cascade River State Park, Grand Marais, Silver Bay, Two Harbors (farther down the shore).
+- **Sawtooth Cove, Minnesota:** a fictional salt-and-pine harbor town on Lake Superior's North Shore in Cook County, on Highway 61 between the real towns of Tofte and Grand Marais, roughly 95 miles (about two hours, longer in July traffic) up the shore from Duluth, between Lutsen and Cascade River, with the Sawtooth ridges rising a mile or two behind town. Real neighbors for texture, never private businesses: Tofte, Lutsen, Cascade River State Park, Grand Marais, Silver Bay, Two Harbors (farther down the shore).
 - **The Sawtooths (setting texture):** the town sits under the Sawtooth Mountains, a 30-mile volcanic ridge (about 1.1 billion years old, from the Midcontinent Rift, later carved by glaciers) that runs roughly from Tofte to Grand Marais inside Superior National Forest. The ridges look like a row of leaning books or a handsaw's teeth. Each rises at a gentle angle from the lake on the southeast side, then drops off in a sheer cliff on the inland northwest side, so a lakeside climb is steady and the far edge is dangerous and hidden by birch, spruce and fir. River gorges cut through the ridges to the lake, and the Superior Hiking Trail runs along the ridgelines above town.
+- **Why "Sawtooth" (town lore):** in 1902, when the settlement applied for a post office, its two founding fishing families couldn't agree whether to call it Haugen's Landing (Norwegian) or Sundberg Cove (Swedish). After a winter of arguing, the town named itself for the one thing nobody owned: the ridges behind it. Babs, the unofficial historian, tells it; the old grudge echoes in the fight over who owns Harbor Street. (Family names are placeholders Claude chose; Andrew can rename them.)
 - **Geography as plot device:** Highway 61 squeezes through a narrow shelf between the lake and the ridges, so one rockslide, blizzard or washed-out river bridge can cut the Cove off from Duluth (southwest) and Grand Marais (northeast). Use it for storms, isolation and slow arrivals (the BCA and medical examiner come up from Duluth).
 - **Climate:** Even in peak July, Lake Superior keeps afternoons crisp and breezy (upper 60s to low 70s °F), with water near 50°F. Twin Cities visitors come north to escape summer heat.
 - **Nonna's Table:** the trattoria, in a converted 1920s brick mercantile on Harbor Street overlooking the marina. Dani's sunlit apartment is directly above the kitchen.
+- **Harbor Park:** the open lawn with the bandstand by the marina, directly across Harbor Street from Nonna's Table, so nothing blocks the arched window's view of the harbor. Annika's flower shop and the gift shop sit across the street a little west of it. During the Harbor Festival the VIP tent goes up here; at Christmas it holds the mistletoe and market booths.
+- **Sawtooth Cove Lighthouse:** a white tower at the end of the rocky point across the harbor, visible from Dani's bedroom window (planted Ch 1, jigsaw Ch 5). Scene of the Book 1 climax (Ch 21-22).
 - **Purl & Page:** Babs Kowalski's yarn and bookshop, next door.
 - **Signature feature:** every novel pairs a seasonal North Shore murder with Aunt Gina Conti's handwritten Italian recipe binder, and ends with a kitchen-tested recipe at the back of the book.
 
@@ -32,7 +35,7 @@ Converted from `Everett_Allen_Dani_Conti_Series_Bible-v5.docx`. The Book 1 chapt
 ## Four-book seasonal arc
 
 ### Book 1: Crime & Carpaccio (Summer Harbor Festival, July)
-During the July Harbor Festival, ruthless Minneapolis food critic Julian Vance drops dead face-first into a platter of Dani's signature beef carpaccio. With Nonna's Table threatened with closure and Marco under suspicion, Dani digs through decades of small-town secrets to catch the killer.
+During the July Harbor Festival, ruthless Minneapolis food critic Julian Vance collapses over a plate of Dani's signature beef carpaccio and dies before the day is out. With Nonna's Table threatened with closure and Marco under suspicion, Dani digs through decades of small-town secrets to catch the killer.
 - **Cover props:** (Daniele cover, 2026-12-07) brick dining room, red-and-white checkered tablecloths, hanging garlic braids and herbs, arched window over sailboats, harbor pennants and a festival tent; Aunt Gina's Recipes binder, crusty bread, carpaccio with arugula, shaved cheese and lemon wedges, a tipped cracked wine glass with spilled red wine. Dani (short dark beard) wears a patterned (Fair Isle style) cardigan over an apron and holds a magnifying glass.
 - **Recipe:** Aunt Gina's Classic Beef Carpaccio with Shaved Parmigiano & Truffle Oil.
 
@@ -49,7 +52,7 @@ A snowy February brings a high-profile celebrity winter wedding between two groo
 - **Recipe:** Creamy Meyer Lemon & Lake Superior Shrimp Linguini for Two.
 
 ### Book 4: Mistletoe & Marinara (Christmas Eve Feast)
-Snow blankets Harbor Street for the annual Christmas Eve Feast of the Seven Fishes. When a Scrooge-like developer threatening to foreclose on Nonna's Table is found murdered beneath the town-square mistletoe, Dani must unwrap a holiday conspiracy before Christmas morning.
+Snow blankets Harbor Street for the annual Christmas Eve Feast of the Seven Fishes. When a Scrooge-like developer threatening to foreclose on Nonna's Table is found murdered beneath the Harbor Park mistletoe, Dani must unwrap a holiday conspiracy before Christmas morning.
 - **Cover props:** snowy exterior of Nonna's Table with garland, bows and mistletoe over glowing windows; wintry harbor and festive market booths; Dani (charcoal wool peacoat, green knit scarf and beanie) leaning toward the harbor and holding a magnifying glass low; a red-wax-sealed "FORECLOSURE" envelope, a smaller magnifying glass, steaming marinara pasta with basil, mistletoe and a cinnamon-stick mug.
 - **Recipe:** Aunt Gina's Secret Slow-Simmered Sunday Marinara Sauce.
 
