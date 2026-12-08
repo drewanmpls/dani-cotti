@@ -21,6 +21,7 @@ Andrew asked for a recheck after other threads worked on these notes. Checked ag
 - Still open: Wren measuring the cruet "first thing" before anyone told her it mattered (2); the two cardigans in Ch 5 (3); Duluth "an hour and a half" in Ch 6 vs the bible's "about two hours" (5); the unexplained "party of two" in Ch 1, which nothing in the new outline pays off (7); "three streets from their school district" in Ch 3 (10); style guide line 24 still says "her comparisons" for Dani (11).
 - Judgment call, not a slip: Chloe and Vance both saying "Danielle" (8) is deliberate in the log. It still pairs her with the victim's rudeness, so the original suggestion stands as a suggestion.
 - New: the bible blurb (series-bible.md line 38) still says Vance "drops dead face-first into a platter." He now dies at the hospital.
+- **Fixed later on Dec 8 (Andrew said yes):** slips 2, 3, 4, 5, 10 and 11, plus the bible blurb, in the chapters, audio copies, bible, style guide and log. Still open: "party of two" (7) needs Andrew to say who added the second seat.
 - Not a slip: the bud vase is delphinium when the morning centerpieces were yarrow, daisies and lupine. Dani's "One of Annika's from the morning, I figured" is wrong, and a careful reader can catch it. That's a fair-play clue that the vase came later, so keep it.
 
 ## The short verdict

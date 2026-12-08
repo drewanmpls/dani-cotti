@@ -35,7 +35,7 @@ Converted from the old v5 .docx, now kept in `bible/archive/` for history only (
 ## Four-book seasonal arc
 
 ### Book 1: Crime & Carpaccio (Summer Harbor Festival, July)
-During the July Harbor Festival, ruthless Minneapolis food critic Julian Vance drops dead face-first into a platter of Dani's signature beef carpaccio. With Nonna's Table threatened with closure and Marco under suspicion, Dani digs through decades of small-town secrets to catch the killer.
+During the July Harbor Festival, ruthless Minneapolis food critic Julian Vance collapses over a plate of Dani's signature beef carpaccio and dies before the day is out. With Nonna's Table threatened with closure and Marco under suspicion, Dani digs through decades of small-town secrets to catch the killer.
 - **Cover props:** (Daniele cover, 2026-12-07) brick dining room, red-and-white checkered tablecloths, hanging garlic braids and herbs, arched window over sailboats, harbor pennants and a festival tent; Aunt Gina's Recipes binder, crusty bread, carpaccio with arugula, shaved cheese and lemon wedges, a tipped cracked wine glass with spilled red wine. Dani (short dark beard) wears a patterned (Fair Isle style) cardigan over an apron and holds a magnifying glass.
 - **Recipe:** Aunt Gina's Classic Beef Carpaccio with Shaved Parmigiano & Truffle Oil.
 

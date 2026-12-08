@@ -86,7 +86,7 @@ Then he turned to the marble side station, and to Nonna's cruet sitting on it, a
 
 "Wren measured it," he said. "I saw."
 
-He didn't say what it meant and I didn't ask him. She'd done it first thing, before she touched Table Four, with a funnel and a graduated jar. Now she photographed the cruet from four sides with a steel ruler standing next to it, covered the top with plastic wrap, and boxed it. She glanced at me once on the way past, quick, not unkind, and went back to work.
+He didn't say what it meant and I didn't ask him. She'd started in the kitchen, before she touched Table Four, and measured every open bottle on the side station with a funnel and a graduated jar, not just mine. Now she photographed the cruet from four sides with a steel ruler standing next to it, covered the top with plastic wrap, and boxed it. She glanced at me once on the way past, quick, not unkind, and went back to work.
 
 * * *
 

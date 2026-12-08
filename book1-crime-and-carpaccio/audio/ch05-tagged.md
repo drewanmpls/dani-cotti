@@ -20,7 +20,7 @@ Roz knocked once and came in with a mug the size of a soup bowl. [flat] "Coffee.
 
 [flat] "There's food on the step," she said, and went out.
 
-There was a lot of food on the step. By the time I got downstairs in yesterday's jeans and the cardigan, the Kowalskis' front porch looked like a potluck that had arrived without its people. The Lions Club ladies had left a foil pan of scalloped potatoes and ham, labeled in marker, with reheating instructions and, underneath, the word *Courage*. Annika's mother had sent a tater tot hotdish with the tots laid out in perfect rings, which I took to mean she was worried. A loaf of banana bread had come from the Lutheran church with a card signed by the altar guild, and under the signatures someone had written, *We are praying for the kitchen.*
+There was a lot of food on the step. By the time I got downstairs in yesterday's jeans and the Fair Isle cardigan, the Kowalskis' front porch looked like a potluck that had arrived without its people. The Lions Club ladies had left a foil pan of scalloped potatoes and ham, labeled in marker, with reheating instructions and, underneath, the word *Courage*. Annika's mother had sent a tater tot hotdish with the tots laid out in perfect rings, which I took to mean she was worried. A loaf of banana bread had come from the Lutheran church with a card signed by the altar guild, and under the signatures someone had written, *We are praying for the kitchen.*
 
 "Not for you," Babs said behind me. "For the kitchen. Marge was very particular. They're not taking sides until Leo does." She handed me a plate. "Eat the potatoes. Here's what I've got so far. Hank Olson didn't take the boat out this morning, which hasn't happened since his knee. The Mayor's making a statement at eleven at the bandstand. There's a man from the Duluth TV station parked on Harbor Street since seven with a van and a thermos. And my cousin Lorraine in Superior called me at six-fifteen to ask is it true you poisoned a man with *olive oil*."
 
@@ -114,7 +114,7 @@ The Mayor was in navy today. Pearl studs. Her hair had been put back together. S
 
 [dry] A local business. She didn't say Nonna's Table and she didn't look toward it.
 
-"The Summer Harbor Festival will continue as planned. The safety of our residents and visitors is paramount. Out of an abundance of caution, my office will be reviewing food-service permits for all Harbor Street establishments, effective immediately."
+"The Summer Harbor Festival will continue as planned. The safety of our residents and visitors is paramount. Out of an abundance of caution, my office will be reviewing sidewalk and sign permits for all Harbor Street establishments, effective immediately."
 
 A little stir went through the crowd. Everybody there knew which establishment was going to get reviewed first. Behind me a man said [muttering] "Well, that's one way to put it," and his wife said [hushed] "Shh."
 
@@ -172,7 +172,7 @@ She stopped. She took off her glasses and let them hang on the chain. For a seco
 
 "The good machine."
 
-[deadpan] "The Contessa. Three o'clock. I'll make the good espresso." She picked up the bag again. "And wear the cardigan with the pockets. This is a pockets kind of conversation."
+[deadpan] "The Contessa. Three o'clock. I'll make the good espresso." She picked up the bag again. "And wear the gray cardigan, the one with the pockets. This is a pockets kind of conversation."
 
 "It's upstairs at the restaurant," I said. "Behind the tape."
 

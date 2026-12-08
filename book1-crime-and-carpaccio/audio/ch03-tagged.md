@@ -108,7 +108,7 @@ Julian Vance came in at twelve twenty-seven.
 
 He was shorter in daylight than he'd been in his headshot, which is true of everyone with a headshot. He'd dressed for the North Shore the way men from Minneapolis think you dress for it: oatmeal linen blazer, white shirt open at the collar, loafers and no socks, sunglasses pushed up into hair arranged to look like wind had done it. He stopped in the doorway to let his eyes adjust and took a long look around the dining room.
 
-The room got quieter. Nobody stops talking at a festival lunch, but the forks slowed down. The retired teachers from Edina at the window table stopped arguing about pickleball. I'd grown up three streets from their school district and knew the matching visors on sight.
+The room got quieter. Nobody stops talking at a festival lunch, but the forks slowed down. The retired teachers from Edina at the window table stopped arguing about pickleball. I'd grown up in their school district and knew the matching visors on sight.
 
 I met him at the host station. If he'd seen me on the dock last night, his face didn't show it.
 
