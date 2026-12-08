@@ -74,11 +74,11 @@ He didn't answer that. He unclipped the ticket by one corner and dropped it into
 
 He wrote that down.
 
-Then he turned to the marble side station, and to Nonna's pitcher sitting on it, and I told him before he could ask. Filled to the brim at eleven. Two tablespoons on one plate, three at the outside. A little under half now.
+Then he turned to the marble side station, and to Nonna's cruet sitting on it, and I told him before he could ask. Table Four's dressing, made by hand, nobody else's. Filled to the shoulder at eleven. Two tablespoons on one plate, three at the outside. A little under half now.
 
 "Wren measured it," he said. "I saw."
 
-He didn't say what it meant and I didn't ask him. She'd done it first thing, before she touched Table Four, with a funnel and a graduated jar. Now she photographed the pitcher from four sides with a steel ruler standing next to it, covered the top with plastic wrap, and boxed it. She glanced at me once on the way past, quick, not unkind, and went back to work.
+He didn't say what it meant and I didn't ask him. She'd done it first thing, before she touched Table Four, with a funnel and a graduated jar. Now she photographed the cruet from four sides with a steel ruler standing next to it, covered the top with plastic wrap, and boxed it. She glanced at me once on the way past, quick, not unkind, and went back to work.
 
 * * *
 
@@ -164,7 +164,7 @@ The Mayor had Wren in front of her. She had taken the blazer off and was holding
 
 "You ordered a salad."
 
-[pleading] "The green salad. No croutons. The house vinaigrette, in a ramekin, on the side." She said it like she was asking for something. The house vinaigrette is a plain red wine one I keep in a bottle in the walk-in with masking tape on the neck. I'd made it Thursday. It had nothing to do with the pitcher. I'd have bet the restaurant on that, and I supposed I was.
+[pleading] "The green salad. No croutons. The house vinaigrette, in a ramekin, on the side." She said it like she was asking for something. The house vinaigrette is a plain red wine one I keep in a bottle in the walk-in with masking tape on the neck. I'd made it Thursday. It had nothing to do with the cruet. I'd have bet the restaurant on that, and I supposed I was.
 
 "Did you taste anything off his plate?"
 

@@ -18,7 +18,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Sterling** is Book 4's developer.
 - **New recurring cast (Andrew, 2026-12-07):** Roz Kowalski (Babs's wife, retired Coast Guard; can help check Hank's alibi in Ch 11), Officer Wren Halloran (Leo's deputy, trans woman; first appears Ch 4), Theo Lindqvist (Marco's brother, 16, trans boy, dishwasher). Book 3 wedding has two grooms. See style guide representation rules.
 - **Chloe and Vance (decided 2026-12-07):** she handled restaurant PR clients at her Twin Cities firm; he recognized her name on the grant paperwork.
-- **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed the dressing pitcher instead, and took the bottle. Her gold FESTIVAL STAFF wristband tore on the bent dry-storage shelf bracket.
+- **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed Table Four's small dressing batch in Nonna's cruet instead, and took the bottle. Only Vance's plate was at risk (Andrew, 2026-12-08): other diners' dressing was in squeeze bottles, and she assumed the truffle oil Dani saves for occasions was for the critic. Her gold FESTIVAL STAFF wristband tore on the bent dry-storage shelf bracket.
 
 ### Timeline
 | Ch | Day | Time | Event |
@@ -31,10 +31,10 @@ The project manager updates this after every chapter. Writers and editors read i
 | 2 | | ~7:00 to 10:15 p.m. | Festival-eve fish fry at the marina. Chloe at the VIP tent with wristbands. Mayor's hand on Sterling's arm. Hank sour at the beer tent. Babs and Roz leave together ~9:15 (Roz carrying the thermos). |
 | 2 | | ~10:15 p.m. | Dani sees Vance and Hank arguing on the fuel dock. Vance looks up the dock, smiles at her, walks toward the Harbor Point Inn whistling. |
 | 3 | Festival Saturday | 5:00 a.m. | Dani sears the tenderloin (slept badly). |
-| 3 | | ~11:00 a.m. | Dressing made in Nonna's chipped glass pitcher, filled to the brim; set on the marble side station. **T4: NO TRUFFLE** ticket clipped to the rail above the pass, visible from the hall. Annika delivers centerpieces. |
+| 3 | | ~11:00 a.m. | Everyday dressing into squeeze bottles; Table Four's batch hand-whisked in Nonna's little chipped glass cruet (enough for four plates), filled to the shoulder, "T4" on masking tape on the neck; set on the marble side station. **T4: NO TRUFFLE** ticket clipped to the rail above the pass, visible from the hall. Annika delivers centerpieces. |
 | 3 | | 11:40 a.m. | Parade. All staff outside. Chloe (gold STAFF band, left wrist) breaks off, goes in to use the restroom (down the hall past the kitchen), gone a long time; comes out tugging her left sleeve over her wrist. |
 | 3 | | 12:27 p.m. | Vance arrives; thumb along the binder's inner sleeve; cannoli memory. Mayor joins ~12:30. Binder later found closed. |
-| 3 | | Lunch | One bite; numb, tingling mouth; collapses face-first into the carpaccio; Barolo glass cracks on the bread board. Paramedics ~4 min after 911, then Leo. Pitcher barely half full. |
+| 3 | | Lunch | One bite; numb, tingling mouth; collapses face-first into the carpaccio; Barolo glass cracks on the bread board. Paramedics ~4 min after 911, then Leo. T4 cruet a little under half full. |
 
 ### Places
 - **Nonna's Table:** 1920s brick mercantile on Harbor Street. Arched window at Table Four (two-top, red-and-white checkered cloth). Garlic braids over the pass and in the doorway. Terracotta floor. Marble side station just outside the swinging kitchen doors. Ticket rail above the pass. Host station: binder on a brass stand, reservation tablet beside it, drawer underneath (Sterling's letters). Restroom down the hall past the kitchen. Back door to the alley with a bell and screen door. Deck oven. Rooster doorstop (1974 church rummage sale, $1, chipped comb).
@@ -76,7 +76,7 @@ The project manager updates this after every chapter. Writers and editors read i
 | Binder sleeve holds loose cards | Ch 1 | Ch 18 |
 | Blue VIP vs gold FESTIVAL STAFF wristbands | Ch 2 | Ch 10, Ch 20 |
 | Vance and Hank fighting on the fuel dock | Ch 2 | Ch 6, Ch 11 |
-| Pitcher full at 11:00, half empty after one plate | Ch 3 | Ch 12, Ch 15 |
+| T4 cruet full at 11:00, half empty after one plate | Ch 3 | Ch 12, Ch 15 |
 | T4: NO TRUFFLE ticket visible from the hall | Ch 3 | Ch 10, Ch 20 |
 | Chloe's long bathroom break; tugs left sleeve over wrist | Ch 3 | Ch 15, Ch 20 |
 | Vance's thumb on the binder sleeve; binder found closed | Ch 3 | Ch 18 |
@@ -86,7 +86,7 @@ The project manager updates this after every chapter. Writers and editors read i
 ## Open questions
 - **Mechanics to settle in later beat sheets (from the Ch 1-3 line edit):**
   - The Ch 10 wristband scrap shows only blue and gold, so it could be a VIP or STAFF band. Only in Ch 20 does Dani realize which (gold = STAFF).
-  - Why the pitcher is half empty: Chloe poured off dressing to make room for the poison. Vance's plate was the first carpaccio of the service. Revise the motive for taking the bottle to "hide premeditation," not "protect others."
+  - Why the T4 cruet is half empty: Chloe poured off dressing to make room for the poison (where she poured it is an unused clue). The cruet was only for Vance's plate. Revise the motive for taking the bottle to "hide premeditation," not "protect others."
   - The Mayor's "dressing on the side" was the house vinaigrette, not the lemon-caper dressing. Say so when it next comes up.
   - The Mayor needs on-page opportunity before Ch 15 (e.g., a trip to the restroom past the side station after 12:30), or Ch 15 rules her out on timing.
   - Hank's alibi (Ch 11) must cover the parade window as well as lunch; he was docking at 11:40.
@@ -97,6 +97,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Geography fixes from the map review (Andrew decided, 2026-12-08):**
   1. Distance: about 95 miles from Duluth (bible, style guide, log updated).
   2. Ch 4: Leo "looked across the park toward the lake" (was "up the street").
+- **Poison delivery change (Andrew, 2026-12-08):** the poisoned dressing is no longer a shared pitcher. Dani hand-makes a small Table Four batch (Aunt Gina's card, no truffle) in Nonna's little chipped glass cruet, taped "T4"; everyone else's dressing comes from squeeze bottles. Ch 1 plants the cruet (Nonna's dressing for the tables she cared about) and the truffle oil "saved for occasions." Ch 1, 3, 4, 5 and the audio copies updated.
   3. Town-name history (Andrew picked, 2026-12-08): in 1902 the two founding fishing families couldn't agree on Haugen's Landing vs. Sundberg Cove for the post office, so the town named itself for the ridges nobody owned. Not on the page yet; Babs should tell it in a later chapter. Family names are placeholders.
   4. Lighthouse planted on Ch 1's first page (bedroom window) and in the Ch 5 jigsaw. It's a tower on the point.
   5. Ch 4: Silver Bay drive is "forty-five minutes or an hour and a half" (was "fifty minutes or two hours").
@@ -114,7 +115,7 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 | Ch | Day | Time | Event |
 | --- | --- | --- | --- |
 | 4 | Saturday | ~12:50 p.m. | Leo locks the front door; sorts the room (Edina teachers with Doris, Mayor by window, Marco and Theo on kitchen bench, Daniele at Table Seven, which wobbles). Wren Halloran arrives with the evidence kit. Chloe leaves her card (Leo refuses it) and sits with the Mayor. |
-| 4 | | Afternoon | Kitchen walk-through. Wren bags the pitcher, plate, Barolo bottle and glass pieces; Leo bags the T4: NO TRUFFLE ticket. Pitcher measured ("Wren measured it. I saw."). Kitchen empty during parade; back door unlocked in daytime; nobody heard the bell. Daniele lists visitors (Annika ~11:00, Mayor and Chloe Friday, delivery driver Friday, Babs, Chloe's restroom visit mid-parade). He tells Leo about the Friday fuel-dock fight (Leo writes "Olson") and Vance's cannoli remark. Mayor's salad dressing was house vinaigrette (made Thursday, masking tape on bottle neck, in walk-in). Leo wants Chloe's statement Monday morning. |
+| 4 | | Afternoon | Kitchen walk-through. Wren bags the T4 cruet, plate, Barolo bottle and glass pieces; Leo bags the T4: NO TRUFFLE ticket. Cruet measured ("Wren measured it. I saw."). Kitchen empty during parade; back door unlocked in daytime; nobody heard the bell. Daniele lists visitors (Annika ~11:00, Mayor and Chloe Friday, delivery driver Friday, Babs, Chloe's restroom visit mid-parade). He tells Leo about the Friday fuel-dock fight (Leo writes "Olson") and Vance's cannoli remark. Mayor's salad dressing was house vinaigrette (made Thursday, masking tape on bottle neck, in walk-in). Leo wants Chloe's statement Monday morning. |
 | 4 | | 6:00 p.m. | BCA crime-scene team (Duluth) arrives. Restaurant sealed through the weekend. Daniele and Marco told not to leave the Cove; "the plate came off your station." Wren walks Daniele up the back stairs (they open into the kitchen) to pack. He goes to Babs and Roz's. |
 | 4 | | ~7:00 p.m. | Leo gets a preliminary call from the Duluth ME's office: aconite (not confirmed; days for the lab). No food or drink named. |
 | 5 | Sunday | Morning to ~2:00 p.m. | Fog, burning off by ten. Casseroles on the Kowalskis' step. 214 notifications; Claire texts at 11:48 p.m. Saturday ("Don't read the comments. Call me when you want to."), Daniele: "Too late. Thank you. Not yet." Harbor Street: Dottie crosses the street; Walt leaves smoked chub on the step; Marco and Annika on the curb. 11:00 Mayor's statement at the bandstand: "local business," food-service permit review "effective immediately." Sterling watches the restaurant. Chloe offers sympathy in 11 seconds. Daniele lists Hank, Mayor, Sterling on a receipt; asks Babs about Vance. |
@@ -148,7 +149,7 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 | Arvo left Hank in Oct 1992 | Ch 6 | Ch 11 |
 
 ### Line-edit changes and additions (Ch 4-6, 2026-12-08)
-- Ch 4: Leo asks "You didn't think to call it in?" about the fuel-dock fight (he hadn't seen Daniele since). Wren measures the pitcher first, then covers and boxes it. Only Chloe walked the kitchen Friday (fire marshal's checklist). Chloe's statement: Leo asks for tomorrow, Chloe says the Mayor has Sunday events, "Monday, then. Morning." The Lindqvists' mother waits out back at 6 p.m. Wren was right outside the kitchen door during Leo's "That'd be a lie" speech. Chloe shows no reaction to the delay (the line editor cut four lines that pointed at her).
+- Ch 4: Leo asks "You didn't think to call it in?" about the fuel-dock fight (he hadn't seen Daniele since). Wren measures the cruet first, then covers and boxes it. Only Chloe walked the kitchen Friday (fire marshal's checklist). Chloe's statement: Leo asks for tomorrow, Chloe says the Mayor has Sunday events, "Monday, then. Morning." The Lindqvists' mother waits out back at 6 p.m. Wren was right outside the kitchen door during Leo's "That'd be a lie" speech. Chloe shows no reaction to the delay (the line editor cut four lines that pointed at her).
 - Ch 5: the pocketed cardigan hangs in the sealed apartment; Babs says "The Contessa" (it sits on the back counter at Purl & Page). Daniele was interviewed by two state investigators (a woman and a man), three times since Saturday.
 - Ch 6: Babs went to the library before Friday's fish fry to check Vance's book-jacket photo. Babs sits on the stool behind the register only for a long story (bad hip). Roz was in Milwaukee for the third day of the 1989 rain. Babs guessed about Hank's mood: "Maybe somebody phoned. Maybe somebody sent a letter." Ch 11 must answer this.
 
@@ -176,7 +177,7 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 Prose-only revision answering an outside critique (stock similes, "that's a different sentence" tags, parenthetical asides, aphorism scene exits, checklist regional detail, uniform rhythm). Plot, clues, timeline, killer and every clue object are unchanged. Small changes to what is on the page:
 - **Ch 1:** As a boy Dani rode the bus north from Edina. Nonna said the ceramic saint kept the Contis off the rocks "every time a storm came in" (saint still unnamed). The binder sleeve also holds a Lions Club raffle ticket with a note about anchovies. Dani's repair list: walk-in gasket, third stair, prep-sink hot tap, the bent top-shelf bracket (the bracket is now one item in that list; still left side, still catches sleeves). Chloe's kitchen walk is unchanged.
 - **Ch 2:** The drunk tourist Leo turns around is "a sunburned man in a fishing hat" (no Packers jersey). The wristbands are described the same; Dani no longer comments on them. Roz's thermos named here as one she carried all weekend.
-- **Ch 3:** The three classic cars are no longer "driven by men named Gary"; Chloe returns "somewhere around the third car" (still gone a long time; still tugs her left sleeve). Babs knows Leo's truck and barber. The pitcher is "a little under half full" (matches Ch 4).
+- **Ch 3:** The three classic cars are no longer "driven by men named Gary"; Chloe returns "somewhere around the third car" (still gone a long time; still tugs her left sleeve). Babs knows Leo's truck and barber. The T4 cruet is "a little under half full" (matches Ch 4).
 - **Ch 4:** Chloe's long black sleeves are mentioned when she walks in, not as a scene ending. Table Seven has wobbled since May. Wren's line is now "With him you have to listen to what he leaves out." Dani forgot socks when packing. The chapter ends with Dani saying someone should bring the sign in; Babs: "Tomorrow. Walk."
 - **Ch 5:** Dani's old Strib editor took a buyout before his layoff and lives in Albuquerque; a commenter called WalleyeDad. Lighthouse jigsaw in the Kowalskis' spare room. Dottie's funeral lemon bar was from a magazine. Roz stays home during the Harbor Street walk. Dani writes Marco on the suspect receipt and crosses him out. The Plymouth/Maple Grove place names are gone.
 - **Ch 6:** The cookie tin is described as a faded Christmas tin with sleighs and a red horse (still Swedish in spirit; not named). The radio reads the marine forecast. The chapter now ends with Dani asking how hot Babs's oven gets ("I'm going to need to bake something"), which leads into Ch 7's focaccia cover. Doreen Prill and the afghan are unchanged.

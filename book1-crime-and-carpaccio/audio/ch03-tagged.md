@@ -16,9 +16,9 @@ Minneapolis was under a heat advisory, ninety-something and wet, and Sawtooth Co
 
 I made the lemon-caper dressing last, the way Gina's card said to. *Never ahead. Lemon goes sad.*
 
-Cold-pressed olive oil, fresh lemon juice, a spoonful of brined capers bruised under the flat of a knife, flaky salt, cracked pepper. I whisked it in Nonna's chipped glass pitcher and filled it to the brim, since I had a whole day of antipasti ahead of me and didn't plan to make it twice, and set it out on the marble side station just outside the swinging doors, where we finish the cold plates and the servers can reach them.
+The everyday batch went in the blender and into two squeeze bottles for the line, a minute's work. Table Four got the card. Cold-pressed olive oil, fresh lemon juice, a spoonful of brined capers bruised under the flat of a knife, flaky salt, cracked pepper, whisked by hand in a bowl and funneled into Nonna's little chipped glass cruet, enough for four plates in case he sent one back. I filled it to the shoulder, tore off a strip of masking tape, wrote T4 on it and stuck it on the neck, and set it out on the marble side station just outside the swinging doors, where we finish the cold plates and the servers can reach them.
 
-Marco looked into the pitcher. "No truffle oil?"
+Marco looked into the cruet. "No truffle oil?"
 
 [firm] "Not for him." Gina's card allowed a teaspoon if the occasion was worth it, and I had decided this one wasn't. "Julian Vance wrote a whole column once calling truffle oil a crutch. If he wants to be impressed he can be impressed by beef and lemon."
 
@@ -146,7 +146,7 @@ He got the plates, which had been chilling in the freezer for exactly this. I un
 
 Slicing carpaccio is as close as I get to meditating. You can't hurry it and you can't think about anything else, or you lose the end of a finger. The knife goes through the cold beef in one long pull, and a slice thin enough to see light through peels away and curls on the blade, and you lay it down on the plate, and you do it again, overlapping, until the plate is gone under them.
 
-I pressed the slices flat with the back of a spoon. Then I carried the plate out to the marble side station, gave the pitcher a stir, and spooned the dressing over the beef in a slow spiral. Baby arugula. Lemon wedges on the side. Last, long pale curls of twenty-four-month Parmigiano-Reggiano, shaved off the wedge with a vegetable peeler, the way Nonna did it.
+I pressed the slices flat with the back of a spoon. Then I carried the plate out to the marble side station, gave the cruet a shake, and spooned the dressing over the beef in a slow spiral. Baby arugula. Lemon wedges on the side. Last, long pale curls of twenty-four-month Parmigiano-Reggiano, shaved off the wedge with a vegetable peeler, the way Nonna did it.
 
 She would have turned the plate a quarter inch before it went out, just to have the last word. I turned it a quarter inch.
 
@@ -212,6 +212,6 @@ He looked down at the carpaccio, at the curl of cheese by Julian Vance's still f
 
 I started to. Beef, lemon, olive oil, capers, arugula, cheese. Gina's recipe, the same for thirty years.
 
-But past his shoulder, through the open kitchen doors, I could see the marble side station, and Nonna's chipped glass pitcher on it in the noon light. I'd filled it to the brim at eleven. I'd used two tablespoons, maybe, on one plate.
+But past his shoulder, through the open kitchen doors, I could see the marble side station, and Nonna's chipped glass cruet on it in the noon light, my strip of tape still on the neck. I'd filled it to the shoulder at eleven. I'd used two tablespoons, maybe, on one plate.
 
 [quietly] It was a little under half full.

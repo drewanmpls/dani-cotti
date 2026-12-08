@@ -12,7 +12,7 @@ I got up, put on jeans and the Fair Isle cardigan with the hole starting at one 
 
 At the bottom, propping the alley door open to the morning, sat the cast-iron rooster. Nonna bought him at a church rummage sale in 1974 for a dollar. He has a chipped comb and a smug look, and he holds the door, which is more than you can say for most things that cost a dollar. I patted his head on the way by. I don't tell people that.
 
-Nonna's glass pitcher sat on the shelf above the prep table, the squat one with the chip in the spout. I filled it at the tap for no reason except that she used to, stood there holding it, and poured it out again.
+Nonna's little glass cruet sat on the shelf above the prep table, the squat one with the chip in the spout. She used it for the dressing she made by hand, for the tables she cared about. I rinsed it at the tap for no reason except that she used to, stood there holding it, and set it back.
 
 * * *
 
@@ -80,7 +80,7 @@ Marco drifted to the front window after that. Annika Halvorsen's flower shop was
 
 He stayed at the window. I went to do inventory.
 
-Dry storage is a narrow room off the back of the kitchen, with a bare bulb on a chain and metal shelving up to the ceiling. Flour on the floor in forty-pound sacks. A wall of San Marzanos. Nonna's oregano hanging from a nail, drying, though it had been dry for a year and I just didn't have the heart. On the top shelf, behind the good anchovies, was the one bottle of imported white truffle oil I allowed myself, small and dark, the gold seal still on it. I counted the anchovies, the capers, the canned tuna nobody ordered, and wrote it all on the back of a delivery slip.
+Dry storage is a narrow room off the back of the kitchen, with a bare bulb on a chain and metal shelving up to the ceiling. Flour on the floor in forty-pound sacks. A wall of San Marzanos. Nonna's oregano hanging from a nail, drying, though it had been dry for a year and I just didn't have the heart. On the top shelf, behind the good anchovies, was the one bottle of imported white truffle oil I allowed myself, saved for occasions, small and dark, the gold seal still on it. I counted the anchovies, the capers, the canned tuna nobody ordered, and wrote it all on the back of a delivery slip.
 
 There's a list in my head of things in this building I keep meaning to fix. The gasket on the walk-in. The third stair. The hot-water tap in the prep sink that runs cold for a full minute first. The bracket on the left side of that top shelf, which had bent outward sometime in the spring and stuck out at an angle and caught my sleeve whenever I reached past it. I added the walk-in gasket to the delivery slip, because that one costs money, and left the rest in my head, where they were comfortable.
 

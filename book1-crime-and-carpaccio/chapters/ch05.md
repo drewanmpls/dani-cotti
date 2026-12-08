@@ -142,7 +142,7 @@ The yarn was Babs's idea. She'd put it down in front of me and said "Wind that,"
 
 When I was at the paper I used to come home from a meal and put it back together at my desk, in order, from the bread basket on. Not what I tasted. What happened. Who ordered, who walked in, which plate went where, how long it took, what came back to the kitchen. That's how you catch a restaurant lying. Kitchens fib about sauces all the time; they're much worse at fibbing about the clock.
 
-So I started on the back of the receipt. *11:00, dressing in pitcher, full. 11:40, parade, everyone out.* The kitchen empty, the back door on its bell and screen, and I couldn't remember hearing the bell, only a convertible. *12:27, Vance.* Then the binder. His thumb going along the edge of the sleeve inside the cover like he knew exactly where it was. Gina's cannoli. The lemon zest in the ricotta. *Nobody else did that.*
+So I started on the back of the receipt. *11:00, T4 dressing in cruet, full. 11:40, parade, everyone out.* The kitchen empty, the back door on its bell and screen, and I couldn't remember hearing the bell, only a convertible. *12:27, Vance.* Then the binder. His thumb going along the edge of the sleeve inside the cover like he knew exactly where it was. Gina's cannoli. The lemon zest in the ricotta. *Nobody else did that.*
 
 I stopped winding.
 
