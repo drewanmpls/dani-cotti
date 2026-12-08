@@ -1,6 +1,6 @@
 # PROPOSAL: Revised outline, Book 1 Ch 7 to 24
 
-**Status: proposal only, not canon,** except where marked canon below. **Update 2026-12-08:** the bucket clue (questions 7 and 9b) is now canon (Andrew said yes): Ch 3, outline and log. Question 8 is settled: keep dosing the truffle oil during the parade (the main fix below), now in the outline and log. Question 9a was settled separately by the Ch 3 death rework (commit 3a445de). Written 2026-12-08 for Andrew's approval. The canon outline is still `../outline.md`; nothing here changes the bible, the log or any chapter until Andrew says yes.
+**Status: proposal only, not canon,** except where marked canon below. **Update 2026-12-08:** the bucket clue (questions 7 and 9b) is now canon (Andrew said yes): Ch 3, outline and log. Question 8 is settled: keep dosing the truffle oil during the parade (the main fix below), now in the outline and log. Question 5 is settled too (inspector plus the Mayor's pivot). All of Andrew's calls are answered; the rest of this file still waits on his approval to replace the canon Ch 7 to 24 outline. Question 9a was settled separately by the Ch 3 death rework (commit 3a445de). Written 2026-12-08 for Andrew's approval. The canon outline is still `../outline.md`; nothing here changes the bible, the log or any chapter until Andrew says yes.
 
 **Built on:** the continuity log as of 2026-12-08, the T4 cruet method, Vance's heart condition, the two-families town-name story, and Andrew's kitchen-suspects pick as written into the outline and log today (commit af47b1b): Annika in the back door at about 11:45 with a bud vase of blue delphinium, the Mayor down the hall at about 12:35, Sterling out of the kitchen with "never left the tent" kept in Ch 16.
 
@@ -40,8 +40,9 @@
 
 ### 5. The Monday reopening (Ch 9)
 **Problem:** Ch 5 puts the food permit under review "effective immediately," yet Dani serves dinner Monday.
-**Fix:** City Hall doesn't issue restaurant food licenses; the state does. A state health inspector out of Duluth comes Monday morning (a death at a restaurant brings one anyway), goes through the kitchen and clears it. Dry aside: the Mayor's "review" was a press release. What the city can pull is the sidewalk-sign permit Leo called "a formality on Monday" in Ch 2, and it does: the A-frame comes in. Monday dinner is a short menu and a thin room (Babs and Roz, Walt, two of the Edina teachers), which sets up the packed room in Ch 24.
-- **Check before drafting:** confirm that a Cook County restaurant is licensed by the state health department and not the county. If it's the county, swap "state" for "county" and keep the scene.
+**Fix (Andrew chose, 2026-12-08):** City Hall never held the food license. In Minnesota that belongs to the state health department or a local health agency it delegates to (Andrew's research). On the page, keep it simple: "the health inspector, up from Duluth," with no agency named. The inspector goes through the kitchen Monday morning and clears it.
+- **The Mayor stays sharp, not foolish.** She always knew the city couldn't pull a food license; Sunday's "review" was there to put distance between her and Nonna's Table in front of the cameras, and it worked. Monday she issues a statement welcoming "the state's thorough review" and quietly pulls the sidewalk-sign permit Leo called "a formality on Monday" in Ch 2, the one thing the city does control. The A-frame comes in.
+- Monday dinner is a short menu and a thin room (Babs and Roz, Walt, two of the Edina teachers), which sets up the packed room in Ch 24.
 
 ### 6. Hank's secret (Ch 11)
 **Problem:** exposing the 1990s smuggling run also exposes Vance's own father.
@@ -79,7 +80,7 @@
 | --- | --- | --- |
 | 7 | Room Service | **Sunday evening.** Dani in Roz's old Coast Guard sweater, sleeves too long (his pocketed cardigan is behind the tape). Doreen Prill lets him help box the searched suite for the sister. He takes the critic's measure of the room: linen blazers, a dog-eared Duluth guidebook from the 1990s, and the heart-pill bottle in the toiletry bag, which he notes and doesn't understand. Doreen mentions the girl from the Mayor's office called twice about "the festival packet." Hook: as he's leaving, Doreen says, "There's something in the safe. He left it with me Friday." |
 | 8 | Too Many Cooks | **Sunday night.** The desk-safe envelope: files on the Mayor (her hidden stake in the LLC buying Sterling's lots; grant draw sheets whose numbers don't add up), on Sterling (the LLC and his offers), and on Hank (notes headed *Lucky Strike, October 1992*). Also a clipping of one of Vance's old pans with a PR firm's press release stapled to it (plant for Ch 20; no name Dani recognizes). Dani photographs it all and makes Doreen call Leo. Leo pulls up out front as Dani slips out the side porch. Dani reads all three as blackmail. Hook: Dani sends Leo the last photo and walks home along the harbor with the Mayor's name on top of every page in his head. (Keep the draw sheets in the scene as plain office paperwork; don't point the narration at who filled them in.) |
-| 9 | Knife Work | **Monday.** State health inspector clears the kitchen by ten; the city pulls the sign permit, and the A-frame comes in. Babs tells the town-name story (Haugen's Landing vs. Sundberg Cove, 1902) while they bring it in. Short-menu dinner, thin room. Late, Dani copies the binder's loose sleeve cards into his notebook, including a cannoli card in a hand he doesn't know. Hook: the white truffle oil is gone from the top shelf in dry storage. |
+| 9 | Knife Work | **Monday.** The health inspector up from Duluth clears the kitchen by ten. The Mayor's office welcomes "the state's thorough review" and pulls the sidewalk-sign permit; the A-frame comes in. Babs tells the town-name story (Haugen's Landing vs. Sundberg Cove, 1902) while they bring it in. Short-menu dinner, thin room. Late, Dani copies the binder's loose sleeve cards into his notebook, including a cannoli card in a hand he doesn't know. Hook: the white truffle oil is gone from the top shelf in dry storage. |
 | 10 | Dry Storage | A torn scrap of festival wristband on the bent bracket, blue and gold, which could be a VIP band or a STAFF band. Dani lists who had either: the Mayor, Chloe, Sterling, the festival committee, Annika's vendor crew. He tells Leo about the missing bottle; Leo bags the scrap. Hook: someone was in his dry storage, and whoever it was took the one thing nobody but Dani ever touches. |
 | 11 | Red Herring | At the marina Dani confronts Hank aboard the *Lucky Strike*. Hank admits Vance's letter came Tuesday: tell the truth about October 1992 or Vance would. Roz confirms the Coast Guard stop and that Arvo took the blame. Hank's alibi holds for both windows: docking at 11:40 in front of half the town, and at the fuel dock through lunch. Hook: Hank asks Dani whether Vance's sister knows any of it, and Dani realizes nobody has told her anything. |
 | 12 | Bitter Greens | Leo catches Dani at the marina and warns him off over takeout in the squad car (the meatball verdict comes up and is postponed again). The slip: poison only in the T4 cruet, and the ME says Vance's heart is why it was so fast. "Whoever did this knew which bottle was his. Maybe knew about his heart." Hook: Dani thinks of the pill bottle, and of who in town could have known. |
@@ -133,11 +134,12 @@ All small; none changes a clue already planted.
 4. **Ch 4:** no change needed. Dani didn't see Annika's 11:45 visit or the Mayor's walk, so his visitor list can stay as it is; Ch 13 and Ch 14 bring them out.
 5. **Ch 4 (if 9a):** times shift about fifteen minutes.
 
-## Part 4: Andrew's calls
-- **8:** keep today's order (truffle oil first, ticket seen on the way back from the restroom) or switch to the Friday dosing.
-- **9a:** rewrite Ch 3 so Vance eats for about fifteen minutes, or keep the one-bite death and lean on the heart condition alone.
-- **9b:** add the bucket so the Mayor's clearance holds up, or keep Theo's truffle-oil gap alone (my read: alone, it doesn't clear her).
-- **5:** fine to have the state inspector overrule the Mayor's "review"? It makes Thorne look a little foolish early, which may or may not be what he wants for the series' civic antagonist.
+## Part 4: Andrew's calls (all settled 2026-12-08)
+- **8:** keep the parade dosing (Chloe in dry storage first, ticket read on the way back). In the log and outline.
+- **9a:** settled by the Ch 3 death rework (he eats for 15 to 20 minutes, dies at the hospital).
+- **9b:** add the bucket. In Ch 3, the log and the outline.
+- **5:** the inspector clears the kitchen; the Mayor pivots smoothly and pulls only the sign permit.
+- **Still open:** approval of this whole Ch 7 to 24 outline to replace the canon one.
 
 ## Part 5: Critic's notes on the revised plan
 - Hooks and quoted lines in the table are placeholders for the beat sheets, written to avoid the voice guide's "aphorism exits" and "spotlit clues." Beat sheets should still run the AI-tells list.
