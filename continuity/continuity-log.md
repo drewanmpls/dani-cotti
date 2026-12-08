@@ -20,6 +20,8 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Chloe and Vance (decided 2026-12-07):** she handled restaurant PR clients at her Twin Cities firm; he recognized her name on the grant paperwork.
 - **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed Table Four's small dressing batch in Nonna's cruet instead, and took the bottle. Only Vance's plate was at risk (Andrew, 2026-12-08): other diners' dressing was in squeeze bottles, and she assumed the truffle oil Dani saves for occasions was for the critic. Her gold FESTIVAL STAFF wristband tore on the bent dry-storage shelf bracket.
 
+- **Vance's heart (Andrew, 2026-12-08):** Vance has a known irregular heartbeat and takes daily heart pills. It's why the aconite kills him so quickly. Chloe could know it from her restaurant PR days. Plant: Dani sees the pill bottle in Vance's Harbor Point Inn suite in Ch 7 and understands it later; the medical examiner can confirm it in a line. Suggested, not yet decided: in Ch 3 he eats over 15-20 minutes with numb lips before collapsing, and is pronounced dead at the hospital.
+
 ### Timeline
 | Ch | Day | Time | Event |
 | --- | --- | --- | --- |
