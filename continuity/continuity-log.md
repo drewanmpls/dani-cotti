@@ -174,3 +174,6 @@ Prose-only revision answering an outside critique (stock similes, "that's a diff
 ### Canon detail: Nonna's cardigan (Andrew, 2026-12-08)
 - Daniele's Fair Isle cardigan (hole starting at one elbow) was Nonna's. He wears it because it reminds him of her. Show it quietly: a touch of the sleeve, someone else noticing, never explained in a speech. Ch 1-6 already mention the cardigan; do not retcon those lines, let later chapters carry the meaning. (He packed it in Ch 4 and wears it on the page in Ch 5.)
 
+### Theo (Andrew, 2026-12-08; planned for Ch 9, not yet drafted)
+- Theo (16, Marco's brother, a trans boy) gets three quiet beats in Ch 9: the "THEO" embroidered chef's coat his mother brings and her introducing him to the inspector as "my son Theo"; Theo telling Daniele himself that Marco "was the first person to call me Theo, and he practiced in the mirror first"; and Wren privately offering to back him up if anyone gives him grief. All on Theo's terms, no deadname, no reveal or joke. See beats/ch09.md.
+
