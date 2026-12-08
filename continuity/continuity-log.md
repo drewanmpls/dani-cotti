@@ -97,7 +97,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Geography fixes from the map review (Andrew decided, 2026-12-08):**
   1. Distance: about 95 miles from Duluth (bible, style guide, log updated).
   2. Ch 4: Leo "looked across the park toward the lake" (was "up the street").
-  3. **Still open:** a bit of fictional history for why the town is named Sawtooth. Andrew wants it; text not chosen yet.
+  3. Town-name history (Andrew picked, 2026-12-08): in 1902 the two founding fishing families couldn't agree on Haugen's Landing vs. Sundberg Cove for the post office, so the town named itself for the ridges nobody owned. Not on the page yet; Babs should tell it in a later chapter. Family names are placeholders.
   4. Lighthouse planted on Ch 1's first page (bedroom window) and in the Ch 5 jigsaw. It's a tower on the point.
   5. Ch 4: Silver Bay drive is "forty-five minutes or an hour and a half" (was "fifty minutes or two hours").
   6. The Mayor and Chloe call it "the official residence"; others, like Babs, say "What official residence? It's her house." Outline Ch 13 updated; use it when Ch 13 is drafted.
