@@ -99,7 +99,7 @@ The project manager updates this after every chapter. Writers and editors read i
 
 ## Open questions
 - **Mechanics to settle in later beat sheets (from the Ch 1-3 line edit):**
-  - The Ch 10 wristband scrap shows only blue and gold, so it could be a VIP or STAFF band. Only in Ch 20 does Dani realize which (gold = STAFF).
+  - The Ch 10 wristband scrap shows only blue and gold, so it could be a VIP or STAFF band. Wren mentions in passing in Ch 18 that it's "the gold kind, like the staff wore"; Dani puts it together in Ch 20.
   - Why the T4 cruet is half empty: Chloe poured off dressing to make room for the poison (where she poured it is an unused clue). The cruet was only for Vance's plate. Revise the motive for taking the bottle to "hide premeditation," not "protect others."
   - The Mayor's "dressing on the side" was the house vinaigrette, not the lemon-caper dressing. Say so when it next comes up.
   - The Mayor needs on-page opportunity before Ch 15. Decided 2026-12-08: her 12:35 walk down the hall, seen by Babs. **Planted in Ch 3 (2026-12-08)**, with Annika's bud vase on Table Four and Vance's heart pill.
@@ -111,7 +111,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Geography fixes from the map review (Andrew decided, 2026-12-08):**
   1. Distance: about 95 miles from Duluth (bible, style guide, log updated).
   2. Ch 4: Leo "looked across the park toward the lake" (was "up the street").
-- **Plot holes from the critic's read of the outline (2026-12-08, Andrew agreed to log; fixes are suggestions, not canon):**
+- **Plot holes from the critic's read of the outline (2026-12-08). All six resolved 2026-12-08 by the revised Ch 7 to 24 outline Andrew approved; see "Revised Ch 7 to 24 (canon)" at the end of this log.**
   1. **Binder and flash drive (Ch 17-19):** Ch 18 deduces the drive is in the binder, but Ch 17 already stole it, so what does Ch 19 decode? And how did the thief know to take the binder? Suggested: a coded note on one of Gina's cards points to where the drive is hidden; the theft loses the original, Dani's backup transcription saves him.
   2. **Why the lighthouse (Ch 21):** nothing sends Chloe there in a storm. Suggested: the drive's hiding place is the lighthouse, so she and Dani race for the same thing.
   3. **Vance's suite (Ch 7-8):** police would search a murder victim's room by Sunday. Suggested: the BCA took the laptop; Doreen lets Dani in to collect something; he finds paper files they skipped.
@@ -183,7 +183,7 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 - **Present year:** the 1989 and 1992 dates imply roughly 2026; "thirty years" figures (Vance's career, Gina's recipe) depend on it.
 - **Daniele's church:** Ch 5 has a fellow parishioner, Dottie, and the family has a rosary and a ceramic saint, so Catholic; the Lutheran altar guild only sends banana bread. Confirm.
 - **The Mayor's opportunity** near the side station: decided (12:35 walk down the hall, seen by Babs), on the page in Ch 3 since 2026-12-08.
-- **Monkshood source** (Ch 13) and the **Chloe/Vance link** (PR client, grant paperwork) are still to be shown before the reveal.
+- **Monkshood source** (Ch 13) and the **Chloe/Vance link** (PR client, grant paperwork): **resolved 2026-12-08** in the revised outline. Monkshood from the Mayor's garden bed, which Chloe as staff is in and out of (Ch 13, Ch 16); the link via the press release from her old firm in Vance's envelope (Ch 8) and the press kit (Ch 14), paid off in Ch 20.
 
 ### Canon backstory change: the layoff (Andrew, 2026-12-08)
 - Daniele lost his critic job at the big Minneapolis paper when it laid off most of its writers (based on the real Star Tribune layoffs). He then came north to help Nonna ("a sabbatical," his parents' spin). This replaces the earlier "left the paper two years ago." Timeline unchanged: six years as critic, came north two years ago, Nonna died last fall.
@@ -224,3 +224,16 @@ Andrew said yes to reworking the death scene. Ch 3, Ch 4, their audio copies and
 - **Ch 5:** Duluth headline is now CHEF'S COLD DISH: CRITIC STRICKEN AT TABLE FOUR (he died at the hospital).
 - **Ch 4 Chloe kindness:** when Marco's knees go and Leo says "Get him some water," Chloe (in the hall with the Mayor's sparkling water) brings Marco a plastic cup of tap water, Leo lets her into the kitchen, she closes his hands around it: "Small sips. You're okay. Everybody shakes." Wren no longer runs the tap.
 - **Open:** making sleeve-tugging Chloe's habit from Ch 1 (critic's fuller fix) is not done; Andrew approved the Ch 3 cover only.
+
+## Revised Ch 7 to 24 (canon, Andrew approved 2026-12-08)
+The outline's Ch 7 to 24 rows were replaced. Reasoning in `book1-crime-and-carpaccio/proposals/outline-ch07-24-revised.md`. None of this is on the page yet.
+- **Binder and drive:** Vance never put a drive in the binder. At 12:27 (Ch 3) he slipped a cannoli card "as I remember them," in his own hand and signed "J.," into the sleeve. Monday night (Ch 9) Dani copies the loose sleeve cards into his notebook (he has been transcribing Gina's cards since Nonna died), including that card, unrecognized. Chloe steals the binder Wednesday night (Ch 17) because Babs told a reporter in Ch 14 that Vance went to it first; she can't read the card. Ch 18 Dani finds it in his notebook; Ch 19 the differences from Gina's real card plus Babs's memory (Julian ate Gina's covered plates on the lighthouse stairs so Arvo wouldn't see) point to the lighthouse.
+- **The drive:** in the lighthouse on the point, taped in a spare pill bottle on Julian's step. Vance went there Friday night after the fuel-dock fight (pry marks on the tower door hasp).
+- **Vance's suite:** the BCA searched it Saturday night and took the laptop, phone and notebooks. Sunday evening Doreen Prill lets Dani help box it for the sister in Arizona; he sees the heart-pill bottle in the toiletry bag (Ch 7). Vance left a sealed envelope in the Inn's front-desk safe Friday; the day clerk never told the state people (Ch 8). Contents: the Mayor's LLC stake and the grant draw sheets, Sterling's LLC and offers, Hank's *Lucky Strike, October 1992* notes, and a clipping of an old Vance pan with a press release from Chloe's former Twin Cities PR firm stapled to it. Dani photographs it and makes Doreen call Leo; Leo arrives out front as Dani leaves by the side porch.
+- **Leo's Ch 12 slip:** poison only in the T4 cruet, none in the squeeze bottles; the ME says the heart condition is why it was so fast. "Whoever did this knew which bottle was his. Maybe knew about his heart." Story level only.
+- **Monday reopening (Ch 9):** City Hall never held the food license. "The health inspector, up from Duluth," no agency named, clears the kitchen by ten. The Mayor welcomes "the state's thorough review" and pulls only the sidewalk-sign permit (the Ch 2 "formality on Monday"); the A-frame comes in, and goes back out in Ch 24. Short menu, thin room.
+- **Hank's secret (Ch 11):** an October 1992 Coast Guard stop found untaxed cargo on the old *Lucky Strike*. Hank kept his boat and name; Arvo took the blame, lost his place on every boat, and left by Christmas. Vance's letter (reached Hank the Tuesday before the festival): say it out loud, or I will. Roz, working out of Duluth then, confirms the stop. Hank tells the truth at the Anchor in Ch 23.
+- **Mayor's clearance (Ch 20):** Theo's empty truffle-oil spot just before noon plus the oily bucket at about 12:05; she was in the convertible for the parade and her 12:35 walk was too late.
+- **Endgame:** Chloe resigns Thursday and plans to leave for the Cities at first light. A squall; Leo and Wren on a storm call down Highway 61. Dani texts Leo where he's going and why, believing Chloe can't read the card. Chloe has watched the restaurant since the break-in and follows his flashlight. She confesses at the top; Leo and Wren arrest her; the binder is in her car. The drive proves her embezzlement; about the Mayor it holds only notes, so Thorne stays mayor.
+- **New minor names and bits (log when drafted):** a substitute Friday produce driver (in Grand Marais all Saturday with a flat; Ch 10, cleared Ch 11); a man from the Cities claiming to be Vance's producer (Ch 9; Leo in Ch 12: the real one is in Brooklyn, and this man has done it at two other crime scenes); the walk-in compressor dies (Ch 15); the Mayor's garden hosted a festival brunch for about forty people (Ch 16).
+- **Rhythm rules for Ch 7 onward:** in the outline ("Rhythm rules"). Uneven chapter lengths, buried clues, small red herrings, stray talk, 0 to 2 parentheticals, action endings.
