@@ -145,3 +145,7 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 - **The Mayor's opportunity** near the side station is still unplanted (needed before Ch 15).
 - **Monkshood source** (Ch 13) and the **Chloe/Vance link** (PR client, grant paperwork) are still to be shown before the reveal.
 
+### Canon backstory change: the layoff (Andrew, 2026-12-08)
+- Daniele lost his critic job at the big Minneapolis paper when it laid off most of its writers (based on the real Star Tribune layoffs). He then came north to help Nonna ("a sabbatical," his parents' spin). This replaces the earlier "left the paper two years ago." Timeline unchanged: six years as critic, came north two years ago, Nonna died last fall.
+- **Not yet reflected on the page.** Ch 1 says "a Minneapolis weekly" (and Ch 3 and Ch 5 reference a goodbye column, "Sometimes you stop judging the meal and start making it," plus the line "left the paper"). To match, change "weekly" to the big paper, and a layoff makes the goodbye column a farewell piece. Ch 5's "Star Tribune-adjacent" headline joke and the "when I was at the paper" line in Ch 5 already fit. Real-event details await the research thread; update Ch 1, Ch 3 and Ch 5 together once Andrew confirms how explicit to be about the real paper.
+
