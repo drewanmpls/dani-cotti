@@ -4,50 +4,91 @@ The project manager updates this after every chapter. Writers and editors read i
 
 ## Book 1: Crime & Carpaccio
 
+> Book 1 is 24 chapters (~65,000 words). The original Ch 1 is archived at `book1-crime-and-carpaccio/source/old-ch01-murder.md` and was reworked into Ch 3.
+
+### Decided facts (not yet on the page)
+- **Killer:** Chloe Park (embezzling from the harborfront redevelopment grant; Vance found out). Keep this out of every chapter until Ch 22.
+- **Vance's birth name:** Julian Väänänen, a fisherman's son; bused tables at Nonna's Table as a teen; Aunt Gina fed him; his father crewed for Hank Olson.
+- **Dani:** left the paper two years ago to help Nonna; Nonna died last fall. Second summer in the Cove, first running it alone.
+- **Aunt Gina:** Nonna's sister-in-law; died years ago.
+- **Mayor's secret:** hidden stake in the LLC buying Sterling's east-end lots (grant inflates their value). Not murder. Dani can't prove it; Thorne stays mayor.
+- **Sterling** is Book 4's developer.
+- **New recurring cast (Andrew, 2026-12-07):** Roz Kowalski (Babs's wife, retired Coast Guard; can help check Hank's alibi in Ch 11), Officer Wren Halloran (Leo's deputy, trans woman; first appears Ch 4), Theo Lindqvist (Marco's brother, 16, trans boy, dishwasher). Book 3 wedding has two grooms. See style guide representation rules.
+- **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed the dressing pitcher instead, and took the bottle. Her gold FESTIVAL STAFF wristband tore on the bent dry-storage shelf bracket.
+
 ### Timeline
-| Chapter | Day | Time | Event |
+| Ch | Day | Time | Event |
 | --- | --- | --- | --- |
-| 1 | Festival Saturday, July | 5:00 a.m. | Dani sears the tenderloin. |
-| 1 | | 6:14 a.m. | Babs calls Dani: Vance has a 12:30 reservation under his own name. |
-| 1 | | ~11:00 a.m. | Dani makes the lemon-caper dressing in Nonna's chipped glass pitcher and fills it to the brim; sets it on the marble side station outside the kitchen doors. Annika delivers centerpieces. |
-| 1 | | 11:40 a.m. | Harbor Street parade passes. All staff are outside. Chloe Park goes inside "to use the restroom" (down the hall past the kitchen) and is gone a long time. |
-| 1 | | 12:27 p.m. | Vance arrives. Touches Aunt Gina's binder at the host station. |
-| 1 | | ~12:30 p.m. | Mayor Thorne arrives and joins him at Table Four. |
-| 1 | | Shortly after | Dani finds the binder closed; she'd left it open to the focaccia page. |
-| 1 | | Lunch | Vance eats one bite, reports numb, tingling mouth, collapses face-first into the carpaccio, dies. Paramedics arrive about 4 minutes after the 911 call, followed by Leo. |
+| 1 | Friday (festival eve), July | Morning | Dani wakes in the apartment over the kitchen; opens the binder at the host station. Marco arrives 7:40. |
+| 1 | | 10:58 to ~11:30 a.m. | Mayor Thorne and Chloe visit with the HARBOR STREET BEAUTIFICATION STANDARDS packet and the grant pitch. Chloe "walks the kitchen" (back door, side station, dry storage). Mayor calls Sterling "Victor." |
+| 1 | | After | Dani reads Sterling Harbor Partners' third offer letter (expires on the 15th); files it under the host station. |
+| 1 | | Afternoon | Babs: Vance said on his podcast he's "slumming it on the North Shore." Tablet reservation: *J. Vance, party of one, 12:30, Table Four*; changes to party of two while Dani watches. |
+| 2 | Friday | Late afternoon | Leo tells Dani her A-frame sign is in the parade route; lets her move it two feet; permit "a formality on Monday." Buys meatballs, sauce on the side. |
+| 2 | | ~7:00 to 10:15 p.m. | Festival-eve fish fry at the marina. Chloe at the VIP tent with wristbands. Mayor's hand on Sterling's arm. Hank sour at the beer tent. Babs and Roz leave together ~9:15 (Roz carrying the thermos). |
+| 2 | | ~10:15 p.m. | Dani sees Vance and Hank arguing on the fuel dock. Vance looks up the dock, smiles at her, walks toward the Harbor Point Inn whistling. |
+| 3 | Festival Saturday | 5:00 a.m. | Dani sears the tenderloin (slept badly). |
+| 3 | | ~11:00 a.m. | Dressing made in Nonna's chipped glass pitcher, filled to the brim; set on the marble side station. **T4: NO TRUFFLE** ticket clipped to the rail above the pass, visible from the hall. Annika delivers centerpieces. |
+| 3 | | 11:40 a.m. | Parade. All staff outside. Chloe (gold STAFF band, left wrist) breaks off, goes in to use the restroom (down the hall past the kitchen), gone a long time; comes out tugging her left sleeve over her wrist. |
+| 3 | | 12:27 p.m. | Vance arrives; thumb along the binder's inner sleeve; cannoli memory. Mayor joins ~12:30. Binder later found closed. |
+| 3 | | Lunch | One bite; numb, tingling mouth; collapses face-first into the carpaccio; Barolo glass cracks on the bread board. Paramedics ~4 min after 911, then Leo. Pitcher barely half full. |
 
 ### Places
-- **Nonna's Table:** 1920s brick mercantile on Harbor Street. Arched window at Table Four (a two-top with a red-and-white checkered cloth, the best table in the house). Garlic braids hang from the beam over the pass and in the doorway. Terracotta floor (from the bible's sample excerpt). Marble side station just outside the swinging kitchen doors, where cold antipasti are finished. Host station with Aunt Gina's binder on a little brass stand. Restroom down the hall past the kitchen. Back door to the alley with a bell and a screen door. Deck oven. Cast-iron rooster doorstop (bought by Nonna in 1974).
-- **Dry storage:** top shelf holds the one imported bottle of white truffle oil.
+- **Nonna's Table:** 1920s brick mercantile on Harbor Street. Arched window at Table Four (two-top, red-and-white checkered cloth). Garlic braids over the pass and in the doorway. Terracotta floor. Marble side station just outside the swinging kitchen doors. Ticket rail above the pass. Host station: binder on a brass stand, reservation tablet beside it, drawer underneath (Sterling's letters). Restroom down the hall past the kitchen. Back door to the alley with a bell and screen door. Deck oven. Rooster doorstop (1974 church rummage sale, $1, chipped comb).
+- **Dry storage:** narrow room off the kitchen, metal shelving. Top shelf: the one imported bottle of white truffle oil (gold seal). Bent bracket on the left side of the top shelf; catches sleeves; Dani has meant to fix it since April.
+- **Apartment upstairs:** reached by back stairs that creak in three places. Nonna's bedroom (50 years): reading glasses on the nightstand, rosary by the door, ceramic saint facing the lake.
+- **A-frame sidewalk sign:** slate face, green frame painted by Nonna in 1991, "NONNA'S TABLE" in cream; chalk: "TODAY: LAKE TROUT, ASK ABOUT THE PIE."
 - **Purl & Page:** next door. Yarn in front, used books in back.
-- **Harbor Street:** parade route. VIP tent across the street, between the gift shop and the marina parking lot, with blue-and-gold pennants.
-- **Marina:** fuel dock; Hank Olson's gray trawler, the *Lucky Strike*.
+- **Annika's flower shop:** across Harbor Street, visible from the restaurant window.
+- **Harbor Street:** parade route. VIP tent across the street between the gift shop and the marina parking lot; blue-and-gold pennants, velvet rope.
+- **Marina:** boardwalk, Lions Club fryer tent, fuel dock under one sodium light; Hank's gray trawler, the *Lucky Strike*.
+- **Harbor Point Inn:** historic inn; Vance is staying there.
 
 ### Characters introduced or defined
-- **Dani Conti:** wrote restaurant reviews for a Minneapolis weekly for six years; wrote a goodbye column ("Sometimes you stop judging the meal and start making it"). Wears a Fair Isle cardigan. Grandmother (Nonna) died "last fall." Has a cousin, Tony, who once tried to add sriracha to the carpaccio.
-- **Marco Lindqvist:** six foot three. Crush on Annika.
-- **Annika Halvorsen:** town florist (named in Ch 1). Delivered festival centerpieces (yarrow, daisies, lupine).
-- **Babs Kowalski:** five foot nothing, silver bob, reading glasses on a beaded chain. Reads menus "upside down" as a spying technique. Likes Leo; says he bought a book on Great Lakes shipwrecks and paid in exact change.
-- **Mayor Evelyn Thorne:** rode in the parade in a white convertible with a banner reading "KNIFE RIVER COVE: THE NORTH SHORE'S NEXT GREAT ADDRESS." Cream blazer. Ordered a green salad, no croutons, dressing on the side.
-- **Chloe Park:** the Mayor's assistant (surname added in Ch 1). Slim, black clothes, dark ponytail, leather tote, always on her phone. Came from a Twin Cities PR firm about four months ago.
-- **Hank Olson:** big, bearded, Carhartt jacket. Came into the fuel dock around 11:40 in a bad mood.
-- **Victor Sterling:** tall, silver-haired, navy suit. Owns half the empty lots on the east end; rumored to want the block Nonna's Table is on. Watched the harbor from the VIP tent, then raised his glass toward Nonna's Table.
-- **Julian Vance:** shorter than his headshot; oatmeal linen blazer, loafers without socks. Syndicated in four papers, has a podcast. Famous lines: risotto as "wallpaper paste with delusions of grandeur"; a Hmong family restaurant as "a fire code violation with a menu." Ordered Barolo. **Remembered Aunt Gina's Fourth of July cannoli with lemon zest in the ricotta** (hint at his North Shore past). Ran his thumb along the binder's inner leather sleeve.
-- **Leo Moretti:** tall, late thirties, dark hair going silver at the temples, Duluth gravel in his voice. First meets Dani at the end of Ch 1.
-- **Doris:** retired school nurse, one of the Edina teachers at the window table; confirmed Vance had no pulse.
+- **Dani (Daniele) Conti [Daniele revision]:** bisexual man, 38, short dark beard. Daniele, called Dani; family say dah-NYEH-leh, Americans say "Daniel", unfriendly newcomers say "Danielle" and he corrects flatly (Chloe Ch 1, Vance Ch 3, both "Daniele. Dani's fine."). Grew up in Edina; parents work in the Cities (call his move north "a sabbatical"); every childhood summer at Nonna's. Ex: Claire (dated two of his six critic years; one line in Ch 1; Book 3 wedding planner). Reviewed around Nicollet Avenue and Northeast Minneapolis. Honorific "Mr. Conti" (Leo Ch 2, Chloe, Vance). Reviewed restaurants for a Minneapolis weekly for six years; goodbye column ("Sometimes you stop judging the meal and start making it"). Came north two years ago; Nonna died last fall "the week the maples turned." Fair Isle cardigan. Cousin Tony (the sriracha incident). Knew Vance "in a small trade."
+- **Nonna:** 81 and four foot eleven last summer; marched Dani out to the parade by her apron strings ("The soup will forgive you. The town won't.").
+- **Aunt Gina:** married to Dani's grandfather's brother; died long before Dani came north. Binder: cracked brown leather, spine tied with kitchen twine, cards and order slips in the inner sleeve. Focaccia card: *Dimple it like you mean it. Then walk away. Bread knows when you're hovering.* Carpaccio card: *Never ahead. Lemon goes sad.*; back-of-card truffle oil note "if the occasion's worth it."
+- **Marco Lindqvist:** six foot three, panics, says "Dani" twice. Crush on Annika. Last year's festival lunch: 160 covers.
+- **Annika Halvorsen:** florist; denim jacket, crown of braids; flower stand at the fish fry. Centerpieces: yarrow, daisies, lupine.
+- **Babs Kowalski:** 70, five foot nothing, silver bob, reading glasses on a beaded chain, traffic-cone-orange windbreaker. Reads menus upside down (since 1979). Niece listens to Vance's podcast. On Hank: "temper of a cold engine," in a mood since Tuesday.
+- **Leo Moretti [Daniele revision]:** openly gay; grew up in Superior, Wisconsin, grandmother in Duluth's West End (Twentieth Avenue West), made meatballs on Sundays, "a Duluth thing"; last boyfriend stayed in Duluth (Babs, Ch 1); Bulldogs hockey, no ring. Chief; ex-Duluth homicide; tall, late thirties, dark hair silver at the temples, Duluth gravel voice. Reads sports page and police blotter, not Dani's column. Pays exact change. "I don't judge food in front of the cook." Grandmother's meatballs. Steered a drunk tourist in a Packers jersey from the boardwalk edge. Calls him "Mr. Conti" in Ch 2, "Dani" at the end of Ch 3; Dani calls him "Chief."
+- **Mayor Evelyn Thorne:** fifties, pearl studs, cream blazer (peach cardigan at the fish fry). Ran on "Vision." Grant covers a new boardwalk, fuel dock and pavilion. Parade convertible banner: KNIFE RIVER COVE: THE NORTH SHORE'S NEXT GREAT ADDRESS. Green salad, no croutons, dressing on the side.
+- **Chloe Park:** Mayor's assistant, four months up from a Twin Cities PR firm. Slim, black clothes, ponytail, leather tote, phone, clipboard and little gray pen. Handles every page of the grant paperwork ("Fewer errors."). Gold FESTIVAL STAFF band (left wrist). Restrooms by the tent are "a disaster."
+- **Victor Sterling:** tall, silver-haired, navy suit. Sterling Harbor Partners (cream stationery, gray capitals); three offer letters. Dani had never met him before Ch 2. Raised a glass to her at the fish fry and from the VIP tent during the parade.
+- **Hank Olson:** big, bearded, Carhartt; 40 years fishing; argued with Vance Friday night, nearly shoved him, went below and slammed the hatch.
+- **Julian Vance:** slight, oatmeal linen blazer, loafers without socks. Four papers, podcast. Risotto "wallpaper paste with delusions of grandeur"; Hmong restaurant "a fire code violation with a menu"; three places closed after his pans. Arrived Friday. Ordered Barolo. Remembers Aunt Gina's Fourth of July cannoli (lemon zest in the ricotta).
+- **Roz Kowalski:** Babs's wife, 72, tall, weathered, 30 years Coast Guard on the Great Lakes. Called "my wife" by Babs in Ch 1 ("never trust a man whose shoes have never been wet"); named and on the page in Ch 2. On Hank's temper: "Diesel. Cold diesel. Gas engines just complain." Says Hank keeps a tidy boat, never a loose line.
+- **Theo Lindqvist:** Marco's brother, 16, a foot shorter than Marco; dish and prep for the summer; knife roll, even little dice; deadpan ("It's an onion, Marco. It's not a hostage situation."). The parade-day dishwasher in Ch 3 ("It's a lot of banner for one car.").
+- **Doris:** retired school nurse among the Edina teachers; confirmed no pulse.
 
 ### Clues and plants
 | Clue | Planted | Pays off |
 | --- | --- | --- |
-| Dressing pitcher filled to the brim at 11:00, barely half full after one plate | Ch 1 (closing hook) | Ch 7 (aconite in the dressing), Ch 8 |
-| Chloe's long "bathroom break" during the parade, route passes the kitchen | Ch 1 | Ch 8 |
-| Vance runs his thumb along the binder's leather sleeve; binder later found closed | Ch 1 | Ch 9 (flash drive) |
-| Vance knows Aunt Gina's cannoli | Ch 1 | Ch 3 (North Shore past) |
-| Truffle oil deliberately not used; one bottle on top shelf of dry storage | Ch 1 | Ch 5 (bottle missing) |
-| Vance and the Mayor whispering intensely at lunch | Ch 1 | Ch 4 (blackmail) |
-| Sterling watching the harbor, Hank in a mood | Ch 1 | Ch 4, Ch 6 |
+| Chloe walks the kitchen: back door, side station, dry storage | Ch 1 | Ch 15, Ch 20 |
+| Chloe handles every page of the grant paperwork | Ch 1 | Ch 8, Ch 22 |
+| Mayor and Sterling familiar ("Victor"; hand on his arm) | Ch 1, Ch 2 | Ch 8, Ch 14 |
+| One truffle oil bottle; bent bracket on top shelf | Ch 1 | Ch 9, Ch 10 |
+| Binder sleeve holds loose cards | Ch 1 | Ch 18 |
+| Blue VIP vs gold FESTIVAL STAFF wristbands | Ch 2 | Ch 10, Ch 20 |
+| Vance and Hank fighting on the fuel dock | Ch 2 | Ch 6, Ch 11 |
+| Pitcher full at 11:00, half empty after one plate | Ch 3 | Ch 12, Ch 15 |
+| T4: NO TRUFFLE ticket visible from the hall | Ch 3 | Ch 10, Ch 20 |
+| Chloe's long bathroom break; tugs left sleeve over wrist | Ch 3 | Ch 15, Ch 20 |
+| Vance's thumb on the binder sleeve; binder found closed | Ch 3 | Ch 18 |
+| Vance knows Aunt Gina's cannoli | Ch 3 | Ch 6 |
+| Vance and the Mayor whispering tensely | Ch 3 | Ch 8 |
 
 ## Open questions
-- Ch 1 says Dani was a critic "two years ago" but her grandmother died "last fall." Settle on when she left the paper.
-- Is Aunt Gina alive? Not yet stated. (Her recipes have "survived three decades.")
+- **Mechanics to settle in later beat sheets (from the Ch 1-3 line edit):**
+  - The Ch 10 wristband scrap shows only blue and gold, so it could be a VIP or STAFF band. Only in Ch 20 does Dani realize which (gold = STAFF).
+  - Why the pitcher is half empty: Chloe poured off dressing to make room for the poison. Vance's plate was the first carpaccio of the service. Revise the motive for taking the bottle to "hide premeditation," not "protect others."
+  - The Mayor's "dressing on the side" was the house vinaigrette, not the lemon-caper dressing. Say so when it next comes up.
+  - The Mayor needs on-page opportunity before Ch 15 (e.g., a trip to the restroom past the side station after 12:30), or Ch 15 rules her out on timing.
+  - Hank's alibi (Ch 11) must cover the parade window as well as lunch; he was docking at 11:40.
+  - Dani hasn't told anyone about the Friday fuel-dock fight. Ch 4 decides whether she tells Leo.
+  - Restaurant closed Friday dinner. Leo owes a "meatball verdict." Babs: the Mayor's banner was printed in Duluth.
+- Dani's age (38) was introduced by the writer in Ch 1; confirm with Andrew.
 - See `book1-crime-and-carpaccio/outline.md` for plot-level questions.
+
+
+## Daniele revision of Ch 1-3 (canon)
+Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1); Edina summers and "sabbatical" (Ch 1); Chloe's Danielle slip (Ch 1); Babs on Leo's last boyfriend (Ch 1); Leo from Superior, Twentieth Avenue West, Bulldogs (Ch 2); Vance's Danielle (Ch 3); Edina teachers' visors, parents declined the festival (Ch 3). CANON as of 2026-12-07 (Andrew confirmed: Daniele, a bisexual man; Leo openly gay; Claire Aldana is Book 3's wedding planner). In the entries above, "she/her" for Dani and "Ms. Conti" are superseded by this revision.

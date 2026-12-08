@@ -1,9 +1,10 @@
 # Style Guide: Dani Conti Cozy Mysteries
 
 ## Voice
-- **First person, past tense, Dani Conti narrating.** She's a former Minneapolis restaurant critic, so she notices food, smell, texture and plating, and she judges a room the way she used to judge a menu.
+- **Read `bible/voice-guide.md` first.** It is Andrew's own voice and wins on how sentences sound.
+- **First person, past tense, Dani Conti narrating.** He's a former Minneapolis restaurant critic, so he notices food, smell, texture and plating, and he judges a room the way he used to judge a menu.
 - Warm, wry and observant. Humor comes from character (Marco's panic, Babs's one-liners, small-town absurdity), not from jokes winking at the reader.
-- Dani is brave but not reckless, curious to a fault, and loyal to her grandmother's legacy.
+- Dani is brave but not reckless, curious to a fault, and loyal to his grandmother's legacy.
 
 ## Tone (cozy rules)
 - No graphic violence or gore. Deaths happen quickly and mostly off the page; describe reactions, not wounds.
@@ -19,15 +20,31 @@
 
 ## Format
 - **No em dashes.** Use commas, periods, semicolons, parentheses or colons instead.
-- Chapters run **3,500 to 4,500 words**.
+- Chapters run about **2,700 words** (1,800 to 3,500; vary with the scene). Books run about 65,000 words in 24 chapters.
 - Scene breaks are a line with `* * *`.
 - Chapter heading format: `# Chapter One: A Dish Best Served Cold`.
 - End each chapter on a hook: a discovery, a question or a turn.
 - Italics for emphasis, inner thoughts, boat names and recipe-card quotes.
 
+## Representation (LGBT+)
+- Queer and trans characters are ordinary, beloved parts of Knife River Cove. Their identities are part of their lives, never a plot twist, a clue, a secret to be revealed or a joke.
+- No queer or trans character is a killer, a murder victim, or killed off. No tragedy built on identity.
+- Never misgender, deadname or "out" anyone, in narration or dialogue. Trans characters are simply introduced as who they are; no backstory about transition unless the character chooses to share it in a scene that is about them, not about the mystery.
+- Warmth over lectures: show the community's acceptance through ordinary moments (Babs and Roz bickering over a crossword, Marco bragging about Theo's knife work), not speeches.
+- Before publication, use a sensitivity reader for trans characters.
+
+## Dani and Leo (queer leads)
+- Dani is a bisexual man; Leo is an openly gay man. Show it through history and small moments (an ex, a dry aside), never a coming-out scene, a speech, a reveal or a clue.
+- Avoid bi clichés: no wavering between people, no cheating, no one questioning Dani's attraction. Claire is a friend and a mild complication, not a rival.
+- Dani's name: legal name Daniele; friends say Dani; most Americans say it like "Daniel"; his family says it the Italian way (dah-NYEH-leh). Unfriendly newcomers sometimes say "Danielle"; he corrects it flatly and without fuss.
+- Add real Minnesota, Twin Cities and Duluth/Superior texture as dry asides (Edina, Nicollet Avenue, Northeast Minneapolis, Canal Park, Bulldogs hockey). Never name a real private business.
+
 ## Recurring cast voice notes
-- **Dani:** dry, self-deprecating, precise about food.
+- **Dani:** dry, self-deprecating, precise about food. From Edina, which Leo finds funny.
 - **Leo Moretti:** few words, low and even, dry humor, Duluth bluntness.
 - **Marco Lindqvist:** fast, anxious, says "Dani" twice when panicking.
 - **Babs Kowalski:** short, sharp, folksy, always knows more than she says.
 - **Mayor Evelyn Thorne:** polished PR-speak with an edge.
+- **Roz Kowalski:** few words, dry, nautical; lets Babs talk and then corrects one detail.
+- **Officer Wren Halloran:** quick, wry, Iron Range-adjacent slang; teases Leo, protective of the town.
+- **Theo Lindqvist:** sixteen and deadpan; says the thing everyone's thinking.

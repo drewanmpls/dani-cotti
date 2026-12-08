@@ -1,0 +1,82 @@
+# Everett Allen Fiction Voice Guide
+
+*Copied from Andrew's Claude Doc "Everett Allen Fiction Voice Guide" (https://claude.ai/artifact/7zZNSHKGy9WSMg94KXqYgr), 2026-12-07. If the doc changes, re-copy it here.*
+
+## Purpose
+This guide turns Andrew's personal writing voice into working rules for Everett Allen fiction, starting with the Dani Conti cozy mysteries set in Knife River Cove. Use it when drafting or revising any chapter, alongside the series bible.
+
+When this guide and the series bible disagree on story facts (who, what, when), the bible wins. On how a sentence should sound, this guide wins.
+
+The voice traits come from an October 2026 review of Andrew's school papers, his LiveJournal archive, and about 1,765 Facebook posts from 2008 on.
+
+## The voice in a nutshell
+Plainspoken, curious and dry. The narration notices specific things, says what it thinks without making a production of it, and is happy to laugh at itself.
+
+It is warm about people and blunt about principles. In a cozy mystery, the warmth and the humor carry the reader; the bluntness gives the book a spine, so it never turns sugary.
+
+The test for any line: would Andrew say it out loud to a friend, or does it sound like it came off a greeting card or a press release? Keep the first kind.
+
+## Narration and sentence rhythm
+- **Open on a real moment.** Start a scene with something happening or something seen, not weather, backstory or a summary of how everyone feels. Context comes after the reader is already standing in the room.
+- **Let short sentences land the point.** Use a longer sentence to set things up, then a short one to hit. Save the punch for what matters.
+- **Think out loud on the page.** Dani works through clues in plain view, including the wrong turns. Questions she asks herself are fine, as long as she answers some of them.
+- **Build by repetition, sparingly.** Repeating a phrase to stack up a point works once or twice a book, at moments that earn it.
+- **End chapters on a small wry turn.** A hook is fine, but it should land with a raised eyebrow, not a thunderclap.
+
+## Humor
+- **Dry and sideways.** Humor slips in as an aside mid-paragraph. No setup-and-punchline jokes, no slapstick, no characters mugging for the reader.
+- **Parentheses are where the jokes live.** A short parenthetical can carry the punchline in narration. Keep it to a few per chapter so it stays a treat.
+- **The narrator laughs at herself.** Dani can be wrong, flustered or a little ridiculous, and say so plainly. She doesn't need to look perfect to be likable.
+- **Understatement beats exaggeration.** Describe something absurd in a flat, calm tone and let the reader do the laughing.
+- **Swearing stays cozy.** Andrew's personal writing uses an occasional swear for comic timing. Cozy readers expect clean language, so use a mild or cut-off version, or let another character react to what Dani almost said.
+
+## Characters, dialogue and warmth
+- **Warm, not sappy.** Show affection through specifics: who remembers whose coffee order, who shows up with a casserole without being asked. Skip speeches about how much people mean to each other.
+- **Kind but plain boundaries.** Characters say what they need without a paragraph of apology first.
+- **Fair-minded, then firm.** Dani concedes a good point, then turns it. When someone crosses a line, she says so flatly.
+- **Plain dialogue.** People talk in short bursts, interrupt, and dodge questions. A two-word reply ("No. Just no.") often beats a full sentence.
+- **Hand the chatty quirks to the chatty characters.** The older LiveJournal habits ("Well..." openers, trailing ellipses, a word in ALL CAPS) make a great voice for a talkative neighbor or relative. Keep them out of Dani's narration.
+- **Let the themes run underneath.** Identity, belonging, family on your own terms, and who gets seen. These show up in how characters treat each other, never as a lesson.
+
+## Setting and specific detail
+- **Specific over general.** Names, places, brands, prices, the exact tool or the exact dish. This is where Andrew's writing comes alive, and it does the same work in fiction.
+- **One telling detail beats three adjectives.** "The bell over the door had been broken since spring" says more than "a cozy, charming, old-fashioned shop."
+- **Make Knife River Cove feel lived in.** Lake Superior weather, North Shore habits, who runs which shop, what everyone complains about. Readers should be able to picture the town without a map.
+- **Be concrete about food.** With a title like *Crime & Carpaccio*, the cooking scenes should taste real: ingredients, technique, what goes wrong.
+- **Get the practical stuff right.** Andrew notices how things actually work. If Dani fixes, cooks or figures out something, the steps should hold up.
+
+## Punctuation and mechanics
+| Mark | How to use it |
+| --- | --- |
+| Em dashes | Avoid. Use commas, periods, parentheses or colons instead. |
+| Parentheses | Asides and quiet punchlines in narration, a few per chapter. |
+| Italics | Emphasis on a single word, the fiction version of Andrew's *asterisks*. |
+| Ellipses | Dialogue only, for a character trailing off or hedging. |
+| ALL CAPS | Rare, and only in a chatty character's dialogue. |
+| Semicolons | Fine for two closely tied thoughts; don't stack them. |
+
+## What is not the voice
+Andrew disappears when the writing tries to sound official or polished. Cut these on sight:
+- **Slogan lines.** "It's not X; it's Y." "It wasn't just a meal. It was a memory."
+- **Abstract nouns doing the work.** "A sense of community," "a feeling of unease." Show the thing instead.
+- **Adjectives in threes.** "Cozy, quaint and charming." Pick one detail and drop the adjectives.
+- **Explaining the joke.** If a line is funny, the next line shouldn't point that out.
+- **Speeches and lessons.** Characters don't deliver the theme in a monologue.
+- **Tidy aphorisms at the end of a chapter.** End on something that happened or something said.
+- **Purple description.** No sky "painted in hues of amber and gold."
+- **Mystery clichés.** No "little did she know," no "a chill ran down her spine."
+
+Rule of thumb from the personal voice guide: if a line could be on anyone's LinkedIn, it's not Andrew. In fiction, if a line could be on anyone's back cover, it's not Everett Allen.
+
+## Revision checklist
+Run each chapter through this before calling it done:
+1. Does every scene open on something happening or something seen?
+2. Does at least one short sentence land the key moment of each scene?
+3. Is there dry humor in the narration, and does Dani laugh at herself at least once?
+4. Is affection shown through specifics rather than stated?
+5. Are there concrete details (names, food, places, how things work) instead of stacked adjectives?
+6. Are chatty quirks limited to chatty characters' dialogue?
+7. Is the language clean enough for cozy readers?
+8. Any em dashes, slogan lines, speeches or tidy closing aphorisms? Cut them.
+9. Does the chapter end on a small wry turn?
+10. Read one page aloud. Does it sound like Andrew talking to a friend?
