@@ -130,7 +130,13 @@ He was on the bench by the walk-in with a clipboard Wren had given him to write 
 
 "Nobody thinks anything yet," Wren said. She'd got down on his level, eye to eye. "Marco. Breathe out first. That's the trick. Everybody forgets to breathe out."
 
-Marco stood up to do it, which was a mistake. His knees went. Wren hooked the stool with her foot and slid it under him without looking, and Leo, from the doorway, said "Get him some water," and she was already up and running the tap.
+Marco stood up to do it, which was a mistake. His knees went. Wren hooked the stool with her foot and slid it under him without looking, and Leo, from the doorway, said "Get him some water."
+
+Chloe Park was behind him in the hall. She'd gone up front for the Mayor's sparkling water, and she had that glass in one hand and a plastic cup of tap water in the other before Wren was off her heels. She came in past Leo's elbow, and he let her. She crouched by the stool, put the cup in Marco's hands and kept her hand around his until he had hold of it.
+
+[gently] "Small sips," she said. "You're okay. Everybody shakes."
+
+Then she took the Mayor's glass back out to the corner.
 
 "For the record," Theo said, from the other end of the bench, [deadpan] "I did say it was a lot of banner for one car." He had his knife roll in his lap.
 

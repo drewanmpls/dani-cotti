@@ -222,4 +222,5 @@ Andrew said yes to reworking the death scene. Ch 3, Ch 4, their audio copies and
 - **Ch 3 kitchen:** the kids' spaghetti ticket was cut for length; the Table Nine walleye sandwich stays.
 - **Ch 4:** Chloe's entrance no longer mentions sleeves ("black blouse" only).
 - **Ch 5:** Duluth headline is now CHEF'S COLD DISH: CRITIC STRICKEN AT TABLE FOUR (he died at the hospital).
+- **Ch 4 Chloe kindness:** when Marco's knees go and Leo says "Get him some water," Chloe (in the hall with the Mayor's sparkling water) brings Marco a plastic cup of tap water, Leo lets her into the kitchen, she closes his hands around it: "Small sips. You're okay. Everybody shakes." Wren no longer runs the tap. Chloe knows where the cups are (she walked the kitchen Friday).
 - **Open:** making sleeve-tugging Chloe's habit from Ch 1 (critic's fuller fix) is not done; Andrew approved the Ch 3 cover only.
