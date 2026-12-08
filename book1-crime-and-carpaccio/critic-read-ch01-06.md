@@ -2,6 +2,27 @@
 
 *2026-12-08. A reader's and editor's read of the current `chapters/ch01.md` to `ch06.md` (about 17,900 words), checked against `bible/series-bible.md`, `bible/style-guide.md`, `bible/voice-guide.md` (including its new "AI tells to cut" section), `outline.md` and `continuity/continuity-log.md`. Notes only: no chapter text was changed. Everything here is a suggestion; nothing is canon until Andrew says so.*
 
+## Recheck, December 8 (after the Ch 3 to 5 rework)
+
+Andrew asked for a recheck after other threads worked on these notes. Checked against main at a8e0600. The notes below this section are the original read and are left as written.
+
+**The five big fixes**
+
+1. **Chloe spotlit: mostly fixed.** Annika's 11:45 bud vase and the Mayor's 12:35 walk down the hall are on the page, the wind gives everyone's sleeves a cover, the Ch 4 long sleeves are gone, and bringing Marco water is a real human moment. What's left: Ch 3 still times her exactly ("She'd gone in before the fire truck") and ends the beat on "without looking at anybody." With the other windows in, one of those two can go.
+2. **Vance dies too fast: fixed.** Fifteen to twenty minutes of a numb mouth blamed on the capers, a pulse on the floor, death at the hospital, and Leo's "doesn't give you long" now agrees. New note: Dani hears "his mouth's gone numb" and "the capers are fizzing" and stays at the walleye. The line about the aggressive lemon sells it, but some readers will think a chef would walk out there. One more beat of him almost going (a step toward the doors, a ticket that pulls him back) would cover it.
+3. **Half-empty cruet: fixed**, by the bucket of spare lupine rather than the drain, and better for it. The bucket is planted in Ch 3 and the dosing time stays vague, as the outline needs.
+4. **Ch 1 slow opening: not addressed.** Ch 1 is unchanged since the first read.
+5. **Ch 5 and 6 stall: not addressed.** Ch 5 changed only the headline and Ch 6 is unchanged. Still no Leo in either, and Sterling and Hank still have no lines before Ch 7.
+
+**The continuity slips**
+
+- Fixed: death speed (1); the Inn suite (6), now the sealed envelope in the front-desk safe in the outline; Babs's '93 (9), which Roz corrects to '92, so it's deliberate; the aconite hedge (12) holds.
+- Half fixed: Mayor and permits (4). The outline now has the health inspector clear the kitchen and the Mayor pull only the sign permit, but Ch 5's speech still says "reviewing food-service permits for all Harbor Street establishments." Change it to the sidewalk and sign permits so Ch 5 matches.
+- Still open: Wren measuring the cruet "first thing" before anyone told her it mattered (2); the two cardigans in Ch 5 (3); Duluth "an hour and a half" in Ch 6 vs the bible's "about two hours" (5); the unexplained "party of two" in Ch 1, which nothing in the new outline pays off (7); "three streets from their school district" in Ch 3 (10); style guide line 24 still says "her comparisons" for Dani (11).
+- Judgment call, not a slip: Chloe and Vance both saying "Danielle" (8) is deliberate in the log. It still pairs her with the victim's rudeness, so the original suggestion stands as a suggestion.
+- New: the bible blurb (series-bible.md line 38) still says Vance "drops dead face-first into a platter." He now dies at the hospital.
+- Not a slip: the bud vase is delphinium when the morning centerpieces were yarrow, daisies and lupine. Dani's "One of Annika's from the morning, I figured" is wrong, and a careful reader can catch it. That's a fair-play clue that the vase came later, so keep it.
+
 ## The short verdict
 
 The voice works. Dani is dry, specific and good company, the food is real, and Babs, Roz, Theo and Wren make Sawtooth Cove a place a cozy reader would come back to. Ch 2 and Ch 3 are the strongest chapters; the Leo meeting and the lunch both land.
