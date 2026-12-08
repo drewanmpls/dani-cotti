@@ -21,7 +21,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed Table Four's small dressing batch in Nonna's cruet instead, and took the bottle. Only Vance's plate was at risk (Andrew, 2026-12-08): other diners' dressing was in squeeze bottles, and she assumed the truffle oil Dani saves for occasions was for the critic. Her gold FESTIVAL STAFF wristband tore on the bent dry-storage shelf bracket.
 
 - **Other kitchen suspects (Andrew, 2026-12-08):** Annika and the Mayor; Sterling stays out of the kitchen. Full plan in the outline's locked decisions. Short form: Annika slips in the back about 11:45 mid-parade with a bud vase of blue delphinium for Table Four (her family's Grand Marais smokehouse closed after Vance's herring review); comes out and is cleared in Ch 13 (lab: monkshood, not delphinium); she noticed the restroom door open and nobody inside (pays off Ch 20). The Mayor walks down the hall past the side station about 12:35, before plating; Babs sees it; she saw Vance take a heart pill at the table. Keep the dosing time vague through Ch 14. Cleared in Ch 20 by Theo (witness only): he saw the empty truffle-oil spot just before noon.
-- **Vance's heart (Andrew, 2026-12-08):** Vance has a known irregular heartbeat and takes daily heart pills. It's why the aconite kills him so quickly. Chloe could know it from her restaurant PR days. Plant: Dani sees the pill bottle in Vance's Harbor Point Inn suite in Ch 7 and understands it later; the medical examiner can confirm it in a line. Suggested, not yet decided: in Ch 3 he eats over 15-20 minutes with numb lips before collapsing, and is pronounced dead at the hospital.
+- **Vance's heart (Andrew, 2026-12-08):** Vance has a known irregular heartbeat and takes daily heart pills. It's why the aconite kills him so quickly. Chloe could know it from her restaurant PR days. Plant: Dani sees the pill bottle in Vance's Harbor Point Inn suite in Ch 7 and understands it later; the medical examiner can confirm it in a line. **Decided and on the page (Andrew said yes, 2026-12-08):** in Ch 3 he eats nearly the whole plate over about 15 to 20 minutes with a numb mouth (blames the capers, refuses to stop), collapses a little before 1:00, is still alive when the paramedics take him, and dies at the hospital in Grand Marais (Ch 4). In Ch 3 Dani and the Mayor see him take a white tablet from a small silver pill case at the table; the Mayor tells the paramedics "a pill. At the table. I don't know what it was."
 
 ### Timeline
 | Ch | Day | Time | Event |
@@ -36,8 +36,11 @@ The project manager updates this after every chapter. Writers and editors read i
 | 3 | Festival Saturday | 5:00 a.m. | Dani sears the tenderloin (slept badly). |
 | 3 | | ~11:00 a.m. | Everyday dressing into squeeze bottles; Table Four's batch hand-whisked in Nonna's little chipped glass cruet (enough for four plates), filled to the shoulder, "T4" on masking tape on the neck; set on the marble side station. **T4: NO TRUFFLE** ticket clipped to the rail above the pass, visible from the hall. Annika delivers centerpieces. |
 | 3 | | 11:40 a.m. | Parade. All staff outside. Chloe (gold STAFF band, left wrist) breaks off, goes in to use the restroom (down the hall past the kitchen), gone a long time; comes out tugging her left sleeve over her wrist. |
-| 3 | | 12:27 p.m. | Vance arrives; thumb along the binder's inner sleeve; cannoli memory. Mayor joins ~12:30. Binder later found closed. |
-| 3 | | Lunch | One bite; numb, tingling mouth; collapses face-first into the carpaccio; Barolo glass cracks on the bread board. Paramedics ~4 min after 911, then Leo. T4 cruet a little under half full. |
+| 3 | | 12:27 p.m. | Vance arrives; thumb along the binder's inner sleeve; cannoli memory. Bud vase of blue delphinium already on Table Four (Dani assumes it came with Annika's 11:00 centerpieces and Marco set it out). Mayor joins ~12:30. Binder later found closed. |
+| 3 | | ~12:35 p.m. | Orders in (carpaccio; Mayor's green salad). Marco reports the Mayor has gone down the hall to the restroom and Babs watched her the whole way over her upside-down menu. Dani slices in the kitchen. |
+| 3 | | ~12:40 p.m. | Dani dresses the plate from the T4 cruet at the side station and carries it out. Mayor back at the table. Vance takes a white tablet from a silver pill case, the Mayor watching. First bite: "The lemon is aggressive." Dani says thank you and goes back to the kitchen. |
+| 3 | | ~12:40 to ~12:58 | Vance keeps eating; mouth goes numb a few minutes in; tells the server the capers are "fizzing"; more water, wants lemon slices; refuses the Mayor's two requests to stop. Dani stays in the kitchen (walleye sandwich for Table Nine). |
+| 3 | | A little before 1:00 | Vance, gray and sweating, hand on chest: "My heart's doing something." Knee hits the table; Barolo glass breaks on the bread board; he folds onto the last of the plate and slides to the floor. Doris finds a pulse ("all over the place"). Marco calls 911. Paramedics ~4 min later, then Leo. Plate nearly empty (two lemon wedges untouched). T4 cruet a little under half full. |
 
 ### Places
 - **Nonna's Table:** 1920s brick mercantile on Harbor Street. Arched window at Table Four (two-top, red-and-white checkered cloth). Garlic braids over the pass and in the doorway. Terracotta floor. Marble side station just outside the swinging kitchen doors. Ticket rail above the pass. Host station: binder on a brass stand, reservation tablet beside it, drawer underneath (Sterling's letters). Restroom down the hall past the kitchen. Back door to the alley with a bell and screen door. Deck oven. Rooster doorstop (1974 church rummage sale, $1, chipped comb).
@@ -67,7 +70,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Julian Vance:** slight, oatmeal linen blazer, loafers without socks. Four papers, podcast. Risotto "wallpaper paste with delusions of grandeur"; Hmong restaurant "a fire code violation with a menu"; three places closed after his pans. Arrived Friday. Ordered Barolo. Remembers Aunt Gina's Fourth of July cannoli (lemon zest in the ricotta).
 - **Roz Kowalski:** Babs's wife, 72, tall, weathered, 30 years Coast Guard on the Great Lakes. Called "my wife" by Babs in Ch 1 ("never trust a man whose shoes have never been wet"); named and on the page in Ch 2. On Hank's temper: "Diesel. Cold diesel. Gas engines just complain." Says Hank keeps a tidy boat, never a loose line.
 - **Theo Lindqvist:** Marco's brother, 16, a foot shorter than Marco; dish and prep for the summer; knife roll, even little dice; deadpan ("It's an onion, Marco. It's not a hostage situation."). The parade-day dishwasher in Ch 3 ("It's a lot of banner for one car.").
-- **Doris:** retired school nurse among the Edina teachers; confirmed no pulse.
+- **Doris:** retired school nurse among the Edina teachers; finds a weak, irregular pulse and helps until the paramedics come (was: confirmed no pulse, before the 2026-12-08 death rework).
 
 ### Clues and plants
 | Clue | Planted | Pays off |
@@ -85,13 +88,17 @@ The project manager updates this after every chapter. Writers and editors read i
 | Vance's thumb on the binder sleeve; binder found closed | Ch 3 | Ch 18 |
 | Vance knows Aunt Gina's cannoli | Ch 3 | Ch 6 |
 | Vance and the Mayor whispering tensely | Ch 3 | Ch 8 |
+| Bud vase of blue delphinium on Table Four (Dani assumes it came at 11:00) | Ch 3 | Ch 13, Ch 20 |
+| Mayor goes down the hall past the side station ~12:35; Babs watches (reported by Marco) | Ch 3 | Ch 15, Ch 20 |
+| Vance takes a white tablet from a silver pill case; the Mayor sees it | Ch 3 | Ch 7, Ch 14 |
+| Vance's numb mouth, keeps eating ~15-20 min; "My heart's doing something" | Ch 3 | Ch 7, Ch 12 |
 
 ## Open questions
 - **Mechanics to settle in later beat sheets (from the Ch 1-3 line edit):**
   - The Ch 10 wristband scrap shows only blue and gold, so it could be a VIP or STAFF band. Only in Ch 20 does Dani realize which (gold = STAFF).
   - Why the T4 cruet is half empty: Chloe poured off dressing to make room for the poison (where she poured it is an unused clue). The cruet was only for Vance's plate. Revise the motive for taking the bottle to "hide premeditation," not "protect others."
   - The Mayor's "dressing on the side" was the house vinaigrette, not the lemon-caper dressing. Say so when it next comes up.
-  - The Mayor needs on-page opportunity before Ch 15. Decided 2026-12-08: her 12:35 walk down the hall, seen by Babs. Still to plant in Ch 3 (with Annika's bud vase on Table Four and Vance's heart pill).
+  - The Mayor needs on-page opportunity before Ch 15. Decided 2026-12-08: her 12:35 walk down the hall, seen by Babs. **Planted in Ch 3 (2026-12-08)**, with Annika's bud vase on Table Four and Vance's heart pill.
   - Hank's alibi (Ch 11) must cover the parade window as well as lunch; he was docking at 11:40.
   - Dani hasn't told anyone about the Friday fuel-dock fight. Ch 4 decides whether she tells Leo.
   - Restaurant closed Friday dinner. Leo owes a "meatball verdict." Babs: the Mayor's banner was printed in Duluth.
@@ -107,7 +114,7 @@ The project manager updates this after every chapter. Writers and editors read i
   4. **Leo's slip (Ch 12):** a chief telling the prime suspect where the poison was strains belief, and Ch 4 already shows the cruet measured. Suggested: the slip is something new, such as the dose or how fast it acts.
   5. **Monday reopening (Ch 9):** Ch 5 puts the food permit under review "effective immediately," yet Dani serves dinner Monday. Suggested: the review stalls in paperwork, or Monday is a quiet family meal, not a real service.
   6. **Hank's secret (Ch 11):** exposing the 1990s smuggling run also exposes Vance's own father. Needs a line on why Vance would do it, or why he wouldn't.
-  - Raised separately in the kitchen-suspects work: where the poured-off dressing went (drain clue); the NO TRUFFLE ticket is readable from the hall, so Chloe should see it before dry storage unless she notices it on her way out; aconite onset is slower than one bite (numbness in 10-40 minutes, death later).
+  - Raised separately in the kitchen-suspects work: where the poured-off dressing went (drain clue); the NO TRUFFLE ticket is readable from the hall, so Chloe should see it before dry storage unless she notices it on her way out; aconite onset is slower than one bite (numbness in 10-40 minutes, death later). **Resolved 2026-12-08** by the Ch 3 death rework.
   - Outline pronoun leftovers for Dani fixed (Ch 7, 8, 12, locked decisions).
 - **Poison delivery change (Andrew, 2026-12-08):** the poisoned dressing is no longer a shared pitcher. Dani hand-makes a small Table Four batch (Aunt Gina's card, no truffle) in Nonna's little chipped glass cruet, taped "T4"; everyone else's dressing comes from squeeze bottles. Ch 1 plants the cruet (Nonna's dressing for the tables she cared about) and the truffle oil "saved for occasions." Ch 1, 3, 4, 5 and the audio copies updated.
   3. Town-name history (Andrew picked, 2026-12-08): in 1902 the two founding fishing families couldn't agree on Haugen's Landing vs. Sundberg Cove for the post office, so the town named itself for the ridges nobody owned. Not on the page yet; Babs should tell it in a later chapter. Family names are placeholders.
@@ -126,7 +133,8 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 ### Timeline
 | Ch | Day | Time | Event |
 | --- | --- | --- | --- |
-| 4 | Saturday | ~12:50 p.m. | Leo locks the front door; sorts the room (Edina teachers with Doris, Mayor by window, Marco and Theo on kitchen bench, Daniele at Table Seven, which wobbles). Wren Halloran arrives with the evidence kit. Chloe leaves her card (Leo refuses it) and sits with the Mayor. |
+| 4 | Saturday | ~1:15 p.m. | The paramedics run Vance out on the stretcher, still working on him; the ambulance heads for the hospital in Grand Marais. Leo locks the front door; sorts the room (Edina teachers with Doris, Mayor by window, Marco and Theo on kitchen bench, Daniele at Table Seven, which wobbles). Wren Halloran arrives with the evidence kit. Chloe leaves her card (Leo refuses it) and sits with the Mayor. |
+| 4 | | A little after 2:00 p.m. | Leo takes a call from the hospital, crouches at Table Seven and tells Dani: Vance died about twenty minutes ago (~1:45); "They couldn't get his heart to settle." The Mayor watches Leo's face; Chloe puts a hand on her arm. |
 | 4 | | Afternoon | Kitchen walk-through. Wren bags the T4 cruet, plate, Barolo bottle and glass pieces; Leo bags the T4: NO TRUFFLE ticket. Cruet measured ("Wren measured it. I saw."). Kitchen empty during parade; back door unlocked in daytime; nobody heard the bell. Daniele lists visitors (Annika ~11:00, Mayor and Chloe Friday, delivery driver Friday, Babs, Chloe's restroom visit mid-parade). He tells Leo about the Friday fuel-dock fight (Leo writes "Olson") and Vance's cannoli remark. Mayor's salad dressing was house vinaigrette (made Thursday, masking tape on bottle neck, in walk-in). Leo wants Chloe's statement Monday morning. |
 | 4 | | 6:00 p.m. | BCA crime-scene team (Duluth) arrives. Restaurant sealed through the weekend. Daniele and Marco told not to leave the Cove; "the plate came off your station." Wren walks Daniele up the back stairs (they open into the kitchen) to pack. He goes to Babs and Roz's. |
 | 4 | | ~7:00 p.m. | Leo gets a preliminary call from the Duluth ME's office: aconite (not confirmed; days for the lab). No food or drink named. |
@@ -155,7 +163,8 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 | T4 ticket bagged by Leo | Ch 4 | Ch 20 |
 | Chloe's parade restroom visit, one clause in a list | Ch 4 | Ch 15, 20 |
 | Mayor's dressing was the house vinaigrette | Ch 4 | Ch 15 |
-| Aconite, fast-acting, no source named | Ch 4 | Ch 12, 13 |
+| Aconite: "It doesn't give you long. The mouth goes numb first, then it gets to the heart." No source named | Ch 4 | Ch 12, 13 |
+| Mayor to Wren: his mouth went numb "a few minutes in"; she asked him to stop twice; he "wasn't going to give the kitchen the satisfaction" | Ch 4 | Ch 14 |
 | Mayor's permit review threat; Sterling watching the building | Ch 5 | Ch 14, 16 |
 | Vance never reviewed Nonna's Table; photo of Julian and Gina | Ch 6 | Ch 18, 19 |
 | Arvo left Hank in Oct 1992 | Ch 6 | Ch 11 |
@@ -169,7 +178,7 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 - **When Aunt Gina died:** Ch 6 implies about 1992 or 1993 (Daniele knew her only by her handwriting). Proposed: Gina died in 1993; confirm with Andrew.
 - **Present year:** the 1989 and 1992 dates imply roughly 2026; "thirty years" figures (Vance's career, Gina's recipe) depend on it.
 - **Daniele's church:** Ch 5 has a fellow parishioner, Dottie, and the family has a rosary and a ceramic saint, so Catholic; the Lutheran altar guild only sends banana bread. Confirm.
-- **The Mayor's opportunity** near the side station: decided (12:35 walk down the hall, seen by Babs), not yet on the page in Ch 3.
+- **The Mayor's opportunity** near the side station: decided (12:35 walk down the hall, seen by Babs), on the page in Ch 3 since 2026-12-08.
 - **Monkshood source** (Ch 13) and the **Chloe/Vance link** (PR client, grant paperwork) are still to be shown before the reveal.
 
 ### Canon backstory change: the layoff (Andrew, 2026-12-08)
@@ -194,3 +203,11 @@ Prose-only revision answering an outside critique (stock similes, "that's a diff
 - **Ch 5:** Dani's old Strib editor took a buyout before his layoff and lives in Albuquerque; a commenter called WalleyeDad. Lighthouse jigsaw in the Kowalskis' spare room. Dottie's funeral lemon bar was from a magazine. Roz stays home during the Harbor Street walk. Dani writes Marco on the suspect receipt and crosses him out. The Plymouth/Maple Grove place names are gone.
 - **Ch 6:** The cookie tin is described as a faded Christmas tin with sleighs and a red horse (still Swedish in spirit; not named). The radio reads the marine forecast. The chapter now ends with Dani asking how hot Babs's oven gets ("I'm going to need to bake something"), which leads into Ch 7's focaccia cover. Doreen Prill and the afghan are unchanged.
 - **Cover file:** `bible/covers/book1-crime-and-carpaccio.jpg` spells the title "CARPACCHIO". The EPUBs use the corrected cover from the earlier EPUB build.
+
+## Ch 3 death rework and suspect plants (2026-12-08)
+Andrew said yes to reworking the death scene. Ch 3, Ch 4, their audio copies and both beat sheets updated.
+- **Ch 3:** Vance's first bite and "The lemon is aggressive" stay. Dani says thank you and goes back to the kitchen. Vance eats nearly all of it over about 15 to 20 minutes with a numb mouth, blaming the capers; Marco reports it; Dani decides Vance can get his water from Marco. Vance collapses a little before 1:00 ("My heart's doing something"), forehead onto the last curl of Parmigiano, then to the floor. Doris finds a pulse. Paramedics work on him; the Mayor tells them about the pill. Leo arrives; the plate is nearly empty. Same closing hook (cruet a little under half full).
+- **Ch 3 plants:** delphinium bud vase on Table Four; Marco reports the Mayor's walk down the hall and Babs watching; Vance's silver pill case.
+- **Ch 4:** opens as the ambulance leaves for Grand Marais; Leo's hospital call a little after 2:00; the Mayor's statement adds the numb mouth and "the satisfaction" line; Leo's aconite line no longer says "Minutes."
+- **New minor details:** Table Nine (walleye sandwich), the deck oven running hot, a kids' spaghetti order, a phone ringing in a purse at the front tables.
+- **Not changed, flagged for Andrew:** Ch 5's headline "CRITIC DIES AT TABLE FOUR" and the series-bible blurb ("drops dead face-first") now overstate where he died. The proposed bucket line (Annika's spare stems at 11:00) is not written yet; it waits on Andrew.
