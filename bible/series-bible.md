@@ -12,6 +12,7 @@ Converted from `Everett_Allen_Dani_Conti_Series_Bible-v5.docx`. The Book 1 chapt
 - **Geography as plot device:** Highway 61 squeezes through a narrow shelf between the lake and the ridges, so one rockslide, blizzard or washed-out river bridge can cut the Cove off from Duluth (southwest) and Grand Marais (northeast). Use it for storms, isolation and slow arrivals (the BCA and medical examiner come up from Duluth).
 - **Climate:** Even in peak July, Lake Superior keeps afternoons crisp and breezy (upper 60s to low 70s °F), with water near 50°F. Twin Cities visitors come north to escape summer heat.
 - **Nonna's Table:** the trattoria, in a converted 1920s brick mercantile on Harbor Street overlooking the marina. Dani's sunlit apartment is directly above the kitchen.
+- **The green:** the open lawn with the bandstand by the marina, directly across Harbor Street from Nonna's Table, so nothing blocks the arched window's view of the harbor. Annika's flower shop and the gift shop sit across the street a little west of it. During the Harbor Festival the VIP tent goes up here.
 - **Purl & Page:** Babs Kowalski's yarn and bookshop, next door.
 - **Signature feature:** every novel pairs a seasonal North Shore murder with Aunt Gina Conti's handwritten Italian recipe binder, and ends with a kitchen-tested recipe at the back of the book.
 

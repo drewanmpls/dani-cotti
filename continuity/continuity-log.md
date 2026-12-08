@@ -42,7 +42,8 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Apartment upstairs:** reached by back stairs that creak in three places. Nonna's bedroom (50 years): reading glasses on the nightstand, rosary by the door, ceramic saint facing the lake.
 - **A-frame sidewalk sign:** slate face, green frame painted by Nonna in 1991, "NONNA'S TABLE" in cream; chalk: "TODAY: LAKE TROUT, ASK ABOUT THE PIE."
 - **Purl & Page:** next door. Yarn in front, used books in back.
-- **Annika's flower shop:** across Harbor Street, visible from the restaurant window.
+- **The green:** lawn with the bandstand, on the lake side of Harbor Street directly across from Nonna's Table, so the arched window looks over it to the marina and harbor (Andrew, 2026-12-08, from the map review). Ch 5: Mayor's statement at the bandstand; Sterling stands near the gift shop and looks across the street at the restaurant.
+- **Annika's flower shop:** across Harbor Street, a little west of the green, visible from the restaurant window at an angle. The gift shop is beside it, nearer the green.
 - **Harbor Street:** parade route. VIP tent across the street between the gift shop and the marina parking lot; blue-and-gold pennants, velvet rope.
 - **Marina:** boardwalk, Lions Club fryer tent, fuel dock under one sodium light; Hank's gray trawler, the *Lucky Strike*.
 - **Harbor Point Inn:** historic inn; Vance is staying there.
@@ -92,6 +93,15 @@ The project manager updates this after every chapter. Writers and editors read i
   - Restaurant closed Friday dinner. Leo owes a "meatball verdict." Babs: the Mayor's banner was printed in Duluth.
 - Dani's age (38) was introduced by the writer in Ch 1; confirm with Andrew.
 - See `book1-crime-and-carpaccio/outline.md` for plot-level questions.
+- **Geography suggestions from the map review (2026-12-08, proposals only, not canon; Andrew to pick):**
+  1. The bible's "roughly 90 miles" from Duluth lands on Lutsen, not between Tofte and Grand Marais. About 95 miles fits the stated location.
+  2. Ch 4's "looked up the street toward the lake" doesn't fit the layout: the lake is across Harbor Street, not up it.
+  3. The Sawtooth ridges never appear in Ch 1-6, and Highway 61 appears only as traffic. Plant both before any storm or cut-off plot relies on them.
+  4. The lighthouse for the Ch 21-22 climax isn't planted on the page yet (only the Ch 5 jigsaw). Decide whether it's a tower on the point or a breakwall light.
+  5. Silver Bay is about 40 miles from the Cove, so "two hours" in Ch 4-5 is a stretch even in July traffic.
+  6. The Mayor's "official residence" is unusual for a small Minnesota town; consider her own house.
+  7. Book 4's "town square" vs. Ch 5's "green by the marina": pick one name (likely the green).
+  8. The .docx bible v5 still says Knife River Cove and Danielle. Leo's title is police chief on the page; keep it that way in notes and talk (not sheriff).
 
 
 ## Daniele revision of Ch 1-3 (canon)
