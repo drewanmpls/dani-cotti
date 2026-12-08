@@ -20,6 +20,7 @@ The project manager updates this after every chapter. Writers and editors read i
 - **Chloe and Vance (decided 2026-12-07):** she handled restaurant PR clients at her Twin Cities firm; he recognized her name on the grant paperwork.
 - **Truffle oil:** Chloe dosed the bottle during the parade, then saw the "T4: NO TRUFFLE" ticket on the pass, dosed Table Four's small dressing batch in Nonna's cruet instead, and took the bottle. Only Vance's plate was at risk (Andrew, 2026-12-08): other diners' dressing was in squeeze bottles, and she assumed the truffle oil Dani saves for occasions was for the critic. Her gold FESTIVAL STAFF wristband tore on the bent dry-storage shelf bracket.
 
+- **Other kitchen suspects (Andrew, 2026-12-08):** Annika and the Mayor; Sterling stays out of the kitchen. Full plan in the outline's locked decisions. Short form: Annika slips in the back about 11:45 mid-parade with a bud vase of blue delphinium for Table Four (her family's Grand Marais smokehouse closed after Vance's herring review); comes out and is cleared in Ch 13 (lab: monkshood, not delphinium); she noticed the restroom door open and nobody inside (pays off Ch 20). The Mayor walks down the hall past the side station about 12:35, before plating; Babs sees it; she saw Vance take a heart pill at the table. Keep the dosing time vague through Ch 14. Cleared in Ch 20 by Theo (witness only): he saw the empty truffle-oil spot just before noon.
 - **Vance's heart (Andrew, 2026-12-08):** Vance has a known irregular heartbeat and takes daily heart pills. It's why the aconite kills him so quickly. Chloe could know it from her restaurant PR days. Plant: Dani sees the pill bottle in Vance's Harbor Point Inn suite in Ch 7 and understands it later; the medical examiner can confirm it in a line. Suggested, not yet decided: in Ch 3 he eats over 15-20 minutes with numb lips before collapsing, and is pronounced dead at the hospital.
 
 ### Timeline
@@ -90,7 +91,7 @@ The project manager updates this after every chapter. Writers and editors read i
   - The Ch 10 wristband scrap shows only blue and gold, so it could be a VIP or STAFF band. Only in Ch 20 does Dani realize which (gold = STAFF).
   - Why the T4 cruet is half empty: Chloe poured off dressing to make room for the poison (where she poured it is an unused clue). The cruet was only for Vance's plate. Revise the motive for taking the bottle to "hide premeditation," not "protect others."
   - The Mayor's "dressing on the side" was the house vinaigrette, not the lemon-caper dressing. Say so when it next comes up.
-  - The Mayor needs on-page opportunity before Ch 15 (e.g., a trip to the restroom past the side station after 12:30), or Ch 15 rules her out on timing.
+  - The Mayor needs on-page opportunity before Ch 15. Decided 2026-12-08: her 12:35 walk down the hall, seen by Babs. Still to plant in Ch 3 (with Annika's bud vase on Table Four and Vance's heart pill).
   - Hank's alibi (Ch 11) must cover the parade window as well as lunch; he was docking at 11:40.
   - Dani hasn't told anyone about the Friday fuel-dock fight. Ch 4 decides whether she tells Leo.
   - Restaurant closed Friday dinner. Leo owes a "meatball verdict." Babs: the Mayor's banner was printed in Duluth.
@@ -168,7 +169,7 @@ Plot, clues, timeline and killer unchanged. New on the page: Claire line (Ch 1);
 - **When Aunt Gina died:** Ch 6 implies about 1992 or 1993 (Daniele knew her only by her handwriting). Proposed: Gina died in 1993; confirm with Andrew.
 - **Present year:** the 1989 and 1992 dates imply roughly 2026; "thirty years" figures (Vance's career, Gina's recipe) depend on it.
 - **Daniele's church:** Ch 5 has a fellow parishioner, Dottie, and the family has a rosary and a ceramic saint, so Catholic; the Lutheran altar guild only sends banana bread. Confirm.
-- **The Mayor's opportunity** near the side station is still unplanted (needed before Ch 15).
+- **The Mayor's opportunity** near the side station: decided (12:35 walk down the hall, seen by Babs), not yet on the page in Ch 3.
 - **Monkshood source** (Ch 13) and the **Chloe/Vance link** (PR client, grant paperwork) are still to be shown before the reveal.
 
 ### Canon backstory change: the layoff (Andrew, 2026-12-08)
