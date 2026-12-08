@@ -25,7 +25,7 @@ The test for any line: would Andrew say it out loud to a friend, or does it soun
 
 ## Humor
 - **Dry and sideways.** Humor slips in as an aside mid-paragraph. No setup-and-punchline jokes, no slapstick, no characters mugging for the reader.
-- **Parentheses are where the jokes live.** A short parenthetical can carry the punchline in narration. Keep it to a few per chapter so it stays a treat.
+- **Parentheses are where the jokes live.** A short parenthetical can carry the punchline in narration. Keep it to 0 to 2 per chapter (see AI tells below) so it stays a treat.
 - **The narrator laughs at himself.** Dani can be wrong, flustered or a little ridiculous, and say so plainly. He doesn't need to look perfect to be likable.
 - **Understatement beats exaggeration.** Describe something absurd in a flat, calm tone and let the reader do the laughing.
 - **Swearing stays cozy.** Andrew's personal writing uses an occasional swear for comic timing. Cozy readers expect clean language, so use a mild or cut-off version, or let another character react to what Dani almost said.
@@ -49,7 +49,7 @@ The test for any line: would Andrew say it out loud to a friend, or does it soun
 | Mark | How to use it |
 | --- | --- |
 | Em dashes | Avoid. Use commas, periods, parentheses or colons instead. |
-| Parentheses | Asides and quiet punchlines in narration, a few per chapter. |
+| Parentheses | Asides and quiet punchlines in narration, 0 to 2 per chapter. |
 | Italics | Emphasis on a single word, the fiction version of Andrew's *asterisks*. |
 | Ellipses | Dialogue only, for a character trailing off or hedging. |
 | ALL CAPS | Rare, and only in a chatty character's dialogue. |
@@ -69,19 +69,31 @@ Andrew disappears when the writing tries to sound official or polished. Cut thes
 Rule of thumb from the personal voice guide: if a line could be on anyone's LinkedIn, it's not Andrew. In fiction, if a line could be on anyone's back cover, it's not Everett Allen.
 
 ## AI tells to cut
-*Repo-only section (not yet in the Claude Doc). Built from the outside critique of the Ch 1 to 6 draft that Gemini and Grammarly flagged, answered in the Dec 7 to 8 prose and craft passes (see `book1-crime-and-carpaccio/editor-notes.md`), plus patterns common in machine-drafted fiction. Any agent drafting or revising prose checks a chapter against this list before handing it back.*
+*Repo-only section (not yet in the Claude Doc). Built from Andrew's notes on the Gemini critique and Grammarly AI-detector check of the Ch 1 to 6 draft (Grammarly scored it as likely AI), answered in the Dec 7 to 8 prose and craft passes (see `book1-crime-and-carpaccio/editor-notes.md`), plus patterns common in machine-drafted fiction. Any agent drafting or revising prose checks a chapter against this list before handing it back.*
+
+**Rules for the next rewrite and Ch 7 onward (Andrew's notes):**
+- Vary sentence shapes and lengths.
+- Allow some messy or lopsided beats. Not every scene needs to be balanced.
+- Add red herrings and stray talk: conversations that wander, details that go nowhere.
+- Use 0 to 2 parentheticals per chapter.
+- Andrew's own rewording lowers detector scores the most, so leave room for his hand on every chapter.
+
+**What the re-check said improved, so keep doing it:** fewer similes and asides, lived-in texture (the WalleyeDad tangent, the creaky stair), and chapter endings on action.
 
 **Flagged in the critique of Ch 1 to 6:**
-- **Stock similes.** The [adjective + everyday object] kind: "like a heron," "like a golden retriever," "like a church basement," "like a cat at a bird feeder." Keep a simile only when it tells the reader something no plain sentence could.
-- **Self-commenting tags.** The narrator grading its own line: "which is different," "That's a different sentence," "and that's saying something."
-- **Stacked parentheticals.** A few a chapter is a voice; one a page is a tic.
+- **Stock similes.** The [adjective + everyday object or animal] kind: "like a heron that had just remembered an appointment," "a golden retriever who has heard the word vet," "like a church basement." Keep a simile only when it tells the reader something no plain sentence could.
+- **Stock wry tags.** The narrator grading its own line: "That's a different sentence," "which is different," "and therefore a bad sign."
+- **Quips at the ends of lines.** "The soup will forgive you. The town won't." "It's sad, is what it is." Some survived the second pass; hunt them down.
+- **Neat summing-up lines.** "I was thirty-eight and in charge of a restaurant..." The narrator wrapping a situation in one tidy sentence.
+- **Joke parentheticals.** Too many of them. The limit is now 0 to 2 per chapter.
 - **Aphorism exits.** A scene or chapter that closes on a neat moral or a quotable line. End on something done or said.
 - **Triads.** Three adjectives, three clauses, three examples, over and over. Use one, or two, or four.
 - **Stacked time setups.** Sentence after sentence opening with "By noon," "At eleven," "Ten minutes later." Vary how a scene moves through time.
-- **Checklist regional detail.** Place names, team jerseys and "Minnesota nice" dropped in to prove the setting. Local detail should be incidental, something a character would actually notice.
+- **Regional detail laid on too evenly.** Place names, team jerseys and "Minnesota nice" dropped in to prove the setting. Local detail should be incidental, something a character would actually notice.
 - **Announced quirks.** "For Roz, that's a speech." "Babs is everywhere." Show the habit and let the reader name it.
 - **Spotlit clues.** The narration pausing to look hard at a clue. Fair play means the clue is on the page, not that the camera zooms in.
-- **Uniform rhythm.** Every chapter built the same way: same paragraph lengths, same beat pattern, same kind of exit. Let a procedural chapter be plain and a talky one be talky.
+- **One cadence on repeat.** A short declarative sentence, then a dry, balanced clause, again and again.
+- **Too-even pacing.** Beats, clue drops and dialogue all arriving at the same tidy intervals. Every chapter built the same way, with the same paragraph lengths and kind of exit. Let a procedural chapter be plain and a talky one be talky.
 
 **Other machine habits to watch for:**
 - **The held breath.** "A breath she didn't know she was holding," "let out a breath," "the breath left his lungs."
