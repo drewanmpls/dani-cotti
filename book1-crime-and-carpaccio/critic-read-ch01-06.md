@@ -156,7 +156,7 @@ Short bursts, interruptions, dodged questions: as the voice guide asks. The Leo 
 8. **Ch 1 and Ch 3, "Danielle":** Chloe and Vance make the same slip. The bible makes it the mark of an "unfriendly newcomer," so it pairs Chloe with the victim's rudeness, one more small flag. Keep Vance's; give Chloe's to someone harmless, or cut it.
 9. **Ch 6, Babs's dates:** she says Arvo left in '93 and that Julian "would've been eighteen," but eighteen only fits 1992. If that's deliberate (her math backs Roz), it's a nice touch. If not, keep it anyway.
 10. **Ch 3, garbled line:** "I'd grown up three streets from their school district." A district isn't a place you live three streets from; try "I grew up in their school district."
-11. **Bible files still say "she" for Dani:** `bible/voice-guide.md` line 22 ("Questions she asks herself... she answers") and nearby lines ("The narrator laughs at herself," "She doesn't need to look perfect"), and `bible/style-guide.md` line 24 ("her comparisons"). A writer agent reading these could slip back to the old pronouns. The continuity log's early rows also say "her," though the log notes those are superseded.
+11. **Style guide still says "her" for Dani:** `bible/style-guide.md` line 24 ("her comparisons"). The voice guide was fixed today. A writer agent reading the style guide could slip back to the old pronouns. The continuity log's early rows also say "her," though the log notes those are superseded.
 12. **Ch 4, preliminary aconite by evening:** fine for a cozy, because Leo calls it preliminary and unconfirmed. Keep that hedge in later chapters too.
 
 ## Representation and series rules
