@@ -95,6 +95,40 @@ Checked against the new section in `bible/voice-guide.md` (and checklist step 8a
 - **Soft-word fog:** fine. "Quiet" 9, "small" 9, "warm" 7, "soft" 4 across 17,900 words is normal.
 - **The button line.** Nearly every exchange ends on a deadpan one-liner from Theo, Roz, Leo or Babs. Each one is good. Together they're a rhythm the reader starts to hear coming. Let a few exchanges just stop.
 
+### Against Andrew's Gemini and Grammarly checklist
+
+Andrew's notes from the outside critique list the patterns below. Here is where each one stands after the second pass, then what's left chapter by chapter, with one example line each.
+
+| Pattern | Status | Where it's still showing |
+| --- | --- | --- |
+| Stock wry tags ("That's a different sentence," "which is different," "and therefore a bad sign") | **Fixed** in its original form. None of the three phrases is left. | The habit moved into trailing ", which" asides (36 of them), several of them grading the line: "which was fair," "which I find irritating in a person." |
+| Quips at the ends of lines | **Partly fixed.** Both examples from the critique survive. | "The soup will forgive you. The town won't." (Ch 3) and "It's sad, is what it is." (Ch 6), plus about one per scene elsewhere. |
+| Adjective plus object or animal similes | **Fixed.** The heron, golden retriever and the rest are gone; 8 "like a" left in six chapters. | A new family has grown in their place: "like a man owning up to a parking ticket" (Ch 2), "like a man walking a lot he was thinking of making an offer on" (Ch 5). Two "like a man..." similes are fine; watch for a third. |
+| Too many joke parentheticals | **Fixed.** 2 in six chapters (Ch 2 and Ch 5), inside the 0 to 2 rule. | None. |
+| Neat summing-up lines | **Partly fixed.** "I was thirty-eight and in charge of a restaurant..." is gone. | "This was my second summer in Sawtooth Cove and my first running Nonna's Table alone." (Ch 1); "Mostly I couldn't stand not knowing how the meal had been put together." (Ch 5); "...and I didn't know what to do with any of it." (Ch 6) |
+| Same cadence: short declarative, then a dry balanced clause | **Still there.** This is the biggest one left. | "I didn't lift anything back. I had a paper boat of fish." (Ch 2); "He said it plainly. I preferred that to the alternatives." (Ch 4). Five scene exits end on the same dry clause (Ch 1, 2, 5 twice, 6). |
+| Lists of three | **Still there**, mostly in character introductions. | "Slim, in black, dark ponytail." (Ch 1); "Big, bearded, in a canvas Carhartt jacket" (Ch 2). |
+| Stacked time-setting openers | **Still there.** 14 of 34 scenes open on a clock time. | "At five o'clock on festival Saturday..." then "By eleven..." then "The Harbor Street parade starts at eleven-thirty sharp..." (Ch 3) |
+| Scenes that end on an aphorism | **Mostly fixed.** Chapter endings now land on action or dialogue. | Two scene exits are still sayings: "A boy goes to the Cities, and comes back with opinions." (Ch 6) and "She likes him. She just hasn't noticed yet." (Ch 2) |
+| Beats, clue drops and dialogue too even and tidy | **Still there.** Every chapter is five or six scenes, each with one clue and a closing button, and nearly every exchange is question, quip, question, quip. | Ch 4's walk-through: each question gets a complete, useful answer in order. Real witnesses ramble, forget, and answer the wrong question. |
+| Quirks the narration points out | **Partly fixed.** "Babs is everywhere" and "For Roz that's a speech" are gone. | "I have never once seen her arrive anywhere." (Ch 3); "which she only does when it's going to be a long one" (Ch 6); "and in Sawtooth Cove it did" (Ch 1). |
+| Regional detail laid on evenly | **Partly fixed.** The Packers jersey, Plymouth and Maple Grove are gone. | Still four to six references per chapter, spread like seasoning. Ch 4 is the heaviest: "Uff da," "Oh, geez," "You bet," Silver Bay, a Buick and Grand Marais in one chapter. |
+
+**What the re-check said improved, and still holds:** fewer similes and asides, lived-in texture (WalleyeDad, the creaky stair, the rooster, the misspelled transom), and chapter endings on action ("I'm going to need to bake something," "Tomorrow. Walk.").
+
+**Against the rules for the next rewrite:** parentheticals are already at 0 to 2. Sentence shapes and lengths still don't vary enough (see the cadence row). There are almost no messy or lopsided beats: every scene resolves, every exchange lands its button. There is little stray talk, apart from the pickleball teachers and Babs on the phone to Marge. Red herrings are thin on the page until the Annika and Mayor plants go in (fix 1).
+
+#### Chapter by chapter
+
+- **Ch 1.** *Still there:* summing-up line ("my first running Nonna's Table alone"), pointed-out quirk ("and in Sawtooth Cove it did"), wry tag ("which was fair"), triad intros (the Mayor, Chloe, Babs), three time-stamped openers. *Fixed:* the "thirty-eight" summing line, the old similes, the repair-list bracket no longer spotlit.
+- **Ch 2.** *Still there:* the cadence ("I didn't lift anything back. I had a paper boat of fish."), a quip exit ("She just hasn't noticed yet."), a wry tag exit ("which didn't need checking"), triad intros (Leo, Sterling, Hank, Roz), seven one-line punch paragraphs. *Fixed:* the Packers jersey, the wristband commentary, most of the parentheticals (one left, and it's a good one).
+- **Ch 3.** *Still there:* the soup quip, the stacked clock openers (five o'clock, by eleven, eleven-thirty, twelve twenty-seven), a pointed-out quirk ("I have never once seen her arrive anywhere"), "Something in his face changed," and the spotlit timing of Chloe's absence. *Fixed:* "men named Gary," the old similes; the death scene's restraint ("a sound I'm not going to describe") is the voice at its best.
+- **Ch 4.** *Still there:* the cadence ("He said it plainly. I preferred that to the alternatives."), the tidy walk-through, the heaviest regional seasoning (Wren's three Minnesotanisms in four lines), "He let that sit there between us." *Fixed:* the "Not twenty" correction, the line-editor's cuts pointing at Chloe; the procedural plainness the craft pass wanted is there.
+- **Ch 5.** *Still there:* "Not sad, exactly. Ready." (balanced contrast), "Nobody said anything else, and nobody needed to," two wry tag exits ("which were on her chest," "which I couldn't taste"), the summing line about not knowing how the meal was put together, the Lutheran-casserole checklist. *Fixed:* "Roz hid it," the Plymouth and Maple Grove names; the WalleyeDad tangent is exactly the stray talk Gemini asked for, so trim it rather than cut it.
+- **Ch 6.** *Still there:* "It's sad, is what it is," the aphorism exit ("comes back with opinions"), "Babs let out a breath," a pointed-out quirk (the stool "only... when it's going to be a long one"), the summing exit ("I didn't know what to do with any of it"). *Fixed:* the "every Minnesota family owns three cookie tins" line, the closing aphorism (it now ends on the oven).
+
+Andrew's note says his own rewording lowers the detector score the most. That fits what's left: the remaining patterns are rhythm habits, not word choices, and they come out fastest when a person rewrites a paragraph by ear rather than when an editor swaps phrases.
+
 ## The supporting cast
 
 - **Babs:** the best character in the book. Folksy, sharp, always a step ahead. "I've been unlocked, honey. I did not care for it." Her keeping Vance's identity to herself is believable as written.
