@@ -50,7 +50,7 @@ Items marked **(new)** are additions to the original 12-chapter outline. They ar
 | 24 | Family Style | Nonna's Table reopens to a packed room. Leo stops by after his shift for late pasta, sparks fly over homemade tiramisu, and the book closes with Aunt Gina's carpaccio recipe. | Outline |
 
 ## Still to decide later
-- **How Chloe knew Vance:** suggestion, she handled restaurant PR clients at her Twin Cities firm and he recognized her name on the grant paperwork.
+- Nothing outstanding on this list. (Decided 2026-12-07: Chloe knew Vance because she handled restaurant PR clients at her Twin Cities firm, and he recognized her name on the grant paperwork.)
 
 
 ## Daniele canon (Andrew, 2026-12-07)

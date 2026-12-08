@@ -18,6 +18,12 @@
 - Use real North Shore flavor (Highway 61, Two Harbors, Duluth, smoked fish, lefse, the Cities) without naming real private businesses.
 - Food scenes are sensory and specific. Aunt Gina's recipe cards appear as short italic quotes in her voice.
 
+## Minnesota and Twin Cities texture (Andrew, 2026-12-07)
+- Weave in more Minnesota and Twin Cities references, a few per chapter, as natural asides: the Cities versus the North Shore, Minneapolis and St. Paul, Edina, Lake Street, the chain of lakes, the Mississippi, the Star Tribune and City Pages era of the alt-weekly, the Vikings, Twins and Wild, the State Fair (and food on a stick), hotdish and church-basement potlucks, Lutheran everything, lefse, wild rice, walleye, "Minnesota nice" and the polite way it hides a grudge, "uff da," "you bet," the Duluth rivalry, the drive up Highway 35 and 61, lake-effect cool while the Cities swelter.
+- **Duluth and Superior are close (Andrew, 2026-12-07).** Knife River Cove is a short drive up the shore from Duluth, with Superior, Wisconsin across the bridge. Use them as the nearby "big town": the Aerial Lift Bridge and ship traffic, Canal Park, the Duluth hillside streets, the Duluth paper and Duluth TV stations, the BCA and medical examiner working out of Duluth, Superior's Wisconsin side (cheaper gas, different liquor laws), Duluth hospitals, ore boats and the harbor. Leo is ex-Duluth homicide, so he knows both.
+- Dani is a former Minneapolis critic, so her comparisons should come from Twin Cities restaurants and neighborhoods in general terms. Do not name real private businesses.
+- Keep it light and specific; one telling reference beats a list.
+
 ## Format
 - **No em dashes.** Use commas, periods, semicolons, parentheses or colons instead.
 - Chapters run about **2,700 words** (1,800 to 3,500; vary with the scene). Books run about 65,000 words in 24 chapters.
