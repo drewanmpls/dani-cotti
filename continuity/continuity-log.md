@@ -30,7 +30,7 @@ The project manager updates this after every chapter. Writers and editors read i
 | Ch | Day | Time | Event |
 | --- | --- | --- | --- |
 | 1 | Friday (festival eve), July | Morning | Dani wakes in the apartment over the kitchen; opens the binder at the host station. Marco arrives 7:40. |
-| 1 | | 10:58 to ~11:30 a.m. | Mayor Thorne and Chloe visit with the HARBOR STREET BEAUTIFICATION STANDARDS packet and the grant pitch. Chloe "walks the kitchen" (back door, side station, dry storage). Mayor calls Sterling "Victor." |
+| 1 | | 10:58 to ~11:30 a.m. | Mayor Thorne and Chloe visit with the HARBOR STREET BEAUTIFICATION STANDARDS packet and the grant pitch. Chloe "walks the kitchen" for the fire marshal (extinguisher, sprinkler, hood vent, exit sign, alley door, aisle, floor drain, fire blanket, a look into dry storage; dry storage and the side station are no longer singled out, and Chloe's "Every page" line is cut: only the Mayor says Chloe handles the grant paperwork). Mayor calls Sterling "Victor." |
 | 1 | | After | Dani reads Sterling Harbor Partners' third offer letter (expires on the 15th); files it under the host station. |
 | 1 | | Afternoon | Babs: Vance said on his podcast he's "slumming it on the North Shore." Tablet reservation: *J. Vance, party of one, 12:30, Table Four*; changes to party of two while Dani watches. |
 | 2 | Friday | Late afternoon | Leo tells Dani her A-frame sign is in the parade route; lets her move it two feet; permit "a formality on Monday." Buys meatballs, sauce on the side. |
@@ -38,7 +38,8 @@ The project manager updates this after every chapter. Writers and editors read i
 | 2 | | ~10:15 p.m. | Dani sees Vance and Hank arguing on the fuel dock. Vance looks up the dock, smiles at her, walks toward the Harbor Point Inn whistling. |
 | 3 | Festival Saturday | 5:00 a.m. | Dani sears the tenderloin (slept badly). |
 | 3 | | ~11:00 a.m. | Everyday dressing into squeeze bottles; Table Four's batch hand-whisked in Nonna's little chipped glass cruet (enough for four plates), filled to the shoulder, "T4" on masking tape on the neck; set on the marble side station. **T4: NO TRUFFLE** ticket clipped to the rail above the pass, visible from the hall. Annika delivers centerpieces. |
-| 3 | | 11:40 a.m. | Parade. All staff outside. Chloe (gold STAFF band, left wrist) breaks off, goes in to use the restroom (down the hall past the kitchen), gone a long time; comes out tugging her left sleeve over her wrist. |
+| 3 | | 11:40 a.m. | Parade. All staff outside. Chloe breaks off and goes in to use the restroom (down the hall past the kitchen; she is gone through the fire truck, the Babs/Leo chat and the first two classic cars). The sleeve tug and the gold STAFF band line are cut from Ch 3 (2026-12-09): she simply goes by in the tail of the parade behind the third car, phone out. Her gold band stays on the page in Ch 2 only. |
+| 3 | | ~12:05 p.m. | Parade over; staff come back in through the front. Dani sends Theo for two tins of good anchovies and a bag of double-zero from dry storage and, first, to carry Annika's lupine bucket from under the side station out to the alley. Plants Theo's two Ch 20 observations: the empty oil spot behind the anchovies, and the bucket (the page shows only the errand, the bell and screen door, and later the chain on the dry-storage bulb). |
 | 3 | | 12:27 p.m. | Vance arrives; thumb along the binder's inner sleeve; cannoli memory. Bud vase of blue delphinium already on Table Four (Dani assumes it came with Annika's 11:00 centerpieces and Marco set it out). Mayor joins ~12:30. Binder later found closed. |
 | 3 | | ~12:35 p.m. | Orders in (carpaccio; Mayor's green salad). Marco reports the Mayor has gone down the hall to the restroom and Babs watched her the whole way over her upside-down menu. Dani slices in the kitchen. |
 | 3 | | ~12:40 p.m. | Dani dresses the plate from the T4 cruet at the side station and carries it out. Mayor back at the table. Vance takes a white tablet from a silver pill case, the Mayor watching. First bite: "The lemon is aggressive." Dani says thank you and goes back to the kitchen. |
@@ -47,7 +48,7 @@ The project manager updates this after every chapter. Writers and editors read i
 
 ### Places
 - **Nonna's Table:** 1920s brick mercantile on Harbor Street. Arched window at Table Four (two-top, red-and-white checkered cloth). Garlic braids over the pass and in the doorway. Terracotta floor. Marble side station just outside the swinging kitchen doors. Ticket rail above the pass. Host station: binder on a brass stand, reservation tablet beside it, drawer underneath (Sterling's letters). Restroom down the hall past the kitchen. Back door to the alley with a bell and screen door. Deck oven. Rooster doorstop (1974 church rummage sale, $1, chipped comb).
-- **Dry storage:** narrow room off the kitchen, metal shelving. Top shelf: the one imported bottle of white truffle oil (gold seal). Bent bracket on the left side of the top shelf; catches sleeves; Dani has meant to fix it since April.
+- **Dry storage:** narrow room off the kitchen, metal shelving. Top shelf: the one imported bottle of white truffle oil (gold seal). Bent bracket on the left side of the top shelf; Ch 1 says it "got my knuckles" (no longer "caught my sleeve", 2026-12-09); Dani has meant to fix it since April (Ch 10 only; Ch 9 no longer mentions it).
 - **Apartment upstairs:** reached by back stairs that creak in three places. Nonna's bedroom (50 years): reading glasses on the nightstand, rosary by the door, ceramic saint facing the lake.
 - **A-frame sidewalk sign:** slate face, green frame painted by Nonna in 1991, "NONNA'S TABLE" in cream; chalk: "TODAY: LAKE TROUT, ASK ABOUT THE PIE."
 - **Purl & Page:** next door. Yarn in front, used books in back.
@@ -230,7 +231,7 @@ Andrew said yes to reworking the death scene. Ch 3, Ch 4, their audio copies and
 - **Ch 4:** Chloe's entrance no longer mentions sleeves ("black blouse" only).
 - **Ch 5:** Duluth headline is now CHEF'S COLD DISH: CRITIC STRICKEN AT TABLE FOUR (he died at the hospital).
 - **Ch 4 Chloe kindness:** when Marco's knees go and Leo says "Get him some water," Chloe (in the hall with the Mayor's sparkling water) brings Marco a plastic cup of tap water, Leo lets her into the kitchen, she closes his hands around it: "Small sips. You're okay. Everybody shakes." Wren no longer runs the tap.
-- **Open:** making sleeve-tugging Chloe's habit from Ch 1 (critic's fuller fix) is not done; Andrew approved the Ch 3 cover only.
+- **Chloe sleeve pointer (2026-12-09):** cut from Ch 3 entirely at Andrew's request (reader test found it the loudest Chloe pointer). Do not reintroduce a sleeve habit.
 
 ## Revised Ch 7 to 24 (canon, Andrew approved 2026-12-08)
 The outline's Ch 7 to 24 rows were replaced. Reasoning in `book1-crime-and-carpaccio/proposals/outline-ch07-24-revised.md`. None of this is on the page yet.
@@ -296,3 +297,13 @@ Facts on the page not previously logged:
 - **Ch 12:** Wren's camper in the ditch north of Tofte; Leo's call with the state at 7 a.m. and the ME at 8; Doreen's own inventory.
 
 New open threads: how Vance got photocopies of Sterling's three letters to Dani (Dani: "no idea"); Chloe's Monday-morning statement to Leo (Ch 4) is never reported; the T4 bud vase's fate after Ch 3 (Ch 13 and 14 need it for the lab); the unexplained "lemon" on Vance's to-do list; whether the hall to the restroom passes the side station (Ch 20 needs it on the page).
+
+## Chloe de-emphasis and reader-test fixes (2026-12-09, from the first-time-reader report)
+- **Chloe pointers thinned:** Ch 1 kitchen walk is now a general fire-marshal checklist (see Timeline); her "Every page" line is cut. Ch 3: sleeve tug and parade-band mention cut. Ch 5: Chloe's "sorry, truly" bandstand moment is cut, and an unnamed woman from the Mayor's office stands behind the Mayor. Ch 10: the Bands list no longer says Chloe snapped on the wristbands (Ch 2 still does). Kept: Ch 2 wristband table, Ch 3 restroom errand and her order for the Mayor, Ch 4 interference and kindness to Marco, Ch 7 "girl from the Mayor's office" phoned the Inn twice, the Ch 9 letter she signs.
+- **Birchbark (Ch 8):** the press release's contact is printed: **Dana Voss, Senior Account Director**, a name Dani doesn't know. Ch 14's press kit must name Birchbark Communications as Chloe's former firm; Ch 20 ties it to the clipping. Dana Voss is a colleague, not Chloe.
+- **Cannoli card (Ch 9):** Dani no longer remarks on the J., the cookie-tin photograph or the hand. Only the listing remains ("a small square script, all corners, signed *J.*"). He connects it in Ch 18 (the "different hand" notice moves there; Ch 18 should say he'd noticed the hand years ago).
+- **Theo's plants (Ch 3):** see Timeline, 12:05. Ch 20 payoff: Theo found the oil spot empty fetching anchovies, and the bucket already smelled of lemon and capers when he carried it out. Ch 13: Annika's grumble about dressing in the lupine; Theo's "it was like that when I carried it out" now has a scene to point to.
+- **Dunmore (Ch 10, 11):** Dani last saw the oil Friday morning after the delivery came in, so Friday never implicated Dunmore for the oil; Wren's text clears him for Saturday. Dani says so in Ch 11.
+- **Crossword (Babs and Roz):** cut from Ch 5, 6, 7, 10, 11. Remaining: Ch 6 Roz does the Sunday crossword and corrects 1992 with her pencil (functional); Ch 9 Roz with the crossword at the two-top. Outline plan is Ch 9, 13, 19, never solved.
+- **Sterling sighting (Ch 11):** from Hank's deck Dani sees Sterling in a camel overcoat walking the east-end lots by the old ice house with three men in hard hats (Tuesday ~11:30). Ch 16's "never left the tent" alibi is about Saturday, unaffected.
+- **Trims:** Ch 5 comment-scroll and editor aside; Ch 7 blazer-packing business; Ch 9 onion argument. Cruet arithmetic untouched.
