@@ -338,3 +338,48 @@ Full per-chapter names and facts are in book1-crime-and-carpaccio/editor-notes.m
 - **Ch 23:** Sterling's card (*The offer will keep. So, I find, will I.*); the Mayor stays mayor (East End Harbor Holdings notes only); Hank's October 1992 account; Kirsten (nurse in Mesa) and the 1989 photo; the J. card hand matched to Vance's to-do pad. Monday is the closed day.
 - **Ch 24:** the Saturday TWO weeks after the festival (beat sheet said one). Leo: "These are better. Don't tell her." His grandmother died eleven years ago. Cruet back on its shelf. Lighthouse light back on after eleven (dark since Thursday). Recipe card as in recipe.md.
 - **Open:** state returns the binder and cruet quickly; Vance's pry tool still unexplained; Chloe's 2019 Eat Street pan vs Ch 8's 2011 steakhouse clipping; Hank "at the end of the bar" (no bar in Places); recipe is a second H1 in ch24.md (check the EPUB build).
+
+## Whole-book pass (2026-12-09)
+Full report: `continuity/book1-continuity-pass.md`. Ch 7-24 edited in place (wording only); Ch 1-6 report-only.
+
+**Corrections to stale entries above (page wins):**
+- Decided facts: "Dani left the paper two years ago" is the layoff canon (laid off from the Strib; came north two years ago).
+- Decided facts, kitchen suspects: Theo's empty-shelf sighting is about 12:05, not "just before noon."
+- Decided facts, Chloe's order inside: superseded by the Ch 22 order (reads the ticket, back into dry storage for the bottle, doses and tops up the cruet, bottle into the tote). Same twelve minutes.
+- Timeline Ch 2 / open questions: Dani is he/him ("his A-frame," "smiles at him," "whether he tells Leo").
+- Characters: Dani reviewed for the Strib, not "a Minneapolis weekly." Leo turned around a sunburned man in a fishing hat (no Packers jersey). Chloe's "Fewer errors"/"every page" line is cut; the surviving line is the Mayor's "Chloe handles all the grant paperwork." Theo's Ch 1 line is "It's prep, Marco. It's not surgery."
+- Clue table Ch 1-3: Chloe's walk no longer singles out the side station; the sleeve tug is cut.
+- Timeline Ch 5: the Mayor reviews "sidewalk and sign permits."
+- Ch 13/14: no shop card with the vase; Wren bagged cloth, vase and water; the lab cleared vase, stem and water.
+- Ch 7 crossword: one clause survives (Roz "looked up from the crossword" before "That's a bread").
+- Calendar: Ch 23 runs Friday (morning after the arrest) to Monday; Ch 24 is the Saturday two weeks after the festival.
+
+**Changed on the page in this pass:**
+- **Ch 8:** potatoes were "the only meal I'd had that day" (was "since noon").
+- **Ch 10:** Dani quotes his Ch 4 words exactly: "a produce driver yesterday."
+- **Ch 13:** Doreen "traded onto days for the week" (settles the nights/days open item for Ch 13, 15, 20). Dani read Vance's herring review years ago and raised it himself at Purl & Page (Babs didn't tell him).
+- **Ch 18:** no photo of the press kit on Dani's phone.
+- **Ch 20:** the festival ended Sunday (Doreen).
+- **Ch 22:** Chloe asks for "what you found," not "the drive" (she never knew what Vance hid). Dani's lie benchmark is a 2021 crêperie review (his Strib years are about 2018-2024). Chloe had called the Inn **twice** by Wednesday night; the third call is Thursday 3 p.m. (Ch 20).
+- **Ch 23:** Kirsten works at a hospital in **Scottsdale** (Ch 7), not Mesa. Wren took the binder off Dani's lap at the station Thursday night for the state; it came back Monday by courier. The sleeve is inside the front cover (twice).
+- **Ch 24:** Nonna's Table has a **counter** with stools at the end of the pass, not a bar (Hank sits at the far end; Leo at the end by the pass). The door sign is a flip sign. The light on the point is simply going round at 11 p.m. ("every night since they'd got the line back up"); it was out only on the storm night (Ch 21).
+
+**Places, added:**
+- Counter with stools at the end of the pass (Ch 3 Babs, Ch 23 and 24 Leo, Ch 24 Hank and Roz).
+- Nonna's Table is closed Mondays (Ch 9, 23, 24).
+- The marble side station sits between the kitchen's swinging doors and the dining room (Ch 13: "past that marble thing by the doors and into the dining room").
+- Door sign flips OPEN/CLOSED (Ch 3, 15, 24); Ch 23's handmade OPEN sign with a lemon is propped in the window.
+
+**Facts on the page, not previously logged:**
+- Ch 15: Theo had been told he could go at two and stayed; cream to the Kowalskis' chest freezer, cheese and fish to the Inn.
+- Ch 18: Dani copied Gina's real cannoli card on a Monday in January, lemon drawn in the margin.
+- Ch 22-23: Park & Lindgren was co-founded by Chloe; the drive holds two years of Vance's files on it.
+- Ch 23 Anchor: Hank, Walt, Roz, Babs, the VIP-tent bartender, a handful of the committee, an insurance man from Tofte. Leo not present.
+- Dani's age (38) still appears nowhere on the page.
+
+**Still open (Andrew's calls; see report section 5):**
+- **Truffle top-up (high):** Ch 22 has Chloe refill the T4 cruet "from the bottle" (the dosed truffle oil). A truffle-hating critic eats it without comment and the lab would have found truffle in a no-truffle dressing. Recommended: top up from her own steeped jar; she still takes the bottle.
+- **Heart-pill plant:** nothing before Ch 22 tells the reader Vance discussed his heart on the podcast (episode 211). Recommended: one buried line in Ch 9 (Dale) or Ch 5.
+- **Fair Isle pockets:** Ch 5's "gray cardigan, the one with the pockets" vs Fair Isle pockets in Ch 14-23. Proposed Ch 5 wording in the report.
+- **Ch 6 "I'd come north with her binder"** vs Ch 1 "It had come with the building." Proposed Ch 6 wording in the report.
+- Known items unchanged: Vance's pry tool; fast evidence return; 2019 Eat Street vs 2011 clipping; Leo's washout timing; the Mayor's stake; Kirsten "can't come until Friday" (Ch 7) and the funeral (Ch 11) never followed up; how Vance had copies of Sterling's letters; Chloe's Monday statement never reported; the Ch 14 ore dock; recipe.md vs Ch 3 technique (rosemary, capers in the dressing, ciabatta).

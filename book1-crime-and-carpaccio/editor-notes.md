@@ -627,3 +627,17 @@ Not fixed (for the PM or Andrew):
 - Update beats/ch24.md: "one week after the festival" should be "the Saturday after Ch 23's Monday" (two weeks), and "the lighthouse light comes on at dusk" should match whichever lighthouse option you keep.
 - Consider a line on why the state released the binder and cruet so fast.
 - Ch 23's Monday is now a closed day; the beat sheet's "Theo at the dish pit" still works, but log "closed Mondays" (Ch 9) under Places so it doesn't slip again.
+
+## 2026-12-09: Whole-book continuity pass, Ch 1-24
+
+Read all 24 chapters against the log, bible, outline, recipe and these notes. Full report with quotes, severities and every edit: `continuity/book1-continuity-pass.md`. The log has a new "Whole-book pass" section.
+
+**Edited in place (wording only):** ch08, ch10, ch13, ch16, ch18, ch19, ch20, ch22, ch23, ch24. **Not edited:** ch01-ch06 (Andrew's; exact find/replace in the report, section 6). No em or en dashes in any chapter.
+
+**Continuity problems found and fixed:** Chloe asks for "the drive" she can't know about (Ch 22, now "what you found"); Chloe's "three times by then" calls (Ch 22, now twice; the third is Thursday); Kirsten in Scottsdale (Ch 7) vs Mesa (Ch 23, now Scottsdale); binder sleeve "at the back" (Ch 23, now inside the front cover, twice); who told Dani about the herring review (Ch 13 vs Ch 6); the lighthouse dark nine days and "coming on" at 11 p.m. (Ch 24); a bar at Nonna's Table (Ch 24, now the counter); a 2017 review outside Dani's Strib years (Ch 22, now 2021); the binder's custody between Ch 22 and Ch 23; Doreen's day shifts (Ch 13 clause); the festival's last day (Ch 20); Ch 10 misquoting Ch 4; Ch 8 meal timing; a press-kit photo Dani never took (Ch 18); plug-in vs flip OPEN sign (Ch 24).
+
+**Found, not fixed:** truffle oil in the T4 top-up (Ch 22; high, mechanism, Andrew); Fair Isle pockets vs Ch 5's "gray cardigan, the one with the pockets" (Ch 5 wording proposed); Ch 6 "I'd come north with her binder" vs Ch 1 "came with the building"; Ch 4 low sun at 6 p.m.; Ch 6 "twenty-some years" for Babs and Roz; Ch 9 "formality" paraphrase; Kirsten's Friday visit and the funeral never followed up; recipe.md vs Ch 3 technique.
+
+**Tics trimmed:** "read it twice" (Ch 8, 16, 23), "hat on his knee" (Ch 16, 23), "to nobody in particular" and two "flat"s (Ch 22), "dishwater" (Ch 19), Marco's narrated "Dani" habit (Ch 24). Book-wide counts and structural repeats (clock-time openings, hand-gesture exits, the number eleven, word-counting jokes) are listed in the report, section 4, for Andrew's hand.
+
+**Story-level suggestions for the PM (not edited):** have Chloe top up the cruet from her jar, not the truffle bottle; plant Vance's on-air heart talk before Ch 20 (Ch 9 Dale or Ch 5); tie Chloe to the 2011 Birchbark release in one Ch 22 clause; one line each, optional, for the pry tool, Leo's washout timing, Kirsten's funeral and Chloe's Monday statement; update the outline calendar (Ch 23 is Fri-Mon, Ch 24 two weeks out) and the outline's stale "just before noon" for Theo.
