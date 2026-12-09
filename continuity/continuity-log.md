@@ -383,3 +383,9 @@ Full report: `continuity/book1-continuity-pass.md`. Ch 7-24 edited in place (wor
 - **Fair Isle pockets:** Ch 5's "gray cardigan, the one with the pockets" vs Fair Isle pockets in Ch 14-23. Proposed Ch 5 wording in the report.
 - **Ch 6 "I'd come north with her binder"** vs Ch 1 "It had come with the building." Proposed Ch 6 wording in the report.
 - Known items unchanged: Vance's pry tool; fast evidence return; 2019 Eat Street vs 2011 clipping; Leo's washout timing; the Mayor's stake; Kirsten "can't come until Friday" (Ch 7) and the funeral (Ch 11) never followed up; how Vance had copies of Sterling's letters; Chloe's Monday statement never reported; the Ch 14 ore dock; recipe.md vs Ch 3 technique (rosemary, capers in the dressing, ciabatta).
+
+### Andrew's four yeses (2026-12-09, after the whole-book pass)
+- Ch 4, 5, 6 fixes applied in his docs and the repo: Ch 4 evening sun (no "last of the sun" at 6 p.m. in July), Ch 5 "the one with the deep pockets", Ch 6 "I'd inherited her binder with the building".
+- Ch 9: Dale mentions Vance's podcast bit about his cardiologist and heart pills (plants Ch 22's episode 211).
+- Ch 22: Chloe ties the Ch 8 steakhouse clipping to herself (Dana Voss's account; she wrote the follow-up her first year at Birchbark, 2011; Vance kept it).
+- Sterling's letters and the Mayor's open stake stay open as Book 4 seeds. Cruet top-up from Chloe's own jar stands (not vetoed).
