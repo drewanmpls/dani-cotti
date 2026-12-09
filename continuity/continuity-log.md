@@ -42,7 +42,7 @@ The project manager updates this after every chapter. Writers and editors read i
 | 3 | | 12:27 p.m. | Vance arrives; thumb along the binder's inner sleeve; cannoli memory. Bud vase of blue delphinium already on Table Four (Dani assumes it came with Annika's 11:00 centerpieces and Marco set it out). Mayor joins ~12:30. Binder later found closed. |
 | 3 | | ~12:35 p.m. | Orders in (carpaccio; Mayor's green salad). Marco reports the Mayor has gone down the hall to the restroom and Babs watched her the whole way over her upside-down menu. Dani slices in the kitchen. |
 | 3 | | ~12:40 p.m. | Dani dresses the plate from the T4 cruet at the side station and carries it out. Mayor back at the table. Vance takes a white tablet from a silver pill case, the Mayor watching. First bite: "The lemon is aggressive." Dani says thank you and goes back to the kitchen. |
-| 3 | | ~12:40 to ~12:58 | Vance keeps eating; mouth goes numb a few minutes in; tells the server the capers are "fizzing"; more water, wants lemon slices; refuses the Mayor's two requests to stop. Dani stays in the kitchen (walleye sandwich for Table Nine). |
+| 3 | | ~12:40 to ~12:58 | Vance keeps eating; mouth goes numb a few minutes in; tells the server the capers are "fizzing"; more water, wants lemon slices; hears the Mayor ask if he's all right (Marco: "asked him twice"); her two requests to stop eating are Ch 4's account. Dani stays in the kitchen (walleye sandwich for Table Nine). |
 | 3 | | A little before 1:00 | Vance, gray and sweating, hand on chest: "My heart's doing something." Knee hits the table; Barolo glass breaks on the bread board; he folds onto the last of the plate and slides to the floor. Doris finds a pulse ("all over the place"). Marco calls 911. Paramedics ~4 min later, then Leo. Plate nearly empty (two lemon wedges untouched). T4 cruet a little under half full. |
 
 ### Places
@@ -106,7 +106,7 @@ The project manager updates this after every chapter. Writers and editors read i
   - Hank's alibi (Ch 11) must cover the parade window as well as lunch; he was docking at 11:40.
   - Dani hasn't told anyone about the Friday fuel-dock fight. Ch 4 decides whether she tells Leo.
   - Restaurant closed Friday dinner. Leo owes a "meatball verdict." Babs: the Mayor's banner was printed in Duluth.
-- Dani's age (38) was introduced by the writer in Ch 1; confirm with Andrew.
+- Dani's age (38) is in the bible and Andrew accepted it; it does not appear in Ch 1 to 12.
 - See `book1-crime-and-carpaccio/outline.md` for plot-level questions.
 - **Geography fixes from the map review (Andrew decided, 2026-12-08):**
   1. Distance: about 95 miles from Duluth (bible, style guide, log updated).
@@ -121,7 +121,7 @@ The project manager updates this after every chapter. Writers and editors read i
   - Raised separately in the kitchen-suspects work: where the poured-off dressing went (drain clue; **resolved 2026-12-08: Annika's bucket**); the NO TRUFFLE ticket is readable from the hall, so Chloe should see it before dry storage unless she notices it on her way out (**resolved 2026-12-08: eyes on her phone going in, reads it walking back from the restroom; see Chloe's order inside**); aconite onset is slower than one bite (numbness in 10-40 minutes, death later). **Resolved 2026-12-08** by the Ch 3 death rework.
   - Outline pronoun leftovers for Dani fixed (Ch 7, 8, 12, locked decisions).
 - **Poison delivery change (Andrew, 2026-12-08):** the poisoned dressing is no longer a shared pitcher. Dani hand-makes a small Table Four batch (Aunt Gina's card, no truffle) in Nonna's little chipped glass cruet, taped "T4"; everyone else's dressing comes from squeeze bottles. Ch 1 plants the cruet (Nonna's dressing for the tables she cared about) and the truffle oil "saved for occasions." Ch 1, 3, 4, 5 and the audio copies updated.
-  3. Town-name history (Andrew picked, 2026-12-08): in 1902 the two founding fishing families couldn't agree on Haugen's Landing vs. Sundberg Cove for the post office, so the town named itself for the ridges nobody owned. Not on the page yet; Babs should tell it in a later chapter. Family names are placeholders.
+  3. Town-name history (Andrew picked, 2026-12-08): in 1902 the two founding fishing families couldn't agree on Haugen's Landing vs. Sundberg Cove for the post office, so the town named itself for the ridges nobody owned. On the page in Ch 9 (Babs, corrected by Roz), see the 2026-12-09 section below. Family names are placeholders.
   4. Lighthouse planted on Ch 1's first page (bedroom window) and in the Ch 5 jigsaw. It's a tower on the point.
   5. Ch 4: Silver Bay drive is "forty-five minutes or an hour and a half" (was "fifty minutes or two hours").
   6. The Mayor and Chloe call it "the official residence"; others, like Babs, say "What official residence? It's her house." Outline Ch 13 updated; use it when Ch 13 is drafted.
@@ -252,7 +252,7 @@ The outline's Ch 7 to 24 rows were replaced. Reasoning in `book1-crime-and-carpa
 ## Ch 7-9 drafted and line edited (2026-12-08)
 Full name/fact list is in `book1-crime-and-carpaccio/editor-notes.md`, section "Line edit, Chapters 7 to 9". Highlights:
 - **Ch 7 (Sunday evening):** Dani stays at Babs and Roz's; Roz lends a Coast Guard sweater; focaccia for Doreen Prill; suite boxed for sister Kirsten (her call about 5:00); heart-pill bottle buried in the toiletry bag; "girl from the Mayor's office" called twice; Dani keeps his gloves on; the closet has a brass lock; the restaurant is three blocks from the Inn. Hook: something in the safe.
-- **Ch 8:** Vance left the envelope at the desk Friday; Kyle took it and Doreen learned Sunday morning. Contents as in the revised outline, plus Birchbark Communications (Dani does not recognize the firm or contact name). Dani knows "A.V." on Hank's page is Arvo. Moose is Gerald. Mayor's LLC has a "sister trustee" since March (confirm with Andrew). Night manager Fenwick leaves at seven. Doreen tells Leo on the phone Dani was there. Ends "back to Babs and Roz's."
+- **Ch 8:** Vance left the envelope at the desk Friday; Kyle took it and Doreen learned Sunday morning. Contents as in the revised outline, plus Birchbark Communications (Dani does not recognize the firm or contact name). Dani knows "A.V." on Hank's page is Arvo. Moose is Gerald. Mayor's LLC has a "sister trustee" since March (confirm with Andrew). Night manager Fenwick leaves at six (was seven; Dani arrives about 6:45). Doreen tells Leo on the phone Dani was there. Ends "back to Babs and Roz's."
 - **Ch 9 (Monday):** inspector Ms. Okafor; Mayor pulls only the sign permit via a Chloe-signed letter; Theo's "THEO" coat and "my son Theo", mirror line, Wren's offer; Dale the fake producer; six sleeve cards (cannoli card fifth, signed *J.*, raffle ticket 1991); truffle oil gone from dry storage. Leo's text sits unread on Dani's phone.
 - **Open:** Ch 10 must place Dani Monday night; Birchbark must be tied to Chloe in the Ch 14 press kit; a later chapter shows Dani reading Leo's text and Leo knowing he was in the suite; Ch 11 must not treat "A.V." as new; three sisters (Kirsten, Doreen's two, Mayor's trustee) may blur.
 
@@ -263,5 +263,36 @@ Full name/fact list: `book1-crime-and-carpaccio/editor-notes.md`, "Line edit, Ch
 - **Ch 10 (Tue morning):** Dani sleeps on the pullout at Babs and Roz's. Leo's text (after 10 p.m. Sunday): "Doreen told me. Next time ask me first. Eat something." Dani reads it Tuesday, types and deletes "Understood," doesn't answer. Scrap of blue and gold band hung under the lip of the top-shelf bracket (left end); state team missed the underside. Produce slip signed R. DUNMORE (sub driver). Leo bags the scrap and takes the slip; "We'll talk about Sunday."
 - **Ch 11:** Hank's letter ("Hank. Thirty-four years. Say it out loud, or I will. J."). October 9, 1992 Coast Guard stop; Arvo said the cargo was his. Hank's alibi: docked 11:40 Saturday, fuel dock through lunch, Walt (bait-shop man) in next slip. Roz confirms by phone; mentions Arvo and Julian eating on the lighthouse steps. Dunmore cleared (flat outside Grand Marais, tire shop 9:40 to after 2).
 - **Ch 12:** Leo and Dani in the squad car with Anchor patty melts. Real producer Paul is in Brooklyn; Dale did Hibbing and Cloquet. Slip: poison only in the T4 cruet, ME says the heart made it fast; Leo says Wren and the state know. Meatball verdict deferred. Dani photographed Vance's pill-bottle label Sunday (Ch 7 now shows it).
-- **Open:** Ch 9 delivery-driver line sits oddly now that Friday's driver was the sub; Ch 19 beat sheet must allow both Roz's memory (Arvo and Julian ate together on the steps) and Babs's (Julian ate Gina's plates there so Arvo wouldn't see); Mayor's blue band in Ch 10 is new on the page; Ch 12 runs short (about 2,350); Kirsten still unnamed in Ch 11 and not yet told what Vance was working on.
+- **Open:** Ch 9 delivery-driver line sits oddly now that Friday's driver was the sub; Ch 19 beat sheet must allow both Roz's memory (Arvo and Julian ate together on the steps) and Babs's (Julian ate Gina's plates there so Arvo wouldn't see); Mayor's blue band in Ch 10 is new on the page; Ch 12 runs short (about 2,214 words); Kirsten still unnamed in Ch 11 and not yet told what Vance was working on.
 - **Canon (Andrew, 2026-12-09):** the Mayor wore a blue VIP band in the convertible and at Table Four (Ch 10). Kept.
+
+## Continuity pass, Ch 1-12 (2026-12-09, from the continuity report)
+Fixes made in the chapters:
+- **Truffle oil last seen (Ch 10):** Dani now says Friday morning (matches Ch 1 inventory), went back in Friday afternoon for flour without looking at the top shelf. Leo writes *Fri. a.m.*
+- **Vance's note (Ch 8):** "34 yrs" (Oct 1992 to 2026), matching Hank's letter in Ch 11.
+- **Sawtooth name story (Ch 9, Andrew chose the bible version):** 1902 two families feud eleven years; one winter the whole town is snowed into the Lutheran church for a charter meeting; an old woman there who came for the coffee points at the ridge ("what about that ridge?"); the room votes it. Roz: the vote was in February, the plat was filed in May 1913. No surveyor.
+- **Binder (Ch 7, Ch 9):** Ch 7 no longer has Gina's card at Babs's (Dani quotes the focaccia page from memory). Ch 9: the carpaccio card is not among the six loose cards (it lives at the front of the sleeve, copied his first week); the grocery list is on the back of an envelope; the cannoli card is in a different hand from Gina's, noticed years ago and filed under people who passed through the kitchen. Dani notices the *J.* against Vance's cannoli remark and the photo inscribed to *J.* (from Babs's tin, Ch 6) and sets it aside. He does not connect it until Ch 18.
+- **Weather (Ch 12):** the Tuesday sleet and slush are now cold rain (July, bible climate).
+- **Hank's berth (Ch 11):** fuel dock, "right across from the Lions Club tent."
+- **Jigsaw (Ch 10):** framed, with its square of blue construction paper for sky (Ch 5).
+- **Fenwick (Ch 7):** went home at six, not seven.
+- **Mayor's band (Ch 10):** Dani infers it ("must have had a blue one"); he can't say which wrist. Ch 3 never shows one. Replaces the earlier flat statement.
+- **Wristband (Ch 10):** the scrap is the soft fabric snap kind (Ch 2 "snapping" bands).
+- **Roz (Ch 11):** the lighthouse-steps memory is summer 1986, her first summer on the station, before Milwaukee (Julian about 12). Ch 19 should place Babs's memory of the covered plates in 1989 to 1991 (Julian 15 to 17).
+- **Walt (Ch 11):** his nephew drove the bait-shop walleye float in the parade.
+
+Decisions pending with Andrew (not changed): Theo's "just before noon" in Ch 20 vs Ch 3/4 "nobody in the kitchen" (recommend about 12:05); outline calendar (Ch 10 to 12 are Tuesday; Andrew asked about splitting Tuesday across two days); Vance's Friday-night route in Ch 21 vs Ch 2.
+
+Mayor's reason for the Vance lunch: Chloe (Ch 3) says the Mayor was invited; the Mayor (Ch 4) says a courtesy lunch about a harbor profile. Treat as the Mayor's spin.
+
+Facts on the page not previously logged:
+- **Ch 1:** truffle oil on the top shelf behind the good anchovies; Dani's Friday-morning inventory on a delivery slip; Mayor wants the chalkboard signs retired as "temporary."
+- **Ch 3:** Chloe's order for the Mayor (sparkling water with lemon, no raw garlic); Babs turns the sign to CLOSED at the collapse.
+- **Ch 7:** a town circled in the index of Vance's Duluth guidebook; suite contents (nine linen blazers, unworn suede loafers, Finnish licorice, a notebook cover with no notebook, hospital corners); pill label (name ending -olol or -arone, Cities pharmacy, May date, half gone); Doreen's family (sisters in Silver Bay and Hovland), 26 years at the Inn, Gerald the moose, the dumbwaiter, Room 9, the Eden Prairie family.
+- **Ch 8:** LLC name East End Harbor Holdings, LLC ("Buying east end lots from V.S. since March"; "ET. Trust is hers. Sister trustee"); draw sheets (11 or 12, fourth circled in red "doesn't add"); crew list of six, third crossed out; 2011 Duluth steakhouse review with a Birchbark Communications press release; Helsinki sauna receipt; to-do "dry cleaner. call Kirsten. lemon."; Kyle (19, Lutsen); Doreen's safe key on green ribbon; Dani's glove left in the petunia planter (Leo has it).
+- **Ch 9:** Dale's cloves and minty-rinse smell, $40 tip on a $19 carpaccio, laminated lanyard; menu (focaccia, rigatoni, walleye piccata, lemon chicken, tiramisu); Dani's green cloth notebook from Grand Marais.
+- **Ch 10:** red two-step stool; Roz at Auxiliary boat-inspection forms; committee of 9 or 10 in windbreakers; Leo rings the bell and drives toward Grand Marais.
+- **Ch 11:** Walt's bloater; Hank's P.S. on the letter; the stop was "the ninth," forty miles out, coming back from the Canadian side (Friday, Oct 9, 1992).
+- **Ch 12:** Wren's camper in the ditch north of Tofte; Leo's call with the state at 7 a.m. and the ME at 8; Doreen's own inventory.
+
+New open threads: how Vance got photocopies of Sterling's three letters to Dani (Dani: "no idea"); Chloe's Monday-morning statement to Leo (Ch 4) is never reported; the T4 bud vase's fate after Ch 3 (Ch 13 and 14 need it for the lab); the unexplained "lemon" on Vance's to-do list; whether the hall to the restroom passes the side station (Ch 20 needs it on the page).
