@@ -1056,7 +1056,7 @@ A little stir went through the crowd. Everybody there knew which establishment w
 
 I listened to the rest of it the way I used to listen to a chef describe a dish, for what got left out. She said *the deceased* and *the incident* and *the community*. She never said a name. I wanted very much to be angry with her, and I was for about a minute, and then I remembered her fork going around and around in the lettuce and her chair going over backward, and I couldn't keep it up. She'd been at that table too. Two days ago she'd stood in my dining room and held both my hands and told me to look at the light.
 
-About a minute after the first call, the phone buzzed again, and this time Chloe turned it face down without looking at it. Reporters, I figured. Every paper from here to Duluth would want a comment by noon.
+About a minute after the first call, the phone buzzed again, and this time Chloe turned it face down without looking at it. I figured it was a reporter wanting a comment.
 
 It took me a while to notice who wasn't watching her.
 
@@ -2634,7 +2634,7 @@ It was a good kit. I wrote reviews for six years, and I've sat through some pres
 
 Birchbark. I knew it from the release in Vance's envelope, the one stapled to the old steakhouse review. I let it go. Every PR kid in the Cities did a year at Birchbark, and that release had been Dana Voss's account. I went back to the budget and read it a third time.
 
-Babs had come in the orange windbreaker with a Sawtooth Cove Historical Society lanyard around her neck and a plate of what looked like Marge's date bars, and had pinned the woman in the rain shell to the side of the ice house, one hand on her sleeve. I could hear every word from the chair. She'd started on the 1913 plat and made a left turn at the fudge tent that floated into the marina in 1989, three or four days of rain, a thing the reporter could not possibly have wanted to know and was writing down anyway. "And that was the Saturday we had lunch at Nonna's, Roz was in Milwaukee, so it was me and the Peterssons, and the soup was Gina's minestrone and it was the first day you could see the lake, and then the awnings came down off the hardware store. I was there for lunch Saturday too, you know, the day he died, and that man Vance went straight to Gina's binder when he came in, like a man coming home, and then it was the awnings again, the whole row of them." The reporter wrote and nodded. Chloe was standing at Babs's elbow with her clipboard, holding a business card out to the reporter, who took it without looking up. Then Chloe's phone buzzed. She looked at it and went around the corner of the ice house to take it. I was in the folding chair on the other side of that wall, and I heard her side and nothing else. "I said the fifteenth. You'll have it the fifteenth." After a minute she came back with the clipboard under her arm, brisk and pleasant, and asked the reporter if she needed anything else. Babs was off again about the awnings.
+Babs had come in the orange windbreaker with a Sawtooth Cove Historical Society lanyard around her neck and a plate of what looked like Marge's date bars, and had pinned the woman in the rain shell to the side of the ice house, one hand on her sleeve. I could hear every word from the chair. She'd started on the 1913 plat and made a left turn at the fudge tent that floated into the marina in 1989, three or four days of rain, a thing the reporter could not possibly have wanted to know and was writing down anyway. "And that was the Saturday we had lunch at Nonna's, Roz was in Milwaukee, so it was me and the Peterssons, and the soup was Gina's minestrone and it was the first day you could see the lake, and then the awnings came down off the hardware store. I was there for lunch Saturday too, you know, the day he died, and that man Vance went straight to Gina's binder when he came in, like a man coming home, and then it was the awnings again, the whole row of them." The reporter wrote and nodded. Chloe was standing at Babs's elbow with her clipboard, holding a business card out to the reporter, who took it without looking up. Then Chloe's phone buzzed. She looked at it and went around the corner of the ice house to take it. My chair was a few feet along that same wall. She stood with her back to me, facing the lake, so she never saw it, and the wind off the water carried her voice down the wall to me. I heard her side and nothing else. "I said the fifteenth. You'll have it the fifteenth." After a minute she came back with the clipboard under her arm, brisk and pleasant, and asked the reporter if she needed anything else. Babs was off again about the awnings.
 
 I'd been reading about the pavilion.
 
@@ -3482,6 +3482,8 @@ He did look at me then, with the tweezers up. Theo has a way of waiting for you 
 
 "Not unless somebody carried it over."
 
+So the dressing in Annika's bucket hadn't come from Marco's batch. It had come from the cruet, poured out during the parade. That was where the missing quarter went.
+
 "And the anchovies. When you went into dry storage for them."
 
 "Two tins. The good ones." He shrugged, one shoulder. "You always say get the ones behind the other ones. The spot was empty, though. Top shelf, where the oil goes. There's a mark in the dust where it sits. I figured you'd moved it."
@@ -3520,25 +3522,25 @@ Under PARADE I had read past one line on Wednesday. *Annika, cleared. Anybody wh
 
 The alley door banged, and Roz came in with the dented thermos and a coil of rope over her shoulder, wet to the knees. She said the harbor master wanted every dumpster lid tied down before eight. Then she stopped behind me and read the paper the way she reads a chart, from the bottom up.
 
-She tapped the arrow. "Saw her in the tail when?"
+She tapped the arrow. "Saw her in the tail when?" Roz said.
 
-"Behind the third car. About five past twelve, right when we went back in."
+"Behind the third car," I said. "About five past twelve, right when we went back in."
 
-"And she went into the restroom when the Mayor's car went by."
+"And she went into the restroom when the Mayor's car went by," Roz said.
 
-"Right at the start."
+"Right at the start," I said.
 
-"Then she was in there twenty minutes, Dani." She said it the way she says things to Babs, without looking up from the paper. "The band stops at the bandstand and plays the Rouser. It always stops. Everything behind it waits, and the cars come through about ten minutes apart. It isn't a two-minute parade."
+"Then she was in there twenty-five minutes, Dani." She said it the way she says things to Babs, without looking up from the paper. "The band stops at the bandstand and plays the Rouser. It always stops. Everything behind it waits, and the cars come through about ten minutes apart. It isn't a two-minute parade."
 
-"I thought it went by in no time."
+"I thought it went by in no time," I said.
 
-"That's what Babs says, too." She set the rope on the prep table and unscrewed the thermos. "I'm going to go tie lids."
+"That's what Babs says, too," Roz said. She set the rope on the prep table and unscrewed the thermos. "I'm going to go tie lids."
 
-I didn't answer her. I was doing the sum on the tile with the cap of the marker. Chloe went into the restroom at about twenty to twelve and came back out in the tail of the parade at about five past. That was twenty minutes inside the building, and I had taken it for two. Annika had come in the back at a quarter to twelve and found the restroom door open, the light on and nobody in it. I'd heard that as a fact about Annika, and it was a fact about Chloe. She wasn't in the restroom and she wasn't on the curb. She was somewhere in the building, and Annika had come and gone in the gap while whoever it was stayed out of sight.
+I didn't answer her. I was doing the sum on the tile with the cap of the marker. Chloe went into the restroom at about twenty to twelve and came back out in the tail of the parade at about five past. That was twenty-five minutes inside the building, and I had taken it for two. Annika had come in the back at a quarter to twelve and found the restroom door open, the light on and nobody in it. I'd heard that as a fact about Annika, and it was a fact about Chloe. She wasn't in the restroom and she wasn't on the curb. She was somewhere in the building, and Annika had come and gone in the gap while whoever it was stayed out of sight.
 
-That was one. I wrote it small along the edge of the paper, and then I took out my phone.
+That was one. I wrote it small along the edge of the paper. The bucket was two. Theo had given it to me a few minutes ago, and I wrote that under the first, small too: the cruet poured out in the parade. Then I took out my phone.
 
-Birchbark was the second. I'd dismissed it on Wednesday in a line, because every PR kid in the Cities did a year there and the release was Dana Voss's account. I found the picture I'd taken of that release on the Inn's blotter on Sunday night, the last page in the roll, and spread two fingers on the bottom of it. Dana Voss, Senior Account Director, and a phone number. Under that, in print so small I'd photographed it without reading it, one more line. *Follow-up: C. Park.* The old steakhouse pan, the one Vance had kept in his envelope for fifteen years, had Chloe's name on it. Restaurants have publicists so someone will know which writers to feed and which to be careful of. Nobody had to tell a person like that about a pill case.
+Birchbark was three. I'd dismissed it on Wednesday in a line, because every PR kid in the Cities did a year there and the release was Dana Voss's account. I found the picture I'd taken of that release at the Inn on Sunday night, flat on the blotter under the desk lamp, and spread two fingers on the bottom of it. Dana Voss, Senior Account Director, and a phone number. Under that, in print so small I'd photographed it without reading it, one more line. *Follow-up: C. Park.* The old steakhouse pan, the one Vance had kept in his envelope for fifteen years, had Chloe's name on it. Restaurants have publicists so someone will know which writers to feed and which to be careful of. Nobody had to tell a person like that about a pill case.
 
 "Dani?" said Theo, from the walleye. "You went quiet."
 
@@ -3748,7 +3750,7 @@ I don't know why that was the question. It was the one that came out.
 
 "How much?"
 
-"Four hundred eighty thousand dollars. Very close to that. Fourteen months of draw sheets, the administration line and the contingency line, a little off each one, never the same amount twice." She said it carefully, the way you'd read a total back to a cashier. "I'd been paying my sister's co-signed loan off a credit card for a year, on top of the agency's debts, and she doesn't know. I couldn't go back to nothing a second time."
+"Four hundred eighty thousand dollars. Very close to that. Fourteen months of draw sheets, the administration line and the contingency line, a little off each one, never the same amount twice." She said it carefully, the way you'd read a total back to a cashier. "The Mayor's grant was already in the works when I interviewed. I'd been paying my sister's co-signed loan off a credit card for a year, on top of the debts from the restaurant PR agency I ran with a partner until it folded, and she doesn't know. I couldn't go back to nothing a second time."
 
 "Four hundred and fifty thousand dollars of federal money."
 
