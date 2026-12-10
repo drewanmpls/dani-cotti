@@ -2942,6 +2942,8 @@ The envelope had come with me from the park, folded against the pans, and I took
 
 I read the number. It was a third more than the one before, as promised. I didn't say it aloud, even to the porch. At the bottom, a line of its own, in the same type as the rest: *This offer expires Friday at noon.*
 
+The third one had run out that day, the fifteenth, and I'd let it go by without a thought.
+
 I folded it back along its creases. The other three were in the drawer under the host station, where I could shut them away, and this one I put in the cardigan pocket, the right one, the one without the hole, and it sat against my hip. Then I stood, picked up the pans, and let myself in.
 
 The kitchen light was on at the end of the hall and the radio had been turned off. A plate sat on the counter under a sheet of foil, with a note on the foil in Babs's hand that said only *EAT*, and Roz's boots were by the door, laces tucked in, toes pointing out. I put the rigatoni in the refrigerator, on the shelf with the sour cream, and took the plate down the hall to the spare room, where the pullout was already made up and the lighthouse hung over it in its frame, with the square of blue paper where the sky was missing.
