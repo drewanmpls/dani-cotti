@@ -44,7 +44,7 @@ Marco Lindqvist came through the alley door at seven-forty, almost an hour befor
 
 "Morning, Marco."
 
-"Last year's festival lunch we did a hundred and sixty covers. This year they're saying twenty percent more people on the shore, and the parade's moved so it goes right past us, and everyone will see us, and everyone will *come*, and half of them won't have a reservation, and..." He waved an arm at the kitchen. It is about the size of a large closet and was not built for arm-waving. "Do we have enough?"
+"Last year's festival lunch we did a hundred and sixty covers. This year they're saying twenty percent more people on the shore, and the parade's moved so it goes right past us, and everyone will see us, and everyone will *come*, and half of them won't have a reservation, and..." He waved an arm at the kitchen, which is about the size of a large closet and was not built for arm-waving. "Do we have enough?"
 
 "Enough what?"
 
@@ -220,7 +220,7 @@ It's an A-frame, hinged at the top, with a slate face gone soft and gray from de
 
 "That's in the parade route."
 
-I turned around. He'd come up the sidewalk without making any noise. He was a very tall man. Late thirties. Dark hair, silver starting at the temples. Navy uniform shirt, badge on the pocket, sleeves shoved up past the elbow, hands in his back pockets. I had the feeling he'd been reading my sign for a while before he decided to say anything about it.
+I turned around. He'd come up the sidewalk without making any noise, which didn't seem fair in a man that tall. Late thirties. Dark hair, silver starting at the temples. Navy uniform shirt, badge on the pocket, sleeves shoved up past the elbow, hands in his back pockets. I had the feeling he'd been reading my sign for a while before he decided to say anything about it.
 
 "Sorry?"
 
@@ -998,7 +998,7 @@ There was one text, from a number I still knew without looking. *Claire Aldana: 
 
 She sent a heart, one, and nothing else. We'd lasted two years on replies about that size.
 
-Then I looked at the booking page. Nonna's Table had forty reservations for the rest of the festival weekend and the week after. All forty were cancelled. New bookings: none. I put the phone back face down on the counter and ate the potatoes. They were very good. I couldn't taste them.
+Then I looked at the booking page. Nonna's Table had forty reservations for the rest of the festival weekend and the week after. All forty were cancelled. New bookings: none. I put the phone back face down on the counter and ate the potatoes, which were very good, and which I couldn't taste.
 
 ---
 
@@ -1066,7 +1066,7 @@ The statement ended. No questions. The Mayor stepped down into a little knot of 
 
 Purl & Page was open for the festival people, Babs's part-time girl at the register, and by half past one I was at the long table in the back room among the used paperbacks, with a skein of gray merino to wind and a receipt to write on.
 
-The yarn was Babs's idea. She'd put it down in front of me and said "Wind that," which meant *you'll think better with your hands busy*, and she was right.
+The yarn was Babs's idea. She'd put it down in front of me and said "Wind that," which meant *you'll think better with your hands busy*, and she was right, which I find irritating in a person.
 
 When I was at the paper I used to come home from a meal and put it back together at my desk, in order, from the bread basket on. Not what I tasted. What happened. Who ordered, who walked in, which plate went where, how long it took, what came back to the kitchen. That's how you catch a restaurant lying. Kitchens fib about sauces all the time; they're much worse at fibbing about the clock.
 
@@ -1320,7 +1320,7 @@ The first focaccia came out of Babs's oven with dimples you could have lost a qu
 
 Babs's oven runs hot on the left. She had mentioned this, about a minute after it would have helped.
 
-So I made it again. Gina's line from the focaccia page, which I'd read so many times I could say it to the oven: *Dimple it like you mean it. Then walk away. Bread knows when you're hovering.* The second time I turned the pan at twenty minutes, pressed my fingers in to the knuckle, poured the oil over, and went and sat on the arm of the couch in the living room with my hands in my lap and didn't get up to look, not once, which nearly killed me. It came out gold, smelling of rosemary and the good salt, and Roz, who had said nothing for an hour, looked up from the couch and said, "That's a bread."
+So I made it again. Gina's line from the focaccia page, which I'd read so many times I could say it to the oven: *Dimple it like you mean it. Then walk away. Bread knows when you're hovering.* The second time I turned the pan at twenty minutes, pressed my fingers in to the knuckle, poured the oil over, and went and sat on the arm of the couch in the living room with my hands in my lap and didn't get up to look, not once, which nearly killed me. It came out gold, smelling of rosemary and the good salt, and Roz, who had said nothing for an hour, looked up from her chair and said, "That's a bread."
 
 I wrapped the pan in a dish towel and went to find my coat. The cardigan was on the coat tree where I'd hung it that afternoon, and I looked at it and didn't take it down. I wasn't going to wear her to this. Roz held out the sweater instead, a navy one with the letters on the chest rubbed down to a ghost of a U and an S and half a C, and I pulled it on over my head and the sleeves hung three inches past my hands.
 
@@ -1724,7 +1724,7 @@ We opened at six. The menu was five dishes on a roll of butcher paper taped to t
 
 Babs and Roz took the two-top by the window, which wasn't Table Four, and Roz had the Duluth paper folded to the size of a coaster.
 
-"It says here he ignored the committee's letters," she said.
+"It says here Vance ignored the committee's letters," she said.
 
 "Snubbed," said Babs.
 
@@ -2754,7 +2754,7 @@ Theo had come out behind me and stood with his arms crossed over his apron, look
 
 "No."
 
-He was right, as it turned out, and it took me four phone calls to learn that he was. Gunnar's Refrigeration in Grand Marais had the can, a woman there said, but it was on the truck that went out at seven and she'd put my name on it for the first stop tomorrow, eight o'clock, Gunnar himself. Not before. She was sorry. I said thank you.
+He was right, as it turned out, and it took me four phone calls to learn that he was. Gunnar's Refrigeration in Grand Marais had the can, a woman there said, but it was on the truck that went out at seven and she'd put my name on it for the first stop tomorrow, eight o'clock, Gunnar himself. Not before. She was sorry. I said thank you and meant about a third of it.
 
 By then it was forty-four in the walk-in and Marco had gone gray in a way I had seen on him once before, on Saturday.
 
@@ -2874,7 +2874,7 @@ Leo got out and shut the door with his hand flat against it. He walked up the pa
 
 "Then don't." He said it without any heat. "Go on."
 
-I'd rehearsed it in the park, and then on the sidewalk, and it came out in the order I'd rehearsed it, and it was wrong. The envelope first, the one from the Inn safe: the Mayor's name on a trust, the draw sheets, the lots. Then the lunch, her four minutes in the hall, the white tablet she'd watched him take and had been so quick to mention to the paramedics. Then the bed. Eleven plants and three gaps, fifteen feet of fence, dirt still dark. Then the council chamber. I said that she hadn't said no.
+I'd rehearsed it in the park, and then on the sidewalk, and it came out in the order I'd rehearsed it, which is to say wrong. The envelope first, the one from the Inn safe: the Mayor's name on a trust, the draw sheets, the lots. Then the lunch, her four minutes in the hall, the white tablet she'd watched him take and had been so quick to mention to the paramedics. Then the bed. Eleven plants and three gaps, fifteen feet of fence, dirt still dark. Then the council chamber. I said that she hadn't said no.
 
 "She didn't say yes," Leo said.
 
@@ -4012,7 +4012,7 @@ At nine a bottle of Barolo arrived by courier in a plain brown carton, in a mold
 
 ---
 
-The room thinned after ten to a few tables and a couple of men at the counter working through a long argument about the Wild's power play, and I was cleaning the pass, and the front door opened on its bell and it was Leo.
+The room thinned after ten to a few tables and a couple of men at the counter working through a long argument about the Twins' bullpen, and I was cleaning the pass, and the front door opened on its bell and it was Leo.
 
 He had come from the station in a clean uniform shirt with the sleeves rolled and the hat in his hand. I'd been looking at the clock over the pass every few minutes since nine, and when I saw him I made myself look at the ticket rail instead, where there was nothing.
 
@@ -4060,7 +4060,7 @@ He took a bite from the corner. Cocoa went onto his upper lip and he didn't know
 
 "We're closed Mondays."
 
-He looked at me for what I would call too long, in the sense that if you timed it somebody would have to say something, and then he reached over with the second spoon and took it up and handed it across the counter, handle first. I took it. We ate the tiramisu from either end, both of us looking hard at the dish, and down the counter the argument about the Wild moved on to the goalie. At some point he said the cocoa was a good idea and I said it was a bad idea, in a restaurant with a dark counter, and he said he knew and he'd take his chances.
+He looked at me for what I would call too long, in the sense that if you timed it somebody would have to say something, and then he reached over with the second spoon and took it up and handed it across the counter, handle first. I took it. We ate the tiramisu from either end, both of us looking hard at the dish, and down the counter the argument about the Twins moved on to the closer. At some point he said the cocoa was a good idea and I said it was a bad idea, in a restaurant with a dark counter, and he said he knew and he'd take his chances.
 
 That was all of it. I'd have told you beforehand I wanted more to happen, and I'd have been wrong.
 
