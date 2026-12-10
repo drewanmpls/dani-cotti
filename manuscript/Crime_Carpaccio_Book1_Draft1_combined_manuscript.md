@@ -6,11 +6,11 @@
 
 The bakery down Harbor Street had started its first batch of cardamom rolls, and the smell came up through the floorboards and under my bedroom door.
 
-I lay there and enjoyed the sun on the quilt. Gulls were arguing on the roof of the fish house. Out past the breakwall an ore boat, rust-red, was either moving or not; I gave it a good minute and still couldn't tell. Across the harbor, at the end of the point, the lighthouse had already switched itself off for the day and stood there white against the water, the way it had every summer morning I'd ever spent in this room. Festival tomorrow. Restaurant today, and tomorrow, and presumably until I died or sold it. I was thirty-eight, so that could be a long time. Nonna's clock on the dresser said 6:41, which felt early to be deciding how I felt about any of that.
+I lay there and enjoyed the sun on the quilt. Gulls were arguing on the roof of the fish house. Out past the breakwall an ore boat, rust-red, was either moving or not; I gave it a good minute and still couldn't tell. Across the harbor, at the end of the point, the lighthouse stood white against the water, and the beacon at the end of the breakwall had already switched itself off for the day, the way it had every summer morning I'd ever spent in this room. Festival tomorrow. Restaurant today, and tomorrow, and presumably until I died or sold it. I was thirty-eight, so that could be a long time. Nonna's clock on the dresser said 6:41, which felt early to be deciding how I felt about any of that.
 
 My grandmother had slept in this room for fifty years. When I was a kid I used to sneak in here at six to watch her braid her hair without a mirror. Her reading glasses were still on the nightstand. Her rosary still hung on the hook by the door, and the little ceramic saint still stood on the windowsill facing the lake. Every time a storm came in Nonna said he had kept three generations of Contis off the rocks. I hadn't moved any of it, and I'd stopped pretending I was going to.
 
-For six years I reviewed restaurants for the Strib. Then a round of buyouts and layoffs cleared out most of the writers' desks, mine with them, and I came north two years ago to help her run this one. She died last fall, the week the maples turned. I still caught myself listening for her on the stairs, coming down to tell me I'd oversalted the beans. This was my second summer in Sawtooth Cove and my first running Nonna's Table alone. I could run her kitchen by then, more or less.
+For six years I reviewed restaurants for the Strib. Then a round of buyouts and layoffs cleared out most of the writers' desks, mine with them, and I came north two years ago to help her run this one. I left Claire behind in Minneapolis, kindly, and she still texts me restaurant gossip. She died last fall, the week the maples turned. I still caught myself listening for her on the stairs, coming down to tell me I'd oversalted the beans. This was my second summer in Sawtooth Cove and my first running Nonna's Table alone. I could run her kitchen by then, more or less.
 
 I got up, put on jeans and the Fair Isle cardigan I'd found in Nonna's closet, the one with the hole starting at one elbow, and took the back stairs down to the kitchen. They creak in three places. I know which three, and I still step on the second one most mornings, because I am not, it turns out, a person who learns.
 
@@ -22,7 +22,7 @@ Nonna's little glass cruet sat on the shelf above the prep table, the squat one 
 
 I walked to the host station like I do every morning and opened the binder that sat on the little brass stand. It had come with the building, along with the ovens and the creaky stairs.
 
-It was a fat brown leather binder, cracked and soft at the corners, with its spine held on by kitchen twine. Somebody had double-knotted that twine a long time ago, and nobody had dared untie it. Tucked inside the front cover was a leather sleeve of loose cards, the ones that had never made it onto a page or had fallen off one: order slips, the backs of envelopes, a Lions Club raffle ticket with a note about anchovies on it. Every one was written in the same faded brown ink, in the same slanting, impatient hand.
+It was a fat brown leather binder, cracked and soft at the corners, with its spine held on by kitchen twine. Somebody had double-knotted that twine a long time ago, and nobody had dared untie it. Tucked inside the front cover was a leather sleeve of loose cards, the ones that had never made it onto a page or had fallen off one: order slips, the backs of envelopes, a Lions Club raffle ticket with a note about anchovies on it. Nearly every one was written in the same faded brown ink, in the same slanting, impatient hand. The rest were other people's.
 
 The hand was Aunt Gina's. She had been Nonna's sister-in-law, married to my grandfather's brother, and she died long before I came north. I knew her the way you know somebody from a recipe, which is to say I knew her opinions. She had opinions about salt. She had opinions about people who stirred risotto "like they were mad at it." On every card she underlined exactly one word, never two, and I have spent more time than I'd admit trying to work out why she picked the word she did.
 
@@ -262,7 +262,7 @@ I looked at him and he looked back at me, pleasant, not moved an inch. I spent y
 
 "She does."
 
-"The Mayor doesn't write the festival ordinance. The council does, and the council hasn't banned chalkboards." No expression at all; I was starting to suspect he didn't keep one on hand. "Move it two feet left, up against the wall, and it's out of the walkway. You can file for the permit Monday and I'll sign it. Leave it where it is and I have to write you up, and I'd rather not, with you about to feed four hundred people."
+"The Mayor doesn't write the festival ordinance. The council does, and the council hasn't banned chalkboards." No expression at all; I was starting to suspect he didn't keep one on hand. "Move it two feet left, up against the wall, and it's out of the walkway. You can file for the permit Monday and the clerk will sign it. Leave it where it is and I have to write you up, and I'd rather not, with you about to feed four hundred people."
 
 "About two hundred. But thanks for the confidence."
 
@@ -438,7 +438,7 @@ He smiled anyway. Then he put his hands back in his pockets and went off up the 
 
 At five o'clock on festival Saturday I had Nonna's biggest cast-iron skillet smoking on the stove, and nobody in Sawtooth Cove was up to see it but me and the gulls.
 
-The tenderloin was on the board, crusted in cracked black pepper and rosemary from the pot by the alley door. The skillet has to be past hot for this. I laid the beef down and counted forty-five seconds a side and turned it with the tongs, and the window over the sink went from black to gray while I did it, and then, without my noticing exactly when, to pink.
+The tenderloin was on the board, crusted in cracked black pepper and sea salt. The skillet has to be past hot for this. I laid the beef down and counted forty-five seconds a side and turned it with the tongs, and the window over the sink went from black to gray while I did it, and then, without my noticing exactly when, to pink.
 
 Then into the freezer to firm up, and later into the reach-in, wrapped tight, to wait for noon. Aunt Gina's method. Sear it hard, chill it harder, slice it thin enough to read the paper through.
 
@@ -452,7 +452,7 @@ Minneapolis was under a heat advisory, ninety-something and wet, and Sawtooth Co
 
 I made the lemon-caper dressing last, the way Gina's card said to. *Never ahead. Lemon goes sad.*
 
-Marco had run the everyday batch while I did the gravy, and his first one split, a yellow slick of oil lying on top of the lemon. "Dump it anywhere but the sink," I said. "It'll coat the trap." He took the pitcher out the back. My batch went in the blender and into two squeeze bottles for the line, a minute's work. Table Four got the card. Cold-pressed olive oil, fresh lemon juice, a spoonful of brined capers bruised under the flat of a knife, flaky salt, cracked pepper, whisked by hand in a bowl and funneled into Nonna's little chipped glass cruet, enough for four plates in case he sent one back. I filled it to the shoulder, tore off a strip of masking tape, wrote T4 on it and stuck it on the neck, and set it out on the marble side station just outside the swinging doors, where we finish the cold plates and the servers can reach them.
+Marco had run the everyday batch while I did the gravy, and his first one split, a yellow slick of oil lying on top of the lemon. "Dump it anywhere but the sink," I said. "It'll coat the trap." He handed the pitcher to Theo at the back door. My batch went in the blender and into two squeeze bottles for the line, a minute's work. Table Four got the card. Cold-pressed olive oil, fresh lemon juice, a spoonful of brined capers bruised under the flat of a knife, flaky salt, cracked pepper, whisked by hand in a bowl and funneled into Nonna's little chipped glass cruet, enough for four plates in case he sent one back. I filled it to the shoulder, tore off a strip of masking tape, wrote T4 on it and stuck it on the neck, and set it out on the marble side station just outside the swinging doors, where we finish the cold plates and the servers can reach them.
 
 Marco looked into the cruet. "No truffle oil?"
 
@@ -476,7 +476,7 @@ Annika smiled at him. Then she nudged a white bucket of spare lupine through the
 
 The Harbor Street parade starts at eleven-thirty sharp, which in Sawtooth Cove means eleven-forty.
 
-It isn't a big parade. There's the Cook County High School marching band, a fire truck, the Sons of Norway in their sweaters, a bait-shop float shaped like a walleye, and three classic cars, usually the same three, driven by men who have spent all winter on them and would like you to know it. But it goes right past Nonna's Table, and the custom is that everyone stops what they're doing and goes out to the curb to wave.
+It isn't a big parade. There's the Cook County High School marching band, a fire truck, a bait-shop float shaped like a walleye, three classic cars, usually the same three, driven by men who have spent all winter on them and would like you to know it, and the Sons of Norway in their sweaters, bringing up the rear. But it goes right past Nonna's Table, and the custom is that everyone stops what they're doing and goes out to the curb to wave.
 
 Last summer I tried to cook through it. Nonna, eighty-one and four foot eleven, came into the kitchen, untied my apron by the strings and walked me out to the sidewalk by the elbow. "The soup will forgive you," she said. "The town won't."
 
@@ -596,7 +596,7 @@ He got the plates, which had been chilling in the freezer for exactly this. I un
 
 Slicing carpaccio is as close as I get to meditating. You can't hurry it and you can't think about anything else, or you lose the end of a finger. The knife goes through the cold beef in one long pull, and a slice thin enough to see light through peels away and curls on the blade, and you lay it down on the plate, and you do it again, overlapping, until the plate is gone under them.
 
-I pressed the slices flat with the back of a spoon. Then I carried the plate out to the marble side station, gave the cruet a shake, and spooned the dressing over the beef in a slow spiral. Baby arugula. Lemon wedges on the side. Last, long pale curls of twenty-four-month Parmigiano-Reggiano, shaved off the wedge with a vegetable peeler, the way Nonna did it.
+I pressed the slices flat with the back of a spoon. Then I carried the plate out to the marble side station, gave the cruet a shake, and spooned the dressing over the beef in a slow spiral. Baby arugula. Last, long pale curls of twenty-four-month Parmigiano-Reggiano, shaved off the wedge with a vegetable peeler, the way Nonna did it.
 
 She would have turned the plate a quarter inch before it went out, just to have the last word. I turned it a quarter inch.
 
@@ -678,7 +678,7 @@ Yesterday I had been Mr. Conti.
 
 "Chief."
 
-He looked down at the plate. There wasn't much left on it: a smear of dressing, a few leaves of arugula, the two lemon wedges he'd never touched. He'd eaten nearly all of it. Then Leo looked back at me. "I need you to tell me exactly what was on that plate."
+He looked down at the plate. There wasn't much left on it: a smear of dressing, a few leaves of arugula, a curl of Parmigiano he'd never touched. He'd eaten nearly all of it. Then Leo looked back at me. "I need you to tell me exactly what was on that plate."
 
 I started to. Beef, lemon, olive oil, capers, arugula, cheese. Gina's recipe, the same for thirty years.
 
@@ -1186,7 +1186,7 @@ On his shoulder, coming in from the left edge of the picture and cut off at the 
 
 "Turn it over," Babs said.
 
-On the back, in blue ballpoint, in the hand I knew from forty recipe cards: *J., the best hands I ever had in a kitchen.*
+On the back, in faded brown ink, in the hand I knew from forty recipe cards: *J., the best hands I ever had in a kitchen.*
 
 I read it twice.
 
@@ -1722,7 +1722,7 @@ She went out through the alley door. The bell on it rang, and the screen banged,
 
 ---
 
-We opened at six. The menu was five dishes on a roll of butcher paper taped to the wall by the door, in my marker: the focaccia, a Sunday-gravy rigatoni, walleye piccata, the lemon chicken (Theo's bird, mostly), and a tiramisu from Nonna's card. We had nine tables out and we wouldn't fill them.
+We opened at six, on a Monday, when we're normally dark. I wasn't going to let the town watch me stay shut. The menu was five dishes on a roll of butcher paper taped to the wall by the door, in my marker: the focaccia, a Sunday-gravy rigatoni, walleye piccata, the lemon chicken (Theo's bird, mostly), and a tiramisu from Nonna's card. We had nine tables out and we wouldn't fill them.
 
 Babs and Roz took the two-top by the window, which wasn't Table Four, and Roz had the Duluth paper folded to the size of a coaster.
 
@@ -2264,7 +2264,7 @@ I'd been thinking about the cruet since Saturday, hoping I wouldn't ask, and I a
 
 I held very still.
 
-"And the medical examiner's office rang me at eight," he went on. He'd slowed down, as if he were reading it off the inside of the windshield. "She says it hit a weak heart. He had a condition. He took something for it. With a heart like that it went a lot faster than it ought to have. Otherwise he'd have had more time. Maybe he'd have gotten up from the table." He shrugged one shoulder against the seat. "So whoever did it knew which bottle was his. Maybe knew about the heart."
+"And the medical examiner's office rang me at eight," he went on. He'd slowed down, as if he were reading it off the inside of the windshield. "She says it hit a weak heart. He had a condition. He took something for it. With a heart like that it went a lot faster than it ought to have. Otherwise he'd have had more time. Maybe he'd have gotten up from the table." He shrugged one shoulder against the seat. "So whoever did it knew which bottle was his."
 
 He stopped.
 
@@ -2272,7 +2272,7 @@ I watched him hear it. There wasn't much to see. He looked at the heater vent an
 
 I said nothing.
 
-It was the hardest thing I did all week. I could have asked who'd know about a heart condition. I could have asked whether that meant the cruet had been meant for Vance from the start and the squeeze bottles were never in danger, which was what I'd been telling myself at three in the morning, and now I could stop. I kept my mouth shut and looked at the fries.
+It was the hardest thing I did all week. I could have asked who in that kitchen would have known which bottle was his. I could have asked whether that meant the cruet had been meant for Vance from the start and the squeeze bottles were never in danger, which was what I'd been telling myself at three in the morning, and now I could stop. I kept my mouth shut and looked at the fries.
 
 "That's not for the town," Leo said.
 
@@ -2462,7 +2462,7 @@ I got to it. Marco was saying her name. When I'd lifted the lid and turned down 
 
 "I was not messing around," said Marco, to the room.
 
-I thought of the batch Marco had split on Saturday morning, and the pitcher he'd carried out the back. "That'll be your split batch," I told him, low, while Annika was at the drain. "You dumped it somewhere and it got into her bucket."
+I thought of the batch Marco had split on Saturday morning, and the pitcher he'd sent out the back. "That'll be your split batch," I told him, low, while Annika was at the drain. "You dumped it somewhere and it got into her bucket."
 
 "I didn't put it in any bucket." He said it to the floor, and then, because I was still looking at him, "I don't think I did."
 
@@ -3084,7 +3084,7 @@ Gunnar of Gunnar's Refrigeration drove down from Grand Marais in a white van wit
 
 "Huh," said Gunnar. He looked at the splintered door frame on his way past it and didn't say anything. I took that to mean he'd seen worse.
 
-Leo and Wren had spent the early part of the morning on the kitchen. The flour was swept up and bagged, the drawers were back in their runners with their contents in paper sacks beside them, and the place had the look a room has after a search, clean in the wrong spots. Leo had gone to the station around seven. He'd told me, from the alley with his hat already on, that he'd be by at noon, and that I should eat something before then. I'd had half a banana Babs handed me at the door at five, and that was all.
+Leo and Wren had spent the early part of the morning on the kitchen. The flour was swept up and bagged, the drawers were back in their runners with their contents in paper sacks beside them, and the place had the look a room has after a search, clean in the wrong spots. Leo had gone to the station around seven. He'd told me, from the alley with his hat already on, that he'd be by at noon, and that I should eat something before then. I'd had half a banana Babs handed me at the door a few minutes after five, and that was all.
 
 Theo got there ten minutes behind Gunnar, on the back of Marco's bike, with his knife roll under his arm out of habit. He stood at the chain-link gate while Gunnar took the cover off the compressor housing with a screwdriver and a kind of weary affection. Gunnar held up a flashlight and showed him the capacitor, a little silver can with its top pushed up into a dome. Theo nodded at it. He said, "It's bulged."
 
@@ -3748,7 +3748,7 @@ She gave me both in four sentences, and I let her.
 
 "What ticket?"
 
-"You know what ticket." She waited, and then went on, because the correction wasn't worth the time. "I'd already dosed the truffle oil. I was capping the bottle when the bell went at the back door. Annika, with the vase. I got behind the dry-storage door and pulled my arm back and caught it on the bracket. That's where the band went." She turned her left wrist over in the phone light. There was a scratch along the outside of it, pink and nearly healed. "I stood there for two minutes. Then I went to the restroom to run water on my wrist and fix my sleeve. When I walked back up the hall, the ticket was on the rail, where I could read it from the middle of the floor. *T4, no truffle.*" She said it flat. "I understood that the oil would never get to him. So I took the cruet off the marble and poured a good half of it off into the bucket under the side station, the lupine one, and filled it back from my jar as far as I dared. I put the cruet back exactly where it had been. The bottle went in my tote. The cruet took twelve minutes. Eleven and a half. I went out the back and up the alley, and I was in the tail of the parade at the corner with my phone out before anyone had turned around."
+"You know what ticket." She waited, and then went on, because the correction wasn't worth the time. "I'd already dosed the truffle oil, from the little jar of steeped root I'd brought in the tote. I was capping the bottle when the bell went at the back door. Annika, with the vase. I got behind the dry-storage door and pulled my arm back and caught it on the bracket. That's where the band went. Half of it. I took the rest off and put it in the tote, and nobody looks at a staff wrist after the parade." She turned her left wrist over in the phone light. There was a scratch along the outside of it, pink and nearly healed. "I stood there for two minutes. Then I went to the restroom to run water on my wrist and fix my sleeve. When I walked back up the hall, the ticket was on the rail, where I could read it from the middle of the floor. *T4, no truffle.*" She said it flat. "I understood that the oil would never get to him. So I took the cruet off the marble and poured a good half of it off into the bucket under the side station, the lupine one, and filled it back from my jar as far as I dared. I put the cruet back exactly where it had been. The bottle went in my tote. The cruet took twelve minutes. Eleven and a half. I went out the back and up the alley to the corner of Second, and I was in the tail of the parade as it came by with my phone out before anyone had turned around."
 
 So that was the quarter of a cruet I'd written on the butcher paper. It had gone into Annika's lupine.
 
@@ -3894,9 +3894,9 @@ He thanked me. It took him some time, and it was not graceful. He said he apprec
 
 The state had the drive. It held scans of the draw sheets and a spreadsheet of the grant, with every doctored line marked in his small square hand, administration and contingency, fourteen months of them, and the true figure written beside each. The total matched hers. All of it had come out of the money that was supposed to build the pavilion.
 
-He had the recording too. He'd copied it off my phone at the station before two and handed the phone back, and he said the county attorney would play every minute of it. Minnesota lets you record a conversation you're part of, he said, which I hadn't known. Chloe had known about Vance's heart from his podcast. In episode 211 he joked about his heart pills and his cardiologist in the Cities. She'd dug the root herself, Friday night after the fish fry, from the Mayor's side bed. She had a key to the house.
+He had the recording too. He'd copied it off my phone at the station before two and handed the phone back, and he said the county attorney would play every minute of it. Minnesota lets you record a conversation you're part of, he said, which I hadn't known. Chloe had known about Vance's heart from his podcast. In episode 211 he joked about his heart pills and his cardiologist in the Cities. She'd dug the root herself, Friday night after the fish fry, from the Mayor's side bed, and raked it over before the brunch Saturday. Tuesday's rain was why it still looked fresh on Wednesday. She had a key to the house.
 
-The drive had something else on it, Leo said, a page of Vance's own notes. Vance had driven out the point road Friday night after the fish fry, used the rental's tire iron on the padlock, and taped the pill bottle with the drive under the landing at the fourteenth step, the spot from Gina's card. He'd left the card trail as insurance, so that whoever knew Gina's cards would find it if something happened to him. That was why he'd slipped the card into the binder at 12:27.
+The drive had something else on it, Leo said, a page of Vance's own notes. Vance had driven out the point road Friday night after the fish fry, used the rental's tire iron on the hasp and hung the padlock back so it looked shut, and taped the pill bottle with the drive under the landing at the fourteenth step, the spot from Gina's card. He'd left the card trail as insurance, so that whoever knew Gina's cards would find it if something happened to him. That was why he'd slipped the card into the binder at 12:27.
 
 "And the Mayor?" I said.
 
@@ -3954,7 +3954,7 @@ She was in Arizona, in a break room at a hospital in Scottsdale. I could hear a 
 
 I told her. The lunch, and the plates, and the steps, and Gina's card, and the boy who'd bused tables and eaten his supper on the lighthouse stairs so his father wouldn't see him being fed. I told her about the card he'd slipped into the binder at 12:27 on his way to Table Four. I did not tell her about the cruet. She'd have that from the state in a more formal way, with a case number, and I thought she had enough just then.
 
-Babs was at my elbow with the cookie tin. She'd let herself in the back with it that morning without being asked, the faded Christmas one with the sleighs and the red horse, and she had already taken out the 1989 photograph and was holding it by the edges. The narrow boy in the white apron too big for him, with the tray of cannoli, working hard at not smiling, and Gina's hand on his shoulder. On the back, in blue ballpoint, *J., the best hands I ever had in a kitchen.* She laid it in my hand and pointed at the scanner Marco kept by the register, and went off to make tea.
+Babs was at my elbow with the cookie tin. She'd let herself in the back with it that morning without being asked, the faded Christmas one with the sleighs and the red horse, and she had already taken out the 1989 photograph and was holding it by the edges. The narrow boy in the white apron too big for him, with the tray of cannoli, working hard at not smiling, and Gina's hand on his shoulder. On the back, in faded brown ink, *J., the best hands I ever had in a kitchen.* She laid it in my hand and pointed at the scanner Marco kept by the register, and went off to make tea.
 
 "There's a photograph," I said. "From the summer of 1989. A friend of my aunt's has kept it. I'll send it with the card."
 
