@@ -10,7 +10,7 @@ I lay there and enjoyed the sun on the quilt. Gulls were arguing on the roof of 
 
 My grandmother had slept in this room for fifty years. When I was a kid I used to sneak in here at six to watch her braid her hair without a mirror. Her reading glasses were still on the nightstand. Her rosary still hung on the hook by the door, and the little ceramic saint still stood on the windowsill facing the lake. Every time a storm came in Nonna said he had kept three generations of Contis off the rocks. I hadn't moved any of it, and I'd stopped pretending I was going to.
 
-For six years I reviewed restaurants for the Strib. Then a round of buyouts and layoffs cleared out most of the writers' desks, mine with them, and I came north two years ago to help her run this one. I left Claire behind in Minneapolis, kindly, and she still texts me restaurant gossip. Nonna died last fall, the week the maples turned. I still caught myself listening for her on the stairs, coming down to tell me I'd oversalted the beans. This was my second summer in Sawtooth Cove and my first running Nonna's Table alone. I could run her kitchen by then, more or less.
+For six years I reviewed restaurants for the Strib. Then a round of buyouts and layoffs cleared out most of the writers' desks, mine with them, and I came north two years ago to help her run this one. I left Claire behind in Minneapolis, kindly, and she still texts me restaurant gossip. Nonna died last fall, the week the maples turned. I still caught myself listening for her on the stairs, coming down to tell me I'd oversalted the beans. This was my second summer living in Sawtooth Cove, not counting the ones on the bus, and my first running Nonna's Table alone. I could run her kitchen by then, more or less.
 
 I got up, put on jeans and the Fair Isle cardigan I'd found in Nonna's closet, the one with the hole starting at one elbow, and took the back stairs down to the kitchen. They creak in three places. I know which three, and I still step on the second one most mornings, because I am not, it turns out, a person who learns.
 
@@ -146,7 +146,7 @@ I'd have forgotten the whole visit by lunch, except for what the Mayor said on h
 
 I took the letter back out of the drawer under the host station. I had told the Mayor the truth, technically. I hadn't answered because I didn't know how.
 
-It was the third. Cream stationery, STERLING HARBOR PARTNERS across the top in gray capitals. The first letter had asked about my "long-term plans for the property." The second mentioned "a significant premium." This one just named a number, and the number expired on the fifteenth.
+It was the third. Cream stationery, STERLING HARBOR PARTNERS across the top in gray capitals. The first letter had asked about my "long-term plans for the property." The second mentioned "a significant premium." This one just named a number, and the number was good through the thirty-first.
 
 It was a very good offer for an old brick building with a walk-in cooler that had to be kicked twice a week. It would have paid off every loan my grandmother ever took out, including a few I'd only found after the funeral. The paper smelled faintly of somebody's cologne. I read it, folded it back along its creases, put it on the pile with the other two, and shut the drawer with my hip.
 
@@ -162,7 +162,7 @@ Babs Kowalski had her shop key in one hand and a hand-lettered sign in the other
 
 "It's for the parade."
 
-"It's for the cameras." She tucked the sign under her arm. "I'll be back. I've got something for you. Stay put."
+"It's for the cameras." She tucked the sign under her arm. "I'll be back."
 
 ---
 
@@ -596,7 +596,7 @@ He got the plates, which had been chilling in the freezer for exactly this. I un
 
 Slicing carpaccio is as close as I get to meditating. You can't hurry it and you can't think about anything else, or you lose the end of a finger. The knife goes through the cold beef in one long pull, and a slice thin enough to see light through peels away and curls on the blade, and you lay it down on the plate, and you do it again, overlapping, until the plate is gone under them.
 
-I pressed the slices flat with the back of a spoon. Then I carried the plate out to the marble side station, gave the cruet a shake, and spooned the dressing over the beef in a slow spiral. Baby arugula. Last, long pale curls of twenty-four-month Parmigiano-Reggiano, shaved off the wedge with a vegetable peeler, the way Nonna did it.
+I pressed the slices flat with the back of a spoon. Then I carried the plate out to the marble side station, gave the cruet a shake, and spooned the dressing over the beef in a slow spiral. It felt light in my hand. I put that down to the capers settling and kept my eye on the plate. Baby arugula. Last, long pale curls of twenty-four-month Parmigiano-Reggiano, shaved off the wedge with a vegetable peeler, the way Nonna did it.
 
 She would have turned the plate a quarter inch before it went out, just to have the last word. I turned it a quarter inch.
 
@@ -622,7 +622,7 @@ I said thank you. It seemed to annoy him, and I'm not proud of how much I liked 
 
 ---
 
-Every table was full and the line went out the door past the garlic. I had three lake trout going, and a walleye sandwich for a man at Table Nine who wanted to know if the walleye was local.
+Every table was full and the line went out the door past the garlic. I had three lake trout going, and a man at Table Nine wanted to know if the trout was local.
 
 Marco came through the doors with an empty pitcher.
 
@@ -636,7 +636,7 @@ Marco came through the doors with an empty pitcher.
 
 "I know. Now he wants lemon slices in the water. Do we have slices? We have wedges. Is a wedge okay?"
 
-I thought about going out there. I'd like to say I thought about it hard. Mostly I thought that a man who had called my lemon aggressive could get his water from Marco, and I went back to the walleye.
+I thought about going out there. I'd like to say I thought about it hard. Mostly I thought that a man who had called my lemon aggressive could get his water from Marco, and I went back to the trout.
 
 A little before one, out in the dining room, the Mayor said "Julian?" in a voice I'd never heard her use, high and young, and every conversation in the place stopped.
 
@@ -782,7 +782,7 @@ He didn't say what it meant and I didn't ask him. She'd started in the kitchen, 
 
 We were in the narrow hall by the restroom, which was the only place in the building nobody could hear us. I leaned on the wall and started the way I used to start a review, with the people nearest the door.
 
-"Annika Halvorsen, the florist across the street. Back door, around eleven, with the centerpieces. Marco and Theo, all day. The Mayor and Ms. Park yesterday morning; Ms. Park walked the kitchen for the fire marshal's checklist. A produce driver yesterday, I'd have to find the slip. Babs Kowalski, who's come through the back for tea whenever she likes since 1998." I thought. "Ms. Park again during the parade, to use the restroom. Probably half the sidewalk too. The sign says Customers Only. Nobody reads it."
+"Annika Halvorsen, the florist across the street. Back door, around eleven, with the centerpieces. Marco and Theo, all day, and our two servers, Ingrid Sorensen and Dag Hanson, college kids home for the summer, who'd been on the curb with the rest of us. The Mayor and Ms. Park yesterday morning; Ms. Park walked the kitchen for the fire marshal's checklist. A produce driver yesterday, I'd have to find the slip. Babs Kowalski, who's come through the back for tea whenever she likes since 1998." I thought. "Ms. Park again during the parade, to use the restroom. Probably half the sidewalk too. The sign says Customers Only. Nobody reads it."
 
 He wrote it all down, small and square.
 
@@ -820,7 +820,7 @@ He was on the bench by the walk-in with a clipboard Wren had given him to write 
 
 Marco stood up to do it, which was a mistake. His knees went. Wren hooked the stool with her foot and slid it under him without looking, and Leo, from the doorway, said "Get him some water."
 
-Chloe Park was behind him in the hall. She'd gone up front for the Mayor's sparkling water, and she had that glass in one hand and a plastic cup of tap water in the other before Wren was off her heels. She came in past Leo's elbow, and he let her. She crouched by the stool, put the cup in Marco's hands and kept her hand around his until he had hold of it. Her cuff rode up while she did it. There was a red mark on her wrist. I took it for a clipboard clip, and then Marco coughed and I forgot it.
+Chloe Park was behind him in the hall. She'd gone up front for the Mayor's sparkling water, and she had that glass in one hand and a plastic cup of tap water in the other before Wren was off her heels. She came in past Leo's elbow, and he let her. She crouched by the stool, put the cup in Marco's hands and kept her hand around his until he had hold of it. Her cuff rode up while she did it, and Wren, glancing over, said, "Ouch. What did you do there?" There was a red welt along the outside of Chloe's wrist. "Clipboard," Chloe said, and held it out for her to see. "I carry it like a shield. It bites." Wren said hers did the same thing, and Marco coughed, and that was the end of it.
 
 "Small sips," she said. "You're okay. Everybody shakes."
 
@@ -976,7 +976,7 @@ I know better than to read them. Every Thursday my review used to go up at five 
 
 I read them anyway, standing at the Kowalskis' counter with a fork in one hand.
 
-Julian Vance's podcast had a hundred and eleven thousand subscribers, and by Sunday morning a lot of them had something to say. #JusticeForJulian was trending in the Twin Cities, which seemed unlikely to anyone who'd actually read him. A man had posted a video from his parked car, crying, about how Vance "told it like it was." Someone else had posted a picture of his own risotto captioned *wallpaper paste, RIP King*. The Duluth paper had a headline in the same font as every sports page of my childhood: CHEF'S COLD DISH: CRITIC STRICKEN AT TABLE FOUR. Under it, smaller, a sentence that began *Former Strib restaurant critic Daniele Conti*, which was accurate, and which I read twice anyway, the second time just for the word *former*.
+Julian Vance's podcast had a hundred and eleven thousand subscribers, and by Sunday morning a lot of them had something to say. #JusticeForJulian was trending in the Twin Cities, which seemed unlikely to anyone who'd actually read him. A man had posted a video from his parked car, crying, about how Vance "told it like it was." Somebody had dug up the clip from last spring where Vance joked that his cardiologist called him "a miracle of spite," the silver pill case on the desk in front of him, and it had two hundred thousand views by breakfast. Someone else had posted a picture of his own risotto captioned *wallpaper paste, RIP King*. The Duluth paper had a headline in the same font as every sports page of my childhood: CHEF'S COLD DISH: CRITIC STRICKEN AT TABLE FOUR. Under it, smaller, a sentence that began *Former Strib restaurant critic Daniele Conti*, which was accurate, and which I read twice anyway, the second time just for the word *former*.
 
 Seventeen new one-star reviews on the restaurant's page. Eleven from people who had never been inside. One said *the carpaccio was to die for* and had four hundred likes.
 
@@ -1070,7 +1070,7 @@ The yarn was Babs's idea. She'd put it down in front of me and said "Wind that,"
 
 When I was at the paper I used to come home from a meal and put it back together at my desk, in order, from the bread basket on. Not what I tasted. What happened. Who ordered, who walked in, which plate went where, how long it took, what came back to the kitchen. That's how you catch a restaurant lying. Kitchens fib about sauces all the time; they're much worse at fibbing about the clock.
 
-So I started on the back of the receipt. *11:00, T4 dressing in cruet, full. 11:40, parade, everyone out.* The kitchen empty, the back door on its bell and screen, and I couldn't remember hearing the bell, only a convertible. *12:27, Vance.* Then the binder. His thumb going along the edge of the sleeve inside the cover like he knew exactly where it was. Gina's cannoli. The lemon zest in the ricotta. *Nobody else did that.*
+So I started on the back of the receipt. *11:00, T4 dressing in cruet, full. 11:40, parade, everyone out.* The kitchen empty, the back door on its bell and screen, and I couldn't remember hearing the bell, only a convertible. *12:27, Vance. 12:40, plated. 1:00, cruet under half.* The cruet held about eight tablespoons, four plates at two apiece, and I'd put two on his. That should have left it three quarters full. I wrote *where did the rest go?* and underlined it. Then the binder. His thumb going along the edge of the sleeve inside the cover like he knew exactly where it was. Gina's cannoli. The lemon zest in the ricotta. *Nobody else did that.*
 
 I stopped winding.
 
@@ -1378,7 +1378,7 @@ I put on the gloves. The left one stuck at the thumb.
 
 The suite had a sitting room with a lake window and a bedroom through an arch, and it was neater than any hotel room I had ever been in with someone living in it. I stood in the doorway for a minute, the way I used to stand at the host stand before I let them seat me, and let it tell me what it wanted to.
 
-The closet was open. Nine linen blazers hung in it, every one with the shoulders squared on a wooden hanger, and they went from oatmeal at the left end to a gray the color of wet slate at the right, in the order a person puts them in who thinks about it. Nine. He'd packed for a week. The loafers stood under them in a row with their toes aligned, and a pair of pale suede ones that had never been out of the box. On the desk by the window lay a bag of Finnish licorice, torn at the top, and next to it a guidebook to Duluth and the North Shore from the early nineties, the spine cracked white in three places, the corners gone soft. Pencil underlining. I turned it over to the back. Somebody had circled a town in the index.
+The closet was open. Nine linen blazers hung in it, every one with the shoulders squared on a wooden hanger, and they went from oatmeal at the left end to a gray the color of wet slate at the right, in the order a person puts them in who thinks about it. Nine. He'd packed for a week. The loafers stood under them in a row with their toes aligned, and a pair of pale suede ones that had never been out of the box. On the desk by the window lay a bag of Finnish licorice, torn at the top, and next to it a guidebook to Duluth and the North Shore from the early nineties, the spine cracked white in three places, the corners gone soft.
 
 "Is that a Duluth book?" said Doreen. "He had that out on the porch Friday. I said, you want a newer one, honey, that's thirty years stale, there's a bypass now."
 
@@ -1396,11 +1396,11 @@ We started with the closet. The first suitcase was a gray hard-shell with a crac
 
 ---
 
-The rest of it went in lists. Doreen read from a pad and I put things in the carton and called them out. Two shirts, white, the cuffs frayed. Six pairs of socks. I took those to be for show. A leather notebook cover with no notebook in it. She wrote that down twice. Two paperbacks, one with a library sticker. A reading light on a clip. The licorice. The charger for the phone the state people had taken, still coiled on the nightstand. A razor and a can of shaving cream and a comb and a toothbrush, from the toiletry bag, which was black canvas and unzipped. A small amber pill bottle with a white cap, the label in a type so small I had to hold it to the window: a long name, something-olol or something-arone, a pharmacy in the Cities, a doctor I'd never heard of, and a date in May. Half the pills were gone. I read it, and while Doreen was bent over the floss I turned it to the window and took a picture of the label with the knuckle of my glove, the only part that worked on the screen. I didn't know what it was. I put it in the box on top of the razor. Then the aftershave, and a nail file, and a little tin of lip balm that I held up and she wrote down.
+The rest of it went in lists. Doreen read from a pad and I put things in the carton and called them out. Two shirts, white, the cuffs frayed. Six pairs of socks. I took those to be for show. Two paperbacks, one with a library sticker. A reading light on a clip. The licorice. The charger for the phone the state people had taken, still coiled on the nightstand. A razor and a can of shaving cream and a comb and a toothbrush, from the toiletry bag, which was black canvas and unzipped. A small amber pill bottle with a white cap, the label in a type so small I had to hold it to the window: a long name, something-olol or something-arone, a pharmacy in the Cities, a doctor I'd never heard of, and a date in May. Half the pills were gone. I read it, and while Doreen was bent over the floss I turned it to the window and took a picture of the label with the knuckle of my glove, the only part that worked on the screen. I didn't know what it was. I put it in the box on top of the razor. Then the aftershave, and a nail file, and a little tin of lip balm that I held up and she wrote down.
 
 "Moving on," said Doreen. "Floss."
 
-She didn't stop talking. She told me about the housekeeper who wouldn't go into Room 9 on the second floor because of the lady in the green dress, who sat on the end of the bed and turned the pages of nobody's magazine, and then said, "It's a joke, we say that, there's no lady," and then, "Mind you, I wouldn't go in there either." She told me about the festival, which she said had gone better than last year's, when they'd run out of lefse by one o'clock. She told me the girl from the Mayor's office had phoned the desk twice since Saturday, about the festival packet for Mr. Vance, and she'd assumed that meant the program, they'd all got one, the Inn had a stack, and had said so to the girl. "But she didn't leave a message either time. I said, would you like me to take a message, and she said no, thank you, and rang off." She turned the page on her pad. "Floss. Did I say the floss? Two of the pencils from the nightstand, with the Inn on them. You can have those if you want, I don't count the pencils."
+She didn't stop talking. She told me about the festival, which she said had gone better than last year's, when they'd run out of lefse by one o'clock. She told me the girl from the Mayor's office had phoned the desk twice since Saturday, about the festival packet for Mr. Vance, and she'd assumed that meant the program, they'd all got one, the Inn had a stack, and had said so to the girl. "But she didn't leave a message either time. I said, would you like me to take a message, and she said no, thank you, and rang off." She told me Mr. Vance had asked Kyle for the key log on Friday, who'd been into Suite 3 and when, and Kyle had thought that was strange. Doreen said it was a man who'd stayed in a lot of hotels. "Floss. Did I say the floss? Two of the pencils from the nightstand, with the Inn on them. You can have those if you want, I don't count the pencils."
 
 By nine the room was empty, and I stood in the middle of it with the gloves still sticking to my hands. The carpet showed four dents where the suitcase had stood.
 
@@ -1448,7 +1448,7 @@ Three paper-clipped bundles, each a different thickness, and one loose clipping 
 
 The thickest bundle was on top, and it was the one I stayed with.
 
-The first page was a copy of a state filing for a company called East End Harbor Holdings, LLC. A registered agent in Duluth, an address that was a post office box, and one member listed, which was another entity, which was a family trust with initials for a name. Somebody had gone down the margin in pen and written, in a small neat hand, *ET. Trust is hers. Sister trustee, so it doesn't show.* Under that, two lines I couldn't read because the copy had been made crooked, and under that, *Buying east end lots from V.S. since March.*
+The first page was a copy of a state filing for a company called East End Harbor Holdings, LLC. A registered agent in Duluth, an address that was a post office box, and one member listed, which was another entity, which was a family trust with initials for a name. Somebody had gone down the margin in pen and written, in a small neat hand, *ET. Trust is hers. Sister trustee, so it doesn't show.* Under that, two lines I couldn't read because the copy had been made crooked, then *Buying east end lots from V.S. since March.* The last line ran off the bottom of the page, and all I could make out of it was the word *lunch.*
 
 I went over it again. In another life I'd have walked it over to the news desk myself, and I wasn't in that life. *Since March.* The Mayor had stood in my dining room on Friday and told me the harborfront grant would lift every business on the street. Whatever it did to the east end, I'd just been looking at who was buying it.
 
@@ -1456,7 +1456,7 @@ Behind the filing were the draw sheets. Fourteen of them, stapled by month. *Har
 
 I read it, though. For six years the restaurants I was about to be unkind to sent me their profit-and-loss statements, so I'd understand how tight the margins were, and I got good at reading a column of numbers the way you taste a stock, for what's been added after.
 
-On the fourth sheet down Vance had circled a total in red. A hard, round circle that had gone through the paper a little. In the margin, in the same red: *doesn't add.*
+On the fourth sheet down Vance had circled a total in red. A hard, round circle that had gone through the paper a little. In the margin, in the same red: *doesn't add. 450?*
 
 I added it. I ran my finger down the column, in the glove, and got one figure, and ran it again and got another, and I told myself it was the nitrile, and the hour, and the plate of the Lions Club's scalloped potatoes that was the only meal I'd had that day. Then I went back to the sheet before it and the one after, and the rhythm of the lines was off somehow. Contingency too high. Or too round. I couldn't have told you which.
 
@@ -1476,11 +1476,11 @@ The second bundle was thinner and had the same company in it. East End Harbor Ho
 
 The third bundle was one typed page and a photocopy. The page was headed *Lucky Strike, October 1992*, the kind of heading you give to something you mean to write about later, and under it a few typed lines with nothing in them, dates and a harbor, a number of days. In the margin, in ink: *the stop. A.V. took it. 34 yrs.* The photocopy was a crew list from a boat, six names handwritten in a column, the third one crossed out in somebody else's pen. I read *Olson* at the top. I knew who A.V. was without reading down to him, and I didn't read down to him.
 
-The clipping was an old review, newsprint gone the color of tea. *Vance on Dining.* A Duluth steakhouse, 2011, three paragraphs, the headline a pun on *well done* that I won't repeat. On the back, stapled at the corner, was a press release on a firm's letterhead, BIRCHBARK COMMUNICATIONS, a Minneapolis address and a phone number. It opened the way they all do. *Dear Mr. Vance, We hope you'll consider returning to experience the renewed vision of...* The kind of thing a restaurant sends a critic after he's panned it, hoping to change his mind. I'd gotten a few myself and mostly used them to level a table. The contact at the bottom was a Dana Voss, Senior Account Director, a name I'd never had to dodge at a tasting. Under it was a line of print too small to bother with. I hadn't expected to find one of these in a dead man's envelope.
+The clipping was an old review, newsprint gone the color of tea. *Vance on Dining.* A Duluth steakhouse, 2011, three paragraphs, the headline a pun on *well done* that I won't repeat. On the back, stapled at the corner, was a press release on a firm's letterhead, BIRCHBARK COMMUNICATIONS, a Minneapolis address and a phone number. It opened the way they all do. *Dear Mr. Vance, We hope you'll consider returning to experience the renewed vision of...* The kind of thing a restaurant sends a critic after he's panned it, hoping to change his mind. I'd gotten a few myself and mostly used them to level a table. The contact at the bottom was a Dana Voss, Senior Account Director, a name I'd never had to dodge at a tasting. Under it was a line of print the copier had mostly eaten, gray on gray. I hadn't expected to find one of these in a dead man's envelope.
 
 I put it back.
 
-There was other paper, too. A receipt from a sauna in Helsinki, dated some years ago, for two people and a bottle of something. A to-do list on the back of a hotel notepad, in tiny printing, the way a person writes who is used to being short on space: *dry cleaner. call Kirsten. lemon.* I held it longer than I'd held the Mayor's whole bundle, and I couldn't tell you why. Lemon for what?
+There was other paper, too. A receipt from a sauna in Helsinki, dated some years ago, for two people and a bottle of something. A to-do list on the back of a hotel notepad, in small square printing, all corners, the way a person writes who is used to being short on space: *dry cleaner. call Kirsten. lemon.* I held it longer than I'd held the Mayor's whole bundle, and I couldn't tell you why. Lemon for what?
 
 "Well?" said Doreen.
 
@@ -1506,7 +1506,7 @@ She took it in the way she took everything, in stages, her mouth moving a little
 
 ---
 
-I had my phone out before I'd decided to. I photographed everything, every page, in order, flat on the blotter under the desk lamp, and I turned the steakhouse clipping over and photographed the release stapled to the back. It took four tries to get the first one in focus, because the gloves wouldn't register on the glass and I'd tap and nothing would happen. I took the left one off. Then I remembered fingerprints and put it back on and did it with a knuckle. The draw sheets I did twice. I didn't know what I wanted from them, only that I wasn't going to be able to read them again.
+I had my phone out before I'd decided to. I photographed everything, every page, in order, flat on the blotter under the desk lamp, and I turned the steakhouse clipping over and photographed the release stapled to the back, twice, the second time with the lamp tilted, because of the gray along the bottom. It took four tries to get the first one in focus, because the gloves wouldn't register on the glass and I'd tap and nothing would happen. I took the left one off. Then I remembered fingerprints and put it back on and did it with a knuckle. The draw sheets I did twice. I didn't know what I wanted from them, only that I wasn't going to be able to read them again.
 
 Doreen watched me with her arms folded.
 
@@ -1780,7 +1780,11 @@ Chloe came in a little after eight, alone and without the clipboard, and sat at 
 
 "Some days."
 
-"I miss the Cities." She turned the spoon over. "I miss being one of ten thousand people nobody was looking at. Don't tell the Mayor I said that."
+"I miss the Cities." She turned the spoon over. "My sister keeps asking when I'm coming home for a weekend. I tell her the Mayor needs me, and she says that's not an answer."
+
+"Is it true?"
+
+"It's the only one I've got." She looked up. "I miss being one of ten thousand people nobody was looking at. Don't tell the Mayor I said that."
 
 "I won't."
 
@@ -1816,7 +1820,7 @@ It had stood on that shelf behind the anchovies since last fall, the small dark 
 
 Roz was putting on her boots in the front hall at ten to seven, and I lay on the pullout in the spare room, on the far side of the card table, under the framed lighthouse jigsaw with its square of blue construction paper for a piece of sky, and listened to the front door let the lake in. Roz said, "Auxiliary. Boat inspection forms. Back by eleven," to nobody in particular, and the door shut.
 
-My phone was on the floor on its cord. Under Claire's last message and a notification that WalleyeDad had replied to a comment of mine from Sunday, there was the text from Leo. It had come in Sunday night just after ten, a second after I'd sent him the crew list from the fuel dock. All Monday I'd seen his name at the top of the screen and kept my thumb off it.
+My phone was on the floor on its cord. Under Claire's last message and a notification that WalleyeDad had weighed in on the restaurant's page again, there was the text from Leo. It had come in Sunday night just after ten, a second after I'd sent him the crew list from the fuel dock. All Monday I'd seen his name at the top of the screen and kept my thumb off it.
 
 *Doreen told me. Next time ask me first. Eat something.*
 
@@ -1900,7 +1904,7 @@ He went out the alley door. The bell rang and the screen banged, and I stood in 
 
 ---
 
-I went back and put the shelf as it had been. The two-step went back in its corner. The four cans of San Marzano I'd carried out the night before were on the prep table, and I carried them in and set them on the second shelf with the labels out. The capers went back where the ring in the powder said they'd lived, the anchovies to the left of them, and I pushed the oregano straight on its nail.
+Marco and Theo came in at nine, and I asked them both, one at a time, whether either of them had touched the good oil. Marco said he'd sooner pet a snake. Theo said no, from the dish pit, and the sprayer went back on. Then I went back to dry storage and put the shelf as it had been. The two-step went back in its corner. The four cans of San Marzano I'd carried out the night before were on the prep table, and I carried them in and set them on the second shelf with the labels out. The capers went back where the ring in the powder said they'd lived, the anchovies to the left of them, and I pushed the oregano straight on its nail.
 
 Everything on the wall was where I'd left it. The flour, the sugar, the tuna nobody orders. I went along the top shelf with a finger, not touching, and counted twice. One bottle was gone, the one nobody but me had ever lifted down, and the dust had kept its outline.
 
@@ -2118,7 +2122,7 @@ I got out my phone and scrolled down past Leo's text, still unanswered, to the I
 
 # Chapter Twelve: Bitter Greens
 
-The squad car pulled into the marina lot at twenty to two with its wipers going and stopped crooked across two spaces, which Leo Moretti would have written up on anybody else.
+The squad car pulled into the marina lot at twenty to two on Tuesday with its wipers going and stopped crooked across two spaces, which Leo Moretti would have written up on anybody else.
 
 I was on the bench at the head of the boardwalk with a paper cup of coffee gone cold. The rain had started a little after one, small and light at first, ticking on the boat covers, and now it was coming in sideways off the lake with some conviction. I'd been out there forty minutes. Marco and Theo were arguing about veal stock back at the restaurant, and I'd said I needed air and gone out without my coat, and they'd both said fine in the same voice.
 
@@ -2224,6 +2228,22 @@ His phone buzzed in the cup holder. He held it out at arm's length to read it.
 
 ---
 
+"Statements," he said, to the windshield. "I took them all day Monday. You want to know whose was tidiest?"
+
+"Mine?"
+
+"Ms. Park's. She came in with a typed timeline, which I don't get from civilians, and a very red face."
+
+"Red why?"
+
+"She spent most of the parade in your restroom. Something she ate in the VIP tent, she says. She was mortified. I didn't ask for details and she didn't offer any." He picked a fry out of the boat. "Two of the tent volunteers have her at the check-in desk by ten past twelve, and the Duluth photographer has her in the tail of the parade at five past. Four months in town, no tie to Vance that I can find. If you're asking who I'd look at last, it's her."
+
+"Everybody's last," I said.
+
+"That's how a list works."
+
+---
+
 "The producer," he said.
 
 "Dale."
@@ -2252,11 +2272,11 @@ I'd been thinking about the cruet since Saturday, hoping I wouldn't ask, and I a
 
 "You're not only wondering." But he said it without any heat, and I think by then he was too tired to keep a closed door closed. He turned the key a quarter turn to keep the heater up and said, to the dashboard:
 
-"It was only in the cruet. Your little glass one. Nothing in the squeeze bottles, nothing on the line, nothing in the vinaigrette the Mayor had, nothing in the walk-in. Wren measured every open bottle on that station the first day, and the lab's been through the whole kitchen since. One bottle. Table Four's."
+"The medical examiner's office rang me at eight," he said. "She says it hit a weak heart. He had a condition. He took something for it. With a heart like that it went a lot faster than it ought to have. Otherwise he'd have had more time. Maybe he'd have gotten up from the table." He shrugged one shoulder against the seat. "And it was only in the cruet. Your little glass one. Nothing in the squeeze bottles, nothing on the line, nothing in the vinaigrette the Mayor had, nothing in the walk-in. Wren measured every open bottle on that station the first day, and the lab's been through the whole kitchen since. One bottle. Table Four's."
 
 I held very still.
 
-"And the medical examiner's office rang me at eight," he went on. He'd slowed down, as if he were reading it off the inside of the windshield. "She says it hit a weak heart. He had a condition. He took something for it. With a heart like that it went a lot faster than it ought to have. Otherwise he'd have had more time. Maybe he'd have gotten up from the table." He shrugged one shoulder against the seat. "So whoever did it knew which bottle was his."
+He'd slowed down, as if he were reading it off the inside of the windshield. "So whoever did it knew which bottle was his."
 
 He stopped.
 
@@ -2402,7 +2422,7 @@ This was the part I'd been dreading since I'd asked Babs about monkshood, and I 
 
 She didn't answer right away. She was looking at the dumpster.
 
-"It was mine," she said. "I cut it at six Saturday morning. It was for Nonna's table." Her mouth did something I looked away from. "It was the first festival without her. She sat at Four every year when the family ate lunch, did you know that? Facing the window, so she could see the street. I didn't want it to be a thing. I didn't want anybody watching me carry flowers to a dead woman's table. So I waited until the parade."
+"It was mine," she said. "I cut it at six Saturday morning. It was for Nonna's table." Her mouth did something I looked away from. "It was the first festival without her. She took Four for ten minutes every festival Saturday, after the rush, by herself, did you know that? Facing the window, so she could see the street. I didn't want it to be a thing. I didn't want anybody watching me carry flowers to a dead woman's table. So I waited until the parade."
 
 "You came in during the parade."
 
@@ -2410,13 +2430,11 @@ She didn't answer right away. She was looking at the dumpster.
 
 "You came in?" Marco said. "During?"
 
-"I put it on Four and I went out again. Two minutes." She wasn't talking to him. "I came through the kitchen and past that marble thing by the doors and into the dining room and back, and there wasn't a soul. Not one. The restroom door was standing wide open down the hall with the light on and nobody in it, and I thought, I could walk off with the silver." She looked at me. "I didn't."
+"I put it on Four and I went out again. Two minutes." She wasn't talking to him. "I came through the kitchen and past that marble thing by the doors and into the dining room and back, and there wasn't a soul. Not one. I looked down the hall and the restroom door was standing wide open with the light on and nobody at the sink, and I thought, I could walk off with the silver." She looked at me. "I didn't."
 
 I didn't doubt it. I did remember that the vase had been on the table when Vance sat down, and that I'd looked right at it and decided where it came from without asking a soul.
 
-"That would be Chloe Park," I said. "She went in when the parade started. I saw her afterward, in the tail of it, with her phone out."
-
-"Well, she wasn't in there at a quarter to twelve," said Annika, who was looking at the dumpster. "I looked right down the hall when I went by. The whole room, and nobody in it."
+Ms. Park, by Leo's account, had spent most of the parade in that restroom with her stomach, and you can't see into a stall from the hall. I let it go.
 
 "Your father's smokehouse," Babs said, from the two-top, in a voice thick with sympathy. She had half turned in her chair, and her glasses were on their chain. "Annika, honey, I was so sorry about that. When it closed, last winter. I've been meaning to say." She looked at me over the glasses. "After that man wrote it up. The herring. The summer people read it in March and stayed home, and by January her father had the sign down."
 
@@ -2538,11 +2556,11 @@ He seemed to look for the rest of it and not find it, or find it and decide agai
 
 I locked it. I turned off the lights one at a time, the line first and then the prep lights and the pass, until there was only the glow from the walk-in and the lamp over the host stand. I took the green notebook out of the drawer. I'd left it open to the page with the Bands list on it, blue and gold, with the question mark I'd put next to *Mayor* that morning. Under it I wrote *Mayor's bed*, and underlined it once. Under that I wrote *Annika, the smokehouse*, because it was true and I'd have been a coward to leave it off, and I felt like a heel writing it. I stood there with the pen over the paper, listening to the tap drip into the prep sink.
 
-Above it, smaller, I wrote *Chloe, restroom, 11:45, empty.* She had gone in when the parade started and come out in the tail of it, and for a long stretch in between I had an empty building and a light somebody left on. I liked her. I kept thinking of her hand around Marco's on the cup. I wrote a question mark after her name anyway, and turned off the lamp, and walked back to the Kowalskis' in the rain.
+Above it, smaller, I wrote *Chloe, restroom, 11:45.* Leo had said she'd been sick in there, and Annika had seen an open door and a light, and a stall doesn't show from the hall. I liked her. I kept thinking of her hand around Marco's on the cup, and I'd have been a boor to put a question mark after a woman's stomach. I put one anyway, very small, and turned off the lamp, and walked back to the Kowalskis' in the rain.
 
 # Chapter Fourteen: Photo Op
 
-Leo called while Roz was turning bacon, so I took it standing at the back door of the Kowalskis' kitchen with one finger in my other ear. It was ten to seven. Somebody down the block was already running a leaf blower, with nothing on the ground to blow.
+Leo called while Roz was turning bacon, so I took it standing at the back door of the Kowalskis' kitchen with one finger in my other ear. It was ten to seven on Wednesday morning. Somebody down the block was already running a leaf blower, with nothing on the ground to blow.
 
 "You up?"
 
@@ -2606,9 +2624,9 @@ Chloe was running it. She moved the shovels two feet to the left when the camera
 
 I took the folder to a folding chair against the ice house wall, where the building cut the wind, and read it.
 
-It was a good kit. I wrote reviews for six years, and I've sat through some press packets that would have you believing the chef had personally invented fire; this one was lean. There was a fact sheet with the grant's name at the top and a paragraph about the harbor's history that mentioned the 1913 plat, which meant somebody had asked Roz or the Historical Society or both. Then the Phase One budget, boardwalk and fuel dock and pavilion, a table of three lines and a total of $2.4 million. There was a red circle on the fourth of Vance's draw sheets that wouldn't stop floating up in front of my eyes. I could get nothing from the table. It added. The Mayor's biography took a page, with the pearls and a photograph of her cutting a ribbon in 2019. The last sheet was labeled *Who We Are* and listed six people in a column, each with a line or two under the name: the Mayor; the city clerk, Joyce Lund, twenty-two years with the city; Dennis Aho, Public Works Director, formerly with the county highway department; Chloe Park, Communications and Grants Coordinator, formerly of Birchbark Communications, Minneapolis; the harbor master; and the council president, Lyle Brandvold, who had owned the hardware store for thirty years and been photographed in front of it.
+It was a good kit. I wrote reviews for six years, and I've sat through some press packets that would have you believing the chef had personally invented fire; this one was lean. There was a fact sheet with the grant's name at the top and a paragraph about the harbor's history that mentioned the 1913 plat, which meant somebody had asked Roz or the Historical Society or both. Then the Phase One budget, boardwalk and fuel dock and pavilion, a table of three lines and a total of $2.4 million. There was a red circle on the fourth of Vance's draw sheets that wouldn't stop floating up in front of my eyes. I could get nothing from the table. It added. The Mayor's biography took a page, with the pearls and a photograph of her cutting a ribbon in 2019. The last sheet was labeled *Who We Are* and listed six people in a column, each with a line or two under the name: the Mayor; the city clerk, Joyce Lund, twenty-two years with the city; Dennis Aho, Public Works Director, formerly with the county highway department; Chloe Park, Communications and Grants Coordinator, formerly of Birchbark Communications and later founder of Park Dahl Hospitality, both of Minneapolis; the harbor master; and the council president, Lyle Brandvold, who had owned the hardware store for thirty years and been photographed in front of it.
 
-Birchbark. I knew it from the release in Vance's envelope, the one stapled to the old steakhouse review. Every PR kid in the Cities did a year at Birchbark, and I told myself that twice. Then I took the pen out of my pocket and wrote the word on the back of the folder, small, where the next person to pick it up wouldn't see it. I went back to the budget and read it a third time.
+Birchbark. I knew it from the release in Vance's envelope, the one stapled to the old steakhouse review. I got out my phone and found the second picture of it, the one with the lamp tilted, but the sun on the screen ate the gray line along the bottom and I couldn't read it. Every PR kid in the Cities did a year at Birchbark, and I told myself that twice. Then I took the pen out of my pocket and wrote the word on the back of the folder, small, where the next person to pick it up wouldn't see it. I went back to the budget and read it a third time.
 
 Babs had come in the orange windbreaker with a Sawtooth Cove Historical Society lanyard around her neck and a plate of what looked like Marge's date bars, and had pinned the woman in the rain shell to the side of the ice house, one hand on her sleeve. I could hear every word from the chair. She'd started on the 1913 plat and made a left turn at the fudge tent that floated into the marina in 1989, three or four days of rain, a thing the reporter could not possibly have wanted to know and was writing down anyway. "And that was the Saturday we had lunch at Nonna's, Roz was in Milwaukee, so it was me and the Peterssons, and the soup was Gina's minestrone and it was the first day you could see the lake, and then the awnings came down off the hardware store. I was there for lunch Saturday too, you know, the day he died, and that man Vance went straight to Gina's binder when he came in, like a man coming home, and then it was the awnings again, the whole row of them." The reporter wrote and nodded. Chloe was standing at Babs's elbow with her clipboard, holding a business card out to the reporter, who took it without looking up. Then Chloe's phone buzzed. She looked at it and went around the corner of the ice house to take it. My chair was a few feet along that same wall. She stood with her back to me, facing the lake, so she never saw me, and the wind off the water carried her voice down the wall to me. I heard her side and nothing else. "I said the fifteenth. You'll have it today." After a minute she came back with the clipboard under her arm, brisk and pleasant, and asked the reporter if she needed anything else. Babs was off again about the awnings. I wrote *the fifteenth* under *Birchbark* on the folder. I had no idea what was due on the fifteenth, or who she'd told it to. I put the pen away and listened to the awnings.
 
@@ -2710,9 +2728,9 @@ Theo was at the dish pit with the sprayer going. Marco was at the far end of the
 
 I taped the paper to the tile beside the pass and began at the left with the part I could vouch for. *11:00, T4 dressing whisked, cruet filled to the shoulder.* Enough for four plates. The shoulder of that glass is four plates, because Gina's card says so, and I trust Gina over my own eye. Next to that, in smaller letters, *11:40 parade, everybody out front.* Then *11:45?* with a line to *Annika, back door, bell, two minutes*. The lab had cleared her vase that morning. It hadn't said a word about the cruet, and I left her on the paper.
 
-*Restroom door open, nobody in it, per A.* I wrote that one down and left it. *12:05, staff back in the front.* *12:27, Vance.* I put his name on the paper and my hand stopped on the *e* for a second. Then *12:30, Mayor joins, table four.* *12:35, Mayor down the hall, Babs watching, four min.* *12:40 I dress the plate.* In the gap above that last line, because it fit there, I wrote the arithmetic out for what it was worth: cruet full at eleven, four plates' worth; I put two tablespoons on his plate, three at the outside, I know my own hand; so it should have been something like three quarters full when Wren got to it. A little under half. Either I poured heavier than I remembered or someone had made room for something. I wrote *where did it go?* under that. Next to it I wrote *lemon in A.'s bucket. Marco says not his.* I'd have liked it to be Marco, because Marco I could forgive by lunch. But he'd said it to the floor in the rain, and Marco doesn't lie to floors. I left both lines open and went on to the columns.
+*Restroom door open, light on, nobody at the sink, per A.* I wrote that one down and left it. *12:05, staff back in the front.* *12:27, Vance.* I put his name on the paper and my hand stopped on the *e* for a second. Then *12:30, Mayor joins, table four.* *12:35, Mayor down the hall, Babs watching, four min.* *12:40 I dress the plate.* In the gap above that last line I wrote the arithmetic out again, because I couldn't stop doing it: four plates' worth at eleven, two tablespoons on his, so three quarters full at one. A little under half. Somebody had made room. I'd put that on a receipt at Babs's on Sunday and carried it around since like a stone in a shoe. Next to it I wrote *lemon in A.'s bucket. Marco says not his.* I'd have liked it to be Marco, because Marco I could forgive by lunch. But he'd said it to the floor in the rain, and Marco doesn't lie to floors. I left both lines open and went on to the columns.
 
-Two of them, headed with a line down the middle. On the left, *PARADE, 11:40 to 12:05, kitchen empty.* On the right, *LUNCH, 12:30 to 12:40.* The right side only needed one name, and I wrote *Mayor* at the top of it and then under it, in the order I thought of them, *four minutes; envelope; the bed, 11 plants, 3 gaps; knew about the pill.* The left side was messier, because the alley door had been unlocked since I'd opened it that morning and wasn't a door anyone had ever thought about. *Annika, two minutes.* *Anybody who came through the alley.* *Chloe, restroom, empty at 11:45, in the tail at 12:05.* I looked at the left column for a while. It didn't get any longer.
+Two of them, headed with a line down the middle. On the left, *PARADE, 11:40 to 12:05, kitchen empty.* On the right, *LUNCH, 12:30 to 12:40.* The right side only needed one name, and I wrote *Mayor* at the top of it and then under it, in the order I thought of them, *four minutes; envelope; the bed, 11 plants, 3 gaps; knew about the pill.* The left side was messier, because the alley door had been unlocked since I'd opened it that morning and wasn't a door anyone had ever thought about. *Annika, two minutes.* *Anybody who came through the alley.* *Chloe, restroom (stomach), in the tail at 12:05.* I looked at the left column for a while. It didn't get any longer.
 
 "You're making a face," Theo said, without turning from the sink.
 
@@ -2728,6 +2746,20 @@ Two of them, headed with a line down the middle. On the left, *PARADE, 11:40 to 
 
 I wrote *12:05, oil already gone?* small, at the edge of the paper.
 
+"Tuesday morning I asked if you'd touched it," I said.
+
+"I hadn't."
+
+"You didn't say it was gone."
+
+"You didn't ask if it was there." He still hadn't turned around. "Marco's split batch went in the compost pail by the dumpster, by the way. I carried it out myself, before Annika came. You were going to ask."
+
+I had been going to ask. "So it wasn't in her bucket."
+
+"Not unless somebody carried it over. Her bucket was under the side station. I didn't touch it till five past twelve."
+
+That put the lemon and capers in the lupine from somewhere else, and the only other place in my kitchen that morning with lemon and capers in it was a little glass cruet. I wrote *cruet poured out in the parade?* under the oil and underlined it.
+
 "Hank Olson was in the alley," Theo said.
 
 I turned around. He still hadn't.
@@ -2740,7 +2772,7 @@ Marco had stopped on the chickens. He was holding a thigh in one hand and the kn
 
 "Marco."
 
-"She wasn't two minutes." He said it to the chicken. "I was watching her door. I'm always watching her door, you know that. She went around the corner by the fish house when the Mayor's car went by, and she didn't come back till the Sons of Norway." He put the thigh down. "I didn't say it Tuesday. She said two minutes, and she was looking at you, and I wasn't going to be the one."
+"She wasn't two minutes." He said it to the chicken. "I was watching her door. I'm always watching her door, you know that. She went around the corner by the fish house when the Mayor's car went by, and she didn't come back till the walleye float." He put the thigh down. "I didn't say it Tuesday. She said two minutes, and she was looking at you, and I wasn't going to be the one."
 
 "That's twelve minutes."
 
@@ -2838,9 +2870,15 @@ I held out the top pan. "It's rigatoni. It's good cold."
 
 He sat in the squad car a while with his hands on the wheel before he started it.
 
-I opened Sterling's envelope on the step in the light from the street. One sheet, five sentences, and under the fifth the number, a third more than before, as promised. At the bottom: *This offer expires Friday at noon.* The third one had run out that day, the fifteenth, and I'd let it go by without a thought.
+I opened Sterling's envelope on the step, in the light from the street. One sheet, five sentences, and under the fifth the number, a third more than before, as promised. *This offer expires Friday at noon.* I read the number twice. Then I went in, past the plate Babs had left on the counter under foil with a note that said only *EAT*, and took the plate and the envelope down the hall to the spare room.
 
-I put it in the cardigan pocket, the right one, the one without the hole, and went in. A plate sat on the counter under foil with a note in Babs's hand that said only *EAT*. I took it down the hall to the spare room, where the lighthouse hung over the pullout with its square of blue paper for the sky, and peeled back the foil.
+The loan papers were in my duffel, where they'd been since Saturday, because I'd packed them with my socks without thinking about it. I'd found them in Nonna's desk the week after the funeral: a second mortgage from 2016, a line of credit against the walk-in, and the loan on the deck oven that she'd refinanced twice and never mentioned to anyone. I spread them on the quilt next to Sterling's number and added the columns the way I used to read a restaurant's. It took four minutes. The number was bigger. It paid every line of it and left a figure with a comma in it, in a bank, and nobody ever again asking me whether the carpaccio was to die for.
+
+I pulled up the booking page, which I hadn't opened since Sunday. The week after the festival: none. The week after that, one party of two on a Thursday, under a name I was fairly sure belonged to a reporter. Marco was making a third of what he'd made in June. Theo's mother had ironed a coat for a job that might not be there in September. And not one person in Sawtooth Cove had said a word to me about any of it. They'd brought food. That seemed worse.
+
+So I opened a message to the address at the bottom of Sterling's letter and typed *Mr. Sterling*, and then *I've considered your offer*, and then *and I'd like to discuss terms.* It was a clean sentence. I'd have given it a B-plus in a review. I looked at it for a while, the cursor going on and off after *terms*, and I could feel how easy it would be, a thumb and half a second, and how by Friday noon I'd be a man with a walk-in that worked and no reason to ever sleep on a pullout again.
+
+I didn't send it. I didn't delete it either. I put the phone face down on the quilt, and sat under the lighthouse with its square of blue paper for the sky, and peeled back the foil, and ate the plate cold.
 
 # Chapter Sixteen: Boiled Over
 
@@ -2874,7 +2912,7 @@ Wren's cruiser was nosed into the mouth of the alley with its lights off, and sh
 
 I stayed on the gravel. The door was open inward about two feet. The wood around the dead bolt had split out of the frame in a long pale splinter, and the bolt itself was still thrown, a brass tongue sticking out of the door's edge into nothing. Whoever it was hadn't gotten the lock. They'd gotten the wall it was screwed into.
 
-"Flat bar," Wren said, "and no patience. See how it's chewed here, and here? Somebody who knew what they were doing would have gone at the hinge side." She took a photograph of it. Then another, with a ruler from her pocket held up against the wood. "I'd say they were in and out fast. The mud on the sill's still wet, and there's one clean print, but it's a boot, and it's everyone's boot."
+"Flat bar," Wren said, "and no patience. See how it bit in here, thin and clean, and here? Somebody who knew what they were doing would have gone at the hinge side." She took a photograph of it. Then another, with a ruler from her pocket held up against the wood. "I'd say they were in and out fast. The mud on the sill's still wet, and there's one clean print, but it's a boot, and it's everyone's boot."
 
 "Can I go in now?"
 
@@ -3066,7 +3104,7 @@ I went into the kitchen and took the green notebook out of my right cardigan poc
 
 I opened it on the prep table, where Wren had finished, and flattened the ribbon. Babs and Roz came in behind me and stood on either side, and Gunnar's compressor ran on through the wall.
 
-It was my own handwriting, which I never trust, going back to last fall. Page after page of Gina's cards in blue ballpoint, the crossings-out preserved. I turned past the focaccia and the carpaccio and the tiramisu, and past a page of nothing but the word *pecorino* with three question marks, to the last section, the one I called the sleeve. Six of them, copied Monday night, the coffee ring given its little circle in the margin.
+It was my own handwriting, which I never trust, going back to last fall. Page after page of Gina's cards in blue ballpoint, and the strike-throughs on other people's slips kept just as I'd found them. I turned past the focaccia and the carpaccio and the tiramisu, and past a page of nothing but the word *pecorino* with three question marks, to the last section, the one I called the sleeve. Six of them, copied Monday night, the coffee ring given its little circle in the margin.
 
 The raffle ticket for the anchovies, 1991. The pie crust. The lemon zest note. The pizzelle slip, with its question mark. A cannoli card in a small square script, all corners, signed *J.* with a period. The grocery list: *eggs, pecorino, the good lard, stamps.*
 
@@ -3324,7 +3362,7 @@ I ate a square of Babs's coffee cake standing up at the sink. I had been told to
 
 The reply took less than a minute. I could hear the little sound it made against the steel, because the phone was lying face up next to the notebook.
 
-*Storm call. 61 closed at Temperance, rollover and a washout. Wren with me. Tonight, late. Stay put.*
+*Highway call. 61 closed at Temperance, rollover and a washout from Tuesday's rain. Wren with me. Tonight, late. Stay put.*
 
 I read it the way I read everything Leo sends me, looking for what he'd left out. There wasn't anything. It was a man standing in a ditch with a radio. I thought about typing *Is anyone hurt* and about typing the whole business out, steps and fourteen and all, and then I did what I'd have wanted him to do if it were my day. I wrote *Okay*, and put the phone in my pocket, and did not argue.
 
@@ -3428,7 +3466,7 @@ She'd gone in when the Mayor's car went by, at twenty to twelve. I'd seen her co
 
 That was one. I wrote it small along the edge of the paper. The bucket was two. Theo had given it to me a few minutes ago, and I wrote that under the first, small too: the cruet poured out in the parade. Then I took out my phone.
 
-Birchbark was three. I'd written it on the back of a folder on Wednesday and not let myself look at it, because every PR kid in the Cities did a year there and the release was Dana Voss's account. I found the picture I'd taken of that release at the Inn on Sunday night, flat on the blotter under the desk lamp, and spread two fingers on the bottom of it. Dana Voss, Senior Account Director, and a phone number. Under that, in print so small I hadn't bothered with it, was one more line. *Follow-up: D. Voss, M. Reyes, C. Park.* The old steakhouse pan, the one Vance had kept in his envelope for fifteen years, had Chloe's name on it. Restaurants have publicists so someone will know which writers to feed and which to be careful of. Nobody had to tell a person like that about a pill case.
+Birchbark was three. I'd written it on the back of a folder on Wednesday and not let myself look at it, because every PR kid in the Cities did a year there and the release was Dana Voss's account. I found the second picture I'd taken of that release at the Inn on Sunday night, the one with the lamp tilted, and turned the brightness down in the dim of the kitchen and spread two fingers on the bottom of it. Dana Voss, Senior Account Director, and a phone number. Under that was the gray line the copier had eaten, and a letter at a time it came up out of the noise. *Follow-up: D. Voss, M. Reyes, C. Park.* The old steakhouse pan, the one Vance had kept in his envelope for fifteen years, had Chloe's name on it. Restaurants have publicists so someone will know which writers to feed and which to be careful of. Nobody had to tell a person like that about a pill case.
 
 "Dani?" said Theo, from the walleye. "You went quiet."
 
@@ -3520,7 +3558,7 @@ I called Leo again. It went to the recording again.
 
 I thought about the tower door, which was locked, and the committee about the key, and about how long it would take me to talk my way in, if I could. I didn't know. I thought about Chloe on the other side of town folding black sweaters into a suitcase, with a car idling at five-fifteen and the binder somewhere in it, with a card she couldn't read. Or could. It was only my own say-so that she couldn't, and I'd said it to Babs and Roz that morning with more confidence than I'd had in months, because I'd wanted to be somebody who understood the stair.
 
-If I waited, Leo would come back late, which meant after midnight, which meant the morning. In the morning a woman with a full tank of gas and a five-fifteen start would be gone to the Cities, where she could find a lawyer by lunch. And if I was wrong about the card, whatever Vance had left on those stairs, a drive or a few folded pages, would be in the car with her.
+If I waited, Leo would come back late, which meant after midnight, which meant the morning. In the morning a woman with a full tank of gas and a five-fifteen start would be gone to the Cities, where she could find a lawyer by lunch. And if I was wrong about the card, whatever Vance had left on those stairs, a drive or a few folded pages, would be in the car with her. Roz had told me once, on a long walk, that the point road went under at the gate whenever the wind went south with the lake up, and the forecast had said south, thirty-five to forty. Tonight anyone could still get out to that tower. By the weekend nobody could.
 
 It wasn't brave. I'd have liked it to be braver. I got Roz's Coast Guard sweater off the hook by the door, the heavy one that came down past my hands, and Babs's yellow slicker that said KOWALSKI in marker on the collar and fit me nowhere. I found a pen in the drawer with the rubber bands, and a sheet off the pad by the phone.
 
@@ -3530,7 +3568,7 @@ I put it on the kitchen table under the sugar bowl where Babs would see it, and 
 
 At the restaurant I let myself in through the front, because I wasn't ready to look at the back door. The clock over the pass said twenty to nine. The big flashlight lived on the shelf above it, the six-battery one Nonna used for the breaker box, and it worked on the second try. I checked the notebook, which I'd moved from the cardigan to inside the sweater: the green ribbon, Gina's cannoli and the one that wasn't, Roz's drawing folded in against Julian's page with the little fourteen and the ring around it.
 
-Then I went out and pulled the door to behind me. I walked to the end of Harbor Street, where the pavement stopped and the gravel started and the point ran out into the water with the white tower at the end of it, dark. The first big drops hit the lens of the flashlight and ran down it. I went on.
+Then I went out and pulled the door to behind me. A small gray Honda was parked across from the bank with its lights off, and I took it for the Inn's overflow. I walked to the end of Harbor Street, where the pavement stopped and the gravel started and the point ran out into the water with the white tower at the end of it, dark. The first big drops hit the lens of the flashlight and ran down it. I went on.
 
 # Chapter Twenty: Out of the Frying Pan
 
@@ -3596,9 +3634,9 @@ Then it started again, faster. It came around the last turn of the stair and fou
 
 She stopped six steps below me and put the light on my chest instead of my face. Her raincoat was black and the hood was down. She was wet to the knees and the ponytail dripped onto the leather tote, and she was working for air after the last stretch of the point road and a spiral stair in flat shoes, which she'd just done.
 
-"I'd like what you found, please," she said.
+"I'd like what you found, please. Daniele."
 
-She held one hand out, the way you'd hold it out for a signed page, and waited for the pen to turn up.
+She had it exactly right, all four syllables, for the first time since I'd known her. I would have preferred Danielle. She held one hand out, the way you'd hold it out for a signed page, and waited for the pen to turn up.
 
 "Found where?"
 
@@ -3616,7 +3654,7 @@ I took one step up. She took one step up. The treads rang, hers a little flatter
 
 "It's for the door. In case the door was locked." She seemed to consider saying more, and then to find it not worth the trouble. "I'm very tired of being the person who explains this."
 
-I didn't ask what *this* was. She wanted to be correct more than she wanted to leave, so I would ask in order and let her answer. I backed up another step, and another, with my hand sliding on the rail and my eyes on the light. It's harder than it sounds on a spiral. The post comes at you from behind and the treads narrow on the inside, and twice my heel went out over the open gap and found the next iron by luck. She never closed the distance. Six steps, always six, and her face above the glow of the phone looked patient. Past the landing with the round window the stair got steeper, and the tower had begun to hum in a note I could feel in the rail, the wind finding some seam up top.
+I didn't ask what *this* was. I backed up another step, and another, with my hand sliding on the rail and my eyes on the light. It's harder than it sounds on a spiral. The post comes at you from behind and the treads narrow on the inside, and twice my heel went out over the open gap and found the next iron by luck. She never closed the distance. Six steps, always six, and her face above the glow of the phone looked patient. Past the landing with the round window the stair got steeper, and the tower had begun to hum in a note I could feel in the rail, the wind finding some seam up top.
 
 Fourteen more, I think. I had stopped counting aloud. Then the stairs ended in a square hole and a short iron ladder, which Roz had drawn as more stairs, and above that a door standing half open with the storm pushing at it.
 
@@ -3634,67 +3672,67 @@ Chloe came up through the hole and stood between me and the stairs. She propped 
 
 "I know. You'd have said so." She nodded, as if a figure had come out where she'd predicted. "That's the problem with you, Mr. Conti. You're not good at lying and you're always about to say something."
 
-The phone in the slicker had been recording since the bottom of the stairs, and somewhere on 61 Leo had my text. I didn't have anything else. I had questions, and she was a woman who liked to answer a question correctly, and every answer was another minute.
+The phone in the slicker had been recording since the bottom of the stairs, and somewhere on 61 Leo had my text. I had no pry bar and no plan. I had a case I'd built on a sheet of butcher paper, and I had watched this woman on the curb on Saturday correct the width of a banner for a sixteen-year-old. She was not a person who could hear a number said wrong and let it stand.
 
-"Why the Cove?" I said.
+"I'll tell you what I think," I said. "You can stop me where I've got it wrong."
 
-"Because nobody reads the paperwork." She said it at once, as if she'd been waiting four months for someone to ask. "A harbor grant, a mayor who ran on *vision*, and nobody up here auditing a line of it. *Chloe handles all the grant paperwork.* She said that to you in your own dining room. She meant it as a compliment. I did that paperwork from the Cities for ten months on contract, before she hired me."
+"I'm sure I will."
 
-"Four hundred and fifty thousand dollars of state money."
+"You did the Mayor's grant paperwork, from the Cities first and then up here. Nobody in the Cove reads it. Julian Vance read it. He circled the fourth draw sheet and wrote *doesn't add* and *four-fifty* in the margin. Four hundred and fifty thousand dollars of state money, a little off the administration line and a little off contingency, every month."
 
-"Four hundred and eighty." Her voice didn't rise. "Fourteen months of draw sheets, a little off the administration line and the contingency line each time, never the same amount twice. I'd been paying my sister's co-signed loan off a credit card for a year, on top of the debts from the restaurant PR agency I ran with a partner until it folded, and she doesn't know. The card company called nine times a day. Then the people who buy debts from card companies started calling, and they don't stop at nine. I told them the fifteenth." She looked at the window. "I couldn't go back to nothing a second time. It was going to be a cushion until the pavilion broke ground. I had a spreadsheet for how to put it back."
+"Four hundred and eighty." Her voice didn't rise. "He was thirty short. He never had the October sheet. Fourteen months, and never the same amount twice. I had a spreadsheet for how to put it back."
 
-"Then Vance," I said.
+So that was the number. I kept my hand away from my chest pocket.
 
-"He knew my name. Birchbark had put it at the bottom of releases on his desk for years, and then he saw it on the grant forms. On the Tuesday before the festival I got a letter at the Mayor's office. Typed. No return address." She gave the next part almost in recitation. "*Ms. Park. The draw sheets don't add. Say it out loud, or I will. J.*"
+"You owed money," I said. "I heard one side of a call by the ice house. *I said the fifteenth.*"
 
-It was Hank's letter, nearly word for word. I'd heard him recite his on Tuesday, sitting on his engine box.
+"The agency I ran with a partner folded, and my sister had co-signed the loan." She looked at the window. "She doesn't know I've been paying it off a credit card for a year. The card company called nine times a day. Then the people who buy debts from card companies started calling, and they don't stop at nine. I couldn't go back to nothing a second time. It was going to be a cushion until the pavilion broke ground."
 
-"He didn't ask for money."
+"And Vance knew your name."
+
+"From the bottom of Birchbark releases, for years. Then from the grant forms. On the Tuesday before the festival there was a letter at the Mayor's office. Typed, no return address." She gave the next part almost in recitation. "*Ms. Park. The draw sheets don't add. Say it out loud, or I will. J.*"
+
+It was Hank's letter nearly word for word. I'd heard him recite his on Tuesday, on the engine box.
+
+"He didn't ask for money," I said.
 
 "He didn't. I'd have known what to do with money. He wanted me to stand up in front of the Mayor and say it. He thought that was a kindness."
 
-"How did you know about his heart?"
+"And you'd heard Episode 211."
 
-"He told a hundred and eleven thousand people. Episode 211, last spring. Ten minutes on his cardiologist and his pills." She said it the way you'd cite a source. "And I did restaurant PR for six years. You learn what the critics take."
+"A hundred and eleven thousand people heard it, Mr. Conti. It isn't a secret." She said it like a woman citing a source. "Ten minutes on his cardiologist and his pills, last spring."
 
-"And the root?"
+"The root came out of the Mayor's side bed. Three plants, so it would look like deer."
 
-"The Mayor's side bed. Friday night, after the fish fry, with a trowel from her shed. I have a key to the house. I drop off folders at all hours, ask anyone. I raked it over in the morning before the brunch tent went up." She moved one shoulder. "I steeped it in a jam jar on my counter overnight."
+"Three." She almost smiled. "Friday night, after the fish fry, with a trowel from her shed. I have a key to the house; I drop off folders at all hours, ask anyone. I raked it over in the morning before the brunch tent went up and steeped the root in a jam jar on my counter overnight."
 
-"And the parade."
+"And Saturday. You stepped off the parade at my curb at twenty to twelve and asked for the restroom."
 
-This part she gave in order, faster, with the little corrections of a woman who has gone back over it more times than she'd like. "I'd seen the oil on Friday, on the fire-marshal walk. One bottle, top shelf, behind the anchovies, with a gold seal. I thought, that's for the critic. So I went in during the parade with my eyes on my phone, because I'd learned the room. I went into the restroom first, at twenty to twelve, put the light on and left the door open, and went on down the hall to dry storage. I dosed the truffle oil from the jar. I was capping the bottle when the bell went at the back door."
+"The ones by the tent were a disaster. That part was true." She said it the way you'd defend a footnote. "I put the light on and left the door open, so anyone who looked would think I'd stepped out. Then I went down the hall to dry storage. I'd learned the room on Friday, with a clipboard. A cook who keeps one little bottle with a gold seal up on the top shelf is saving it for someone, and the Mayor was bringing a critic to your best table. I dosed it from the jar. I never read his column, Mr. Conti. I did the bottom of the page, not the top."
 
-"Annika."
+"I wasn't going to use it."
 
-"With the vase. I pulled the chain and got behind the door, and I pulled my arm back too fast and caught it on that bracket. That's where the band went, part of it." She turned her left wrist over in the phone light. There was a scratch along the outside of it, pink and nearly healed. "And then she didn't leave. She went out to the dining room and came back and stood at your prep table writing something, and tore it up, and wrote it again. Then she went to the hooks by the walk-in. I stood behind that door and counted. Nine minutes."
+"I know that now." She touched the tote with two fingers. "I was capping it when the bell went at the back door."
+
+"Annika, with a vase."
+
+"I pulled the chain and got behind the door, and I caught my wrist on that bracket pulling my arm back. That's where the band went, part of it." She turned her left wrist over in the phone light. There was a scratch along the outside of it, pink and nearly healed. "And then she didn't leave. She went out to the dining room and came back and stood at your prep table writing something, and tore it up, and wrote it again, and went to the hooks by the walk-in. I stood behind that door and counted. Nine minutes."
 
 "She was leaving Marco a note."
 
 Chloe looked at me for a second as if it were the one thing that week she hadn't known. "Well," she said. "Good for her."
 
-I waited.
+"When the screen banged I came out, and your ticket was on the rail where I could read it from the middle of the floor. *T4: no truffle.* In marker." She said it as if admiring the lettering. "That's when I knew the oil was never going to reach him. So I took the cruet off the marble, poured half of it into the bucket under the side station, the lupine one, and filled it back from my jar as far as I dared. I put it back where it had been. The bottle went in here." She touched the tote again. "It was poisoned, and nobody was ever going to pour it for him, and I wasn't going to leave it on your shelf for somebody to put on a plate of pasta in August."
 
-"When the screen banged I went back to the restroom and ran water on my wrist. Then I walked back up the hall, and the ticket was on the rail, where I could read it from the middle of the floor. *T4, no truffle.* That's when I knew the oil was never going to reach him. So I took the cruet off the marble, poured half of it off into the bucket under the side station, the lupine one, and filled it back from my jar as far as I dared. I put it back exactly where it had been." She touched the tote with two fingers. "The bottle went in here. It was poisoned, and nobody was ever going to pour it for him, and I wasn't going to leave it on your shelf for somebody to put on a plate of pasta in August."
+"Then out the back and up the alley to the corner of Second," I said.
 
-"Then the alley."
-
-"Out the back and up the alley to the corner of Second. There was a man at the harbor end, a big one. I didn't look back. I took the rest of the band off at the corner and put it in the tote, and I was in the tail of the parade with my phone out before anyone had turned around."
-
-So that was the quarter of a cruet I'd written on the butcher paper. It had gone into Annika's lupine.
-
-"I made sure it was only his plate," she said. "Only the cruet. I thought about the others, the whole room. I'm not a person who wants to hurt people."
+"There was a big man at the harbor end. I didn't look back. I took the rest of the band off at the corner and put it in the tote, and I was in the tail of the parade with my phone out before anyone turned around." She looked at the floor. "I made sure it was only his plate. Only the cruet. I thought about the others, the whole room. I'm not a person who wants to hurt people."
 
 "You just did."
 
 "I know." She said it quickly and turned the wrist back over. "I know how that sounds."
 
-"I liked your window table," she said, to the floor. "I want you to know that, whatever else."
-
-The pedestal was cold against my spine, and the sweater was wet through, and I'd been shaking for some time without noticing. I asked the next thing. It wasn't brave. It was only what came after, and it was another minute.
-
-"What about afterward, in the restaurant? When Marco's knees went."
+The pedestal was cold against my spine, and the sweater was wet through, and I'd been shaking for some time without noticing. "And Marco," I said. "When his knees went."
 
 "Marco." And this was the odd part. Her face went somewhere I hadn't seen it go. "His hands wouldn't close on that plastic cup. I held them around it. *Small sips.*" She stopped. "I meant that. That's the part nobody is going to believe."
 
@@ -3702,27 +3740,33 @@ I didn't say anything. I thought of Marco on the stool with his knees gone and h
 
 "And Wednesday night," I said. "My back door."
 
-"Mrs. Kowalski at the ice house, telling a reporter he went straight to the binder like a man coming home." She almost smiled. "I sat in my car across from your restaurant until two. Then I used the bar. I read every card in that sleeve with a flashlight in the car and couldn't make anything of them. So tonight I watched your front door, because you could." She looked at the slicker. "You came out of it with a flashlight and went to the end of the pavement."
+"Mrs. Kowalski at the ice house, telling a reporter he went straight to the binder like a man coming home." She almost smiled. "I sat in my car across from your restaurant until two. Then I used the bar. I read every card in that sleeve with a flashlight and couldn't make anything of them. So tonight I watched your front door, because you could. You came out of it with a flashlight and went to the end of the pavement."
 
 "That's all of it," she said. She sounded, for the first time, simply worn out. "I could say it again, with the dates."
 
-"I don't think that's necessary," I said, though I'd have let her. I'd have let her read me the draw sheets line by line.
+"I don't think that's necessary."
 
 "No. But I'd get them right."
 
-Thunder came in off the lake, and the glass buzzed in every frame until my back teeth did. When it stopped I could hear the gallery door still going, and under it, from a long way off and below us, a sound that wasn't the wind.
+Thunder came in off the lake, and the glass buzzed in every frame until my back teeth did. When it stopped I put a hand flat over the chest pocket of the slicker.
 
----
+"It's been running since the bottom of the stairs," I said. "Including the number."
 
-It was an engine first, and then a light. A white sweep came across the glass on the landward side, lit every pane in turn and the top of the dead lamp and Chloe's coat, and went away, and a narrower beam took its place somewhere at the foot of the tower, bobbing, coming in. A voice shouted her name from below. I had last heard it at seven that morning, in the alley, telling me to eat something, and I knew it by the gravel at the bottom of the vowels.
+She looked at the pocket. I watched her go through it, the way she must have gone through the draw sheets, line by line. Then she crossed the floor in three steps, crouched, unzipped the pocket, and took the phone out with the red timer still going. I let her. I had my back against a brass pedestal and my arms full of notebook, and she was between me and the stairs.
+
+She carried it to the gallery door. The door was banging the rail, and she stood in the gap with the rain coming in and held the phone out over the iron at the end of her arm. The wind took her hood off. Past her there was nothing at all, a hundred feet of dark and the lake coming up white on the rocks.
+
+"There's no signal up here," she said, to the rain. "It's the only copy."
+
+"Yes."
+
+"I'm trying to decide whether I'm the sort of person who would do it." She said it the way she'd corrected the figure, interested in getting it right. "I would like to be correct about that too."
+
+I didn't say anything. I sat on a cold iron floor and kept still, which was all I had. Then a white sweep came across the glass on the landward side, lit every pane in turn and the top of the dead lamp, and went away, and a narrower beam took its place at the foot of the tower, bobbing, coming in. A voice shouted her name from below. I had last heard it at seven that morning, in the alley, telling me to eat something, and I knew it by the gravel at the bottom of the vowels.
 
 "Chloe Park!" A little hoarse. "Chloe! It's Moretti."
 
-She didn't move. "Chloe," I said. "My phone's been recording since the bottom of the stairs." I put a hand over the chest pocket so she'd know which one.
-
-She looked at the pocket, then at the stairs, then at the tote against her ankle and the bar inside it, and I watched her do the arithmetic with the same face she must have worn for the draw sheets. Leo coming, the drive gone, and her own voice in my pocket. It took her maybe four seconds.
-
-She crouched, took the bar out of the bag, and laid it on the iron floor. It rang once. She put her phone down next to it with the light still on. Then she straightened her raincoat and said, to nobody I could see, "I would like to sit down."
+She brought the phone in out of the rain and looked at the timer, and at the stairs, and at the tote against the pedestal with the bar inside it, and it took her maybe four seconds. She crouched, took the bar out of the bag, and laid it on the iron floor. It rang once. She put the phone down next to it with the light still on. Then she straightened her raincoat and said, to nobody I could see, "I would like to sit down."
 
 She sat on the top rung of the ladder hole with her hands on her knees.
 
@@ -3735,6 +3779,8 @@ Leo came up through the square in the floor with the flashlight in his left hand
 "That's fine."
 
 Wren stepped in with the cuffs. She did it gently, hands in front, and she held the scratched wrist a little longer than she needed to, looking at it. "Uff da," she said, low.
+
+Wren looked into the tote before she picked it up. Under where the bar had been lay a freezer bag, and in the bag a small dark bottle with a gold seal still on it. She held it to the light and said nothing at all.
 
 Chloe looked at me then, very tired. "You were supposed to be asleep at the Kowalskis'," she said.
 
@@ -3758,7 +3804,7 @@ Outside, the wind knocked me sideways before I'd cleared the door, and the rain 
 
 "Black sweaters," Wren said. "All of them, I think."
 
-She gave me the binder to hold, and we walked back up to the cruisers. I got the notebook out from under my sweater with fingers that didn't work well and gave Leo what I had: the brown pill bottle with its cotton, and the small black drive with the metal tongue, which I tipped out into his palm, and my phone, which was still recording. Leo looked at the red timer, then at me, and stopped it with his thumb. He played some of it back there in the rain with the phone against his ear, a minute, maybe less. I watched his face while he heard her say *nine minutes*, and *the Mayor's side bed*, and the number. Then he put the phone in his jacket. I gave him the page where I'd copied Julian's card, which I tore out along the stitching. He held the drive in two fingers in the cruiser's light for a while, and then it went in an evidence bag and the bag went inside his jacket. He took the bottle. He read the page, or enough of it, with rain running off his nose.
+She gave me the binder to hold, and we walked back up to the cruisers. I got the notebook out from under my sweater with fingers that didn't work well and gave Leo what I had: the brown pill bottle with its cotton, and the small black drive with the metal tongue, which I tipped out into his palm, and my phone, which was still recording. Leo looked at the red timer, then at me, and stopped it with his thumb. He played some of it back there in the rain with the phone against his ear, a minute, maybe less. I watched his face while he heard her say *nine minutes*, and *the Mayor's side bed*, and *four hundred and eighty.* Then he put the phone in his jacket. I gave him the page where I'd copied Julian's card, which I tore out along the stitching. He held the drive in two fingers in the cruiser's light for a while, and then it went in an evidence bag and the bag went inside his jacket. He took the bottle. He read the page, or enough of it, with rain running off his nose.
 
 "This is the one with the steps," he said.
 
@@ -3796,7 +3842,7 @@ The piece was by Kelsey Rautio, the reporter from the ice house, and it was most
 
 She looked at the butter knife. "I can stop on Sunday," she said, and that was as far as we got.
 
-I told them the rest while I ate. They'd had some of it already from Leo, who had called the house at two in the morning and said about four sentences. I told them about the lantern room, and the dead lamp at my back, and the tote with the flat bar in it. How she'd stood by the top of the ladder and gone through it in order, start to finish, and how she'd corrected me when I got the number wrong. Four hundred and eighty thousand, not four-fifty. She'd been particular about that. I'd gotten it wrong on purpose, I told them, so she would say it out loud. I told them about the headlights coming across the glass and Wren saying *uff da* to nobody and the back of the cruiser, and I made it shorter than it was. Leo had left for St. Paul before seven with the drive, in his own truck, the pill bottle in a paper bag on the seat beside him. Babs knew that part too. I didn't ask how.
+I told them the rest while I ate. They'd had some of it already from Leo, who had called the house at two in the morning and said about four sentences. I told them about the lantern room, and the dead lamp at my back, and the tote with the flat bar in it. How she'd gone through it in order, start to finish, correcting me where I was wrong. Four hundred and eighty thousand, not four-fifty. She'd been particular about that. I'd said four-fifty on purpose, straight off Vance's margin, because I'd watched her on the curb and knew she couldn't let a number stand. I told them about the headlights coming across the glass and Wren saying *uff da* to nobody and the back of the cruiser, and I made it shorter than it was. Leo had left for St. Paul before seven with the drive, in his own truck, the pill bottle in a paper bag on the seat beside him. Babs knew that part too. I didn't ask how.
 
 "You were gone five hours," Roz said.
 
@@ -3810,7 +3856,7 @@ The crossword was at her elbow, unsolved, *Ship's lean*, with LIST and LIFT both
 
 The fourth offer ran out at noon. I'd known all week that it would, and I had thought I might feel something about it, and what I mostly felt was that the walk-in was holding fifty-one degrees again and I had to find out why.
 
-The envelope had been in my right pocket since Wednesday night and had gotten a bend in one corner. At ten to twelve I put it in the host-stand drawer with the other three, on top of the pad of unused guest checks. I didn't answer it. I didn't write anything on it either.
+The envelope had been in my right pocket since Wednesday night and had gotten a bend in one corner. At ten to twelve I put it in the host-stand drawer with the other three, on top of the pad of unused guest checks. I didn't answer it. The draft on my phone, the one that began *I've considered your offer*, I deleted standing at the stand, and it took less thumb than I'd expected.
 
 At 12:04, by the clock over the pass, Sterling came in the front door with his jacket over his arm. He read the sign Marco had propped inside the glass at ten, OPEN in red marker with a lemon drawn next to it, which was Theo's doing, and then he came to the host stand.
 
@@ -3837,6 +3883,20 @@ He thanked me. It took him some time, and it was not graceful. He said he apprec
 The state had the drive. It held scans of the draw sheets and a spreadsheet of the grant, with every doctored line marked in his small square hand, administration and contingency, fourteen months of them, and the true figure written beside each. The total matched hers. All of it had come out of the money that was supposed to build the pavilion.
 
 He had the recording too. He'd copied it off my phone at the station before two and handed the phone back, and he said the county attorney would play every minute of it. Minnesota lets you record a conversation you're part of, he said, which I hadn't known. The rest he filled in around her voice. The state had found the jam jar in her rental on Fifth, rinsed, with a ring in the bottom, and the soil on the trowel in the Mayor's shed matched the gaps in the bed. Tuesday's rain was why the dirt still looked fresh on Wednesday. Her phone had nine calls a day from a card company, going back to March.
+
+"I asked for her phone on Tuesday," Leo said, "along with everybody's. Everybody, Dani, not just hers. It came in Thursday at four and sat on my desk while I stood in a ditch at Temperance with a rollover." He looked at the coffee. "I'd have read it Friday morning and been at the Inn by noon. You had it Thursday night."
+
+"A little before one on Saturday," I said, "Marco came through the doors and told me Vance's mouth was numb, and I said capers don't fizz and went back to the trout. I never walked out there."
+
+"No."
+
+"If I had..."
+
+"The ME says ten minutes either way, with that heart. I asked her on Tuesday, because I knew you'd ask me."
+
+"I wasn't going to."
+
+"You were going to ask it every day for a year." He closed the folder. "I'm telling you so you can stop."
 
 "And the Mayor?" I said.
 
@@ -3904,7 +3964,11 @@ Kirsten didn't say anything for a few seconds. The coffee machine ran down.
 
 "It wasn't a story."
 
-"No." A long exhale. "I'm glad somebody wrote it down."
+"No." A long exhale. "I'm glad somebody wrote it down." Then, after a moment: "He called me Thursday night. From the road, the first time in six years. He said if anything happened up there, the people who'd know what to do with it were the ones who'd fed him. I thought he was being dramatic."
+
+"He wasn't."
+
+"No," Kirsten said.
 
 I promised her the card and the photograph, scans today and the real ones by overnight mail. After that she asked about the restaurant, whether it was any good, and I said I'd let her decide, and she laughed once, short.
 
