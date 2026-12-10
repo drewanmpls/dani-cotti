@@ -118,7 +118,7 @@ Nonna's sign was leaning inside the front door, waiting for the afternoon. I'd c
 
 "Before we go," said the Mayor, "Chloe needs to walk the kitchen for the fire marshal's checklist. Festival formality."
 
-So Chloe walked my kitchen with a clipboard and a little gray pen, and I followed her around at what I hoped was a polite distance, and the Mayor followed me, because the Mayor likes to see inside things. Chloe wrote down the extinguisher by the deck oven, the sprinkler head over the pass, the hood vent and the exit sign over the alley door. At the alley door she asked whether it was kept clear, and I said yes, apart from the rooster, and she didn't laugh. She put her head into the walk-in and wrote something. The Mayor stopped at the door of dry storage, switched on the bulb by its chain, and stood looking up at the shelves with her hands clasped, at the flour sacks, the wall of tomatoes, the oregano on its nail. "Oh, it's *tidy*," she said, as if I'd done it for her, and she stayed there so long that Chloe had to say her name twice. Chloe looked into the office after that, and the restroom, and wrote something at each one.
+So Chloe walked my kitchen with a clipboard and a little gray pen, and I followed her around at what I hoped was a polite distance, and the Mayor followed me, because the Mayor likes to see inside things. Chloe wrote down the extinguisher by the deck oven, the sprinkler head over the pass and the exit sign over the alley door, which was kept clear, apart from the rooster. She didn't laugh. The Mayor stopped at the door of dry storage, switched on the bulb by its chain, and stood looking up at the shelves with her hands clasped, at the flour sacks, the wall of tomatoes, the oregano on its nail. "Oh, it's *tidy*," she said, as if I'd done it for her, and she stayed there so long that Chloe had to say her name twice. Chloe looked into the office after that, and the restroom.
 
 "Clear egress?"
 
@@ -364,6 +364,14 @@ Across Harbor Street, between the gift shop and the marina lot, was a white VIP 
 
 "She likes him," said Babs. "She just hasn't noticed yet."
 
+Marco came back eight minutes later looking triumphant and slightly ill. "I told her about tomorrow," he said. "That we've got Julian Vance at Four. I thought it'd be, you know, interesting."
+
+"And?" said Babs.
+
+"She dropped a whole bunch of daisies. I think she's a fan."
+
+Across the street Annika was kneeling at the edge of the sidewalk picking them up one at a time, long after the little girl and her mother had gone.
+
 ---
 
 Roz Kowalski claimed the end of a long picnic table and waved us over. She's seventy-two, tall, weathered, thirty years in the Coast Guard on the Great Lakes, and she had a dented steel thermos that I never once saw her without that weekend. She nodded at me. Babs, who had been married to her more than twenty years and did most of the talking for the household, put a paper boat of smoked whitefish in front of me and said, "Eat." I ate. It was sweet and salty with that pine-smoke edge you can't fake, and I've paid thirty-four dollars for less on a white tablecloth in Minneapolis.
@@ -474,11 +482,7 @@ The bell on the back door went. Marco straightened up so fast he nearly put a ho
 
 "I've got those. I've got. Here." Marco took the jars off her one at a time, very carefully. "The lupine looks great," he said, and then, hearing himself, "Again. It looks great again."
 
-Annika smiled at him, and then through the swinging doors at the dining room, where Theo was setting out the good glasses. "Is it true who's at Four?"
-
-"Julian Vance," said Marco, with an importance nobody had asked him to have.
-
-"Huh." She still had one jar in her hand. She set it on the steel a little too carefully, the way you put down something you've just noticed is hot. Then she nudged a white bucket of spare lupine through the swinging doors with her foot and under the marble side station. "Spares, in case anything droops. I'll get the bucket later." She went back out the way she came. Marco stood holding a mason jar in each hand, and I found something to do with the bread.
+Annika smiled at him, and then very deliberately did not look through the swinging doors at the two-top under the arched window, which is how you can tell somebody has already looked. Then she nudged a white bucket of spare lupine through the swinging doors with her foot and under the marble side station. "Spares, in case anything droops. I'll get the bucket later." She went back out the way she came. Marco stood holding a mason jar in each hand, and I found something to do with the bread.
 
 ---
 
@@ -512,7 +516,7 @@ Theo nodded, very serious.
 
 So that was the second chair.
 
-"Is your restroom open? The ones by the tent are a disaster. Two minutes, I promise."
+"Is your restroom open? The ones by the tent are a disaster. Two minutes, I promise." She did look gray around the mouth. "It's the shrimp," a woman from the committee said, going by in her windbreaker. "I told her not to touch the shrimp."
 
 "Down the hall past the kitchen. Go ahead."
 
@@ -560,7 +564,11 @@ He hauled the bucket out against his hip like a toddler, and I heard the bell an
 
 Julian Vance came in at twelve twenty-seven.
 
-He was shorter than I remembered, which happens with people who loom large in your head. He'd dressed for the North Shore the way men from Minneapolis think you dress for it: oatmeal linen blazer, white shirt open at the collar, loafers and no socks, sunglasses pushed up into hair arranged to look like wind had done it. He stopped in the doorway to let his eyes adjust and took a long look around the dining room.
+He was shorter than I remembered, which happens with people who loom large in your head. He'd dressed for the North Shore the way men from Minneapolis think you dress for it: oatmeal linen blazer, white shirt open at the collar, loafers and no socks, sunglasses pushed up into hair arranged to look like wind had done it. He stopped in the doorway to let his eyes adjust and took a long look around the dining room. A woman had come up the sidewalk behind him and stopped on the mat with the sun at her back, so that I got a gray-blond bob and a cardigan and not much else.
+
+"I didn't know you last night," she said, in a voice that carried because the forks had slowed. "In the daylight I do. I never thought you'd show your face around here again, Julian."
+
+He didn't turn all the way around. "I'm afraid you have me confused with someone else, madam," he said, in the voice he used on chefs. The woman stood there another second with her mouth a little open, and then the door swung shut and she was a shape moving off past the awning. A fan, I thought, or a woman with a grudge about a review. He'd have collected both for thirty years.
 
 The room got quieter. Nobody stops talking at a festival lunch, but the forks slowed down. The retired teachers from Edina at the window table stopped arguing about pickleball. I'd grown up in their school district and knew the matching visors on sight.
 
@@ -801,6 +809,8 @@ He stopped writing. "Ms. Park. How long was she in there?"
 "I saw her with the Sons of Norway, at the end, with her phone out."
 
 He wrote it down with the rest, small and square, and went on to the next name.
+
+"A woman at the door when he came in," I said. "She told him she never thought he'd show his face around here again. He said she had him mixed up with somebody. I didn't see her face." Leo wrote that down too.
 
 "One more for the list," he said. "Wren found a pan on your back step. Foil over it, lingonberry bars, a note taped to the lid." He read it off his pad. "*Eat it on the steps.* Signed with a D."
 
@@ -1278,6 +1288,12 @@ I thought about the fuel dock. Hank's shoulders squared off against that narrow 
 
 "Usually two," said Roz.
 
+"A woman stopped him at my door yesterday," I said. "I never saw her face. She said she never thought he'd show his face around here again, and he told her she had him mixed up with someone else."
+
+"That wasn't a mix-up," said Roz.
+
+"It was not," said Babs.
+
 "I don't guess out loud," said Babs, who just had.
 
 The accordion on the radio finished whatever it had been doing and a man started reading the marine forecast, winds west ten to fifteen, waves two to three feet. Roz listened to all of it with her pencil up.
@@ -1370,7 +1386,7 @@ I pushed up the sleeves and went out the door.
 
 ---
 
-Harbor Street at half past six was the tail end of a festival that had lost its audience. The Lions Club had the fryer tent down to one basket, and a man was folding a banner for the fudge people into a square on the hood of a minivan. The light came in low off the lake, gold on the brick and on the pennants hanging limp from the lampposts. I carried the pan flat in front of me like a tray. Every forty feet the sleeves slid down over my hands and I stopped and shoved them back up, and a woman outside the gift shop watched me do it twice and then decided not to ask.
+Harbor Street at half past six was the tail end of a festival that had lost its audience. The light came in low off the lake, gold on the brick and on the pennants hanging limp from the lampposts. I carried the pan flat in front of me like a tray. Every forty feet the sleeves slid down over my hands and I stopped and shoved them back up, and a woman outside the gift shop watched me do it twice and then decided not to ask.
 
 Nonna's Table was three blocks behind me by then. I hadn't looked at it going past. I'd looked at the tape across the door instead, and then at the sidewalk.
 
@@ -1396,7 +1412,7 @@ She was somewhere in her fifties, with a gray-blond bob, a pen on a lanyard and 
 
 ---
 
-The elevator was a cage with a brass gate and a smell of old pennies. We took it up to the third floor, and Doreen talked the whole way, about Mr. Vance's rental, which had come back Friday night with gravel dust up to the door handles. She had checked him in herself, she said. He'd come to her desk at seven, after his supper with the Mayor, and asked for a second key card, and signed for it, and said thank you, and taken one of his little heart pills with a glass from the water pitcher. "For the log," she said, "that is the whole of it." Suite 3 was at the end of the hall on the lake side. The door had a strip of blue painter's tape across the jamb that someone had already cut through, and a cardboard evidence tag on the knob, and she took out a ring of keys with a small wooden gull on it.
+The elevator was a cage with a brass gate and a smell of old pennies. We took it up to the third floor, and Doreen talked the whole way, about Mr. Vance's rental, which had come back Friday night with gravel dust up to the door handles. She had checked him in herself, she said. He'd come to her desk at seven, after his supper with the Mayor, and asked for a second key card, and signed for it, *J. Vance* in a hand she thought was affected, and said thank you, and taken one of his little heart pills with a glass from the water pitcher. "For the log," she said, "that is the whole of it." Suite 3 was at the end of the hall on the lake side. The door had a strip of blue painter's tape across the jamb that someone had already cut through, and a cardboard evidence tag on the knob, and she took out a ring of keys with a small wooden gull on it.
 
 "The state people were in Saturday night," she said, "after the ambulance. Two of them, they had that white paper on their shoes. They took the computer and the phone and four or five notebooks, and they signed a paper, and I have the paper. And this afternoon, around five, the sister finally got hold of us. Kirsten. She's in Scottsdale, and she cried on the phone, and then she asked if we could box up his things and ship them, because she couldn't come up. And I said we could, and she said was there anyone local who knew him as a boy that could help, because she didn't want strangers handling it." Doreen paused. "She didn't mean you, particularly. But Babs said."
 
@@ -2890,7 +2906,7 @@ I had seen it. Round capitals, a Cove postmark, April. Doreen had turned it face
 
 Vance had panned the herring of the man who married her mother. I decided that was between him and the lake.
 
-"I wrote to him at the magazine. Three paragraphs. I didn't ask for anything. I said I was a florist and I was fine, and I thought somebody should tell him there was somebody." She looked past me at the dumpster. "I never heard a word. Then in June he booked a table at Nonna's, thirty feet from my front door, and I couldn't decide if that was an answer or a joke."
+"I wrote to him at the magazine. Three paragraphs. I didn't ask for anything. I said I was a florist and I was fine, and I thought somebody should tell him there was somebody." She looked past me at the dumpster. "I never heard a word. Then on Friday night Marco came across the street, bright red, and told me Julian Vance was eating at Nonna's the next day, at Four. Thirty feet from my front door. I couldn't decide if that was an answer or a joke. I told Marco in his truck that night, who he was to me. He held my hand for two hours with the heater on and didn't say a word."
 
 "He wrote it down," I said.
 
@@ -2909,6 +2925,8 @@ Her ears had come out of the braids while she wiped, and for a second I saw them
 "Wren has my statement. Not that." Annika opened the van door. "That's mine."
 
 "It's yours," I said.
+
+I stood in the alley with the crate against my stomach and thought of Marco, who had known since Friday night that the man who died at my table was the father of the woman he'd have walked into the lake for, and had said nothing to anyone, me included. I thought of his face over the split batch, and the apology to a seagull. Then I thought of Marco on the curb beside me for twenty-four minutes with his hands up his sleeves, and put it away. It was a worry, not a theory. It stayed a worry for about a day.
 
 Annika went out with the right blinker going, and a few minutes after, Ingrid Sorensen came up the alley on foot in a Duluth sweatshirt, holding her black apron folded into a square the way you'd return a library book. Marco must have texted her. She stopped short at the rooster.
 
@@ -3226,7 +3244,11 @@ Doreen came down the alley with her cardigan buttoned wrong and the pen on its l
 
 "You told me he signed the book and said thank you."
 
-"He did. I didn't say he knew my face, and said my name, and then took his pill at my desk and couldn't finish whatever he'd come down to say. And I stood there and let him not say it." Her voice stayed level, a hotel's voice, which was the worst part. "There was another girl that last summer. Linnea Berg, the hostess. I found out in September, watching him walk her to the bus. She married Per Halvorsen in June, and I counted months in a pew with a gravy boat in my lap, and I've been looking at those ears across Harbor Street for thirty years, and it isn't mine to say."
+"He signed it J. Vance, in a hand like a ransom note, and I didn't know him. Thirty-four years. The boy I knew had ears and a chipped tooth. He took his pill and looked at me one second too long, and I thought, a man who's stayed in a lot of hotels. About five Saturday morning something in me said *the way he stood at that desk*, and I got up and baked. Then at half past twelve I took my break, and I saw him go in your door in the daylight, and I said it out loud on your doormat in front of the Lions Club. He told me I had him mixed up with someone else."
+
+"He'd written you down," I said. "On a list in his envelope. *D. Fri., at the desk. Say it first.*"
+
+She was quiet for a moment. "So he knew me." Click. "Friday. And said thank you." Her voice stayed level, a hotel's voice, which was the worst part. "There was another girl that last summer. Linnea Berg, the hostess. I found out in September, watching him walk her to the bus. She married Per Halvorsen in June, and I counted months in a pew with a gravy boat in my lap, and I've been looking at those ears across Harbor Street for thirty years, and it isn't mine to say."
 
 "She told me."
 
@@ -3234,7 +3256,7 @@ Doreen came down the alley with her cardigan buttoned wrong and the pen on its l
 
 "The bars," I said.
 
-"Lingonberry. His. I couldn't sleep Friday, so I baked." Click. "I walked them down Saturday and there was a florist's van in the alley and somebody moving in your kitchen, and I didn't want to be asked, so I set the pan on the step quick and stood with my forehead on your doorframe I couldn't tell you how long. Then the band started up and I went back to work."
+"Lingonberry. His." Click. "I walked them down Saturday and there was a florist's van in the alley and somebody moving in your kitchen, and I didn't want to be asked, so I set the pan on the step quick and stood with my forehead on your doorframe I couldn't tell you how long. Then the band started up and I went back to work, and at half past twelve I came down again."
 
 "What time?"
 
@@ -3352,7 +3374,7 @@ I washed my hands at the prep sink and went over to the butcher paper. It was st
 
 That left the parade.
 
-*Annika, 11:43 to 11:55.* Twelve minutes by Marco's watch, a daughter by her own word, a smokehouse, a scratch, a flower that meant an open heart. *Doreen, step, 11:50*: a time card I hadn't checked and a girl's heart broken thirty-four years ago and kept warm. *Hank, alley, 12:05*, who'd told me the truth only when it was cheaper than the lie. *Ingrid, Inn, 11:51 to 11:58*, which Kyle's log had struck. Then *Anybody who came through the alley.* Then the box, *street 11:52 = 12:04*, drawn around a frame and a camera and not much else. I had a bucket, a chain and a bottle gone before five past twelve, and nobody on the left side of the paper who made a bag for Leo. My eye kept sliding to the florist, who had been in my kitchen at the right time and had the best reason in the Cove, and I kept sliding it back. I had told her it was hers.
+*Annika, 11:43 to 11:55.* Twelve minutes by Marco's watch, a daughter by her own word, a smokehouse, a scratch, a flower that meant an open heart. *Doreen, step, 11:50, and my doormat, 12:27*: a time card I hadn't checked and a girl's heart broken thirty-four years ago and kept warm. *Hank, alley, 12:05*, who'd told me the truth only when it was cheaper than the lie. *Ingrid, Inn, 11:51 to 11:58*, which Kyle's log had struck. Then *Anybody who came through the alley.* Then the box, *street 11:52 = 12:04*, drawn around a frame and a camera and not much else. I had a bucket, a chain and a bottle gone before five past twelve, and nobody on the left side of the paper who made a bag for Leo. My eye kept sliding to the florist, who had been in my kitchen at the right time and had the best reason in the Cove, and I kept sliding it back. I had told her it was hers.
 
 The alley door banged, and it was Chloe Park.
 
