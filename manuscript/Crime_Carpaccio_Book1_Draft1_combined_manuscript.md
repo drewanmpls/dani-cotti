@@ -2634,7 +2634,7 @@ It was a good kit. I wrote reviews for six years, and I've sat through some pres
 
 Birchbark. I knew it from the release in Vance's envelope, the one stapled to the old steakhouse review. I let it go. Every PR kid in the Cities did a year at Birchbark, and that release had been Dana Voss's account. I went back to the budget and read it a third time.
 
-Babs had come in the orange windbreaker with a Sawtooth Cove Historical Society lanyard around her neck and a plate of what looked like Marge's date bars, and had pinned the woman in the rain shell to the side of the ice house, one hand on her sleeve. I could hear every word from the chair. She'd started on the 1913 plat and made a left turn at the fudge tent that floated into the marina in 1989, three or four days of rain, a thing the reporter could not possibly have wanted to know and was writing down anyway. "And that was the Saturday we had lunch at Nonna's, Roz was in Milwaukee, so it was me and the Peterssons, and the soup was Gina's minestrone and it was the first day you could see the lake, and then the awnings came down off the hardware store. I was there for lunch Saturday too, you know, the day he died, and that man Vance went straight to Gina's binder when he came in, like a man coming home, and then it was the awnings again, the whole row of them." The reporter wrote and nodded. Chloe was standing at Babs's elbow with her clipboard, holding a business card out to the reporter, who took it without looking up. Then Chloe's phone buzzed. She looked at it and went around the corner of the ice house to take it. My chair was a few feet along that same wall. She stood with her back to me, facing the lake, so she never saw it, and the wind off the water carried her voice down the wall to me. I heard her side and nothing else. "I said the fifteenth. You'll have it the fifteenth." After a minute she came back with the clipboard under her arm, brisk and pleasant, and asked the reporter if she needed anything else. Babs was off again about the awnings.
+Babs had come in the orange windbreaker with a Sawtooth Cove Historical Society lanyard around her neck and a plate of what looked like Marge's date bars, and had pinned the woman in the rain shell to the side of the ice house, one hand on her sleeve. I could hear every word from the chair. She'd started on the 1913 plat and made a left turn at the fudge tent that floated into the marina in 1989, three or four days of rain, a thing the reporter could not possibly have wanted to know and was writing down anyway. "And that was the Saturday we had lunch at Nonna's, Roz was in Milwaukee, so it was me and the Peterssons, and the soup was Gina's minestrone and it was the first day you could see the lake, and then the awnings came down off the hardware store. I was there for lunch Saturday too, you know, the day he died, and that man Vance went straight to Gina's binder when he came in, like a man coming home, and then it was the awnings again, the whole row of them." The reporter wrote and nodded. Chloe was standing at Babs's elbow with her clipboard, holding a business card out to the reporter, who took it without looking up. Then Chloe's phone buzzed. She looked at it and went around the corner of the ice house to take it. My chair was a few feet along that same wall. She stood with her back to me, facing the lake, so she never saw me, and the wind off the water carried her voice down the wall to me. I heard her side and nothing else. "I said the fifteenth. You'll have it the fifteenth." After a minute she came back with the clipboard under her arm, brisk and pleasant, and asked the reporter if she needed anything else. Babs was off again about the awnings.
 
 I'd been reading about the pavilion.
 
@@ -3522,7 +3522,7 @@ Under PARADE I had read past one line on Wednesday. *Annika, cleared. Anybody wh
 
 The alley door banged, and Roz came in with the dented thermos and a coil of rope over her shoulder, wet to the knees. She said the harbor master wanted every dumpster lid tied down before eight. Then she stopped behind me and read the paper the way she reads a chart, from the bottom up.
 
-She tapped the arrow. "Saw her in the tail when?" Roz said.
+She tapped the arrow. "Saw her in the tail when?"
 
 "Behind the third car," I said. "About five past twelve, right when we went back in."
 
@@ -3532,7 +3532,7 @@ She tapped the arrow. "Saw her in the tail when?" Roz said.
 
 "Then she was in there twenty-five minutes, Dani." She said it the way she says things to Babs, without looking up from the paper. "The band stops at the bandstand and plays the Rouser. It always stops. Everything behind it waits, and the cars come through about ten minutes apart. It isn't a two-minute parade."
 
-"I thought it went by in no time," I said.
+"I thought it went by in no time."
 
 "That's what Babs says, too," Roz said. She set the rope on the prep table and unscrewed the thermos. "I'm going to go tie lids."
 
