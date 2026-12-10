@@ -3650,7 +3650,7 @@ The marina was on my left, below the road. The Lions Club had taken down the fry
 
 There was a gate at the end of the breakwall road, a pipe gate painted white, standing open and wedged with a rock. No light on it. The sign on the post said POINT ROAD, NO MOTOR VEHICLES, and under that, in somebody's marker, *Historical Society Walks, Saturdays 10 a.m.* I'd been coming up here every summer since I was a boy and had never once been through it. I went through it.
 
-Just inside, I stopped and took the phone out under my hood. One bar, flickering. The text I'd sent Leo from the Inn porch was still on the screen with *Delivered* under it, and for the length of a breath that was enough. Somewhere on 61 his phone had buzzed. He knew where I was, and he'd be coming. Then the bar went out, the way the point road does that to a phone, and I put it away.
+Just inside, I stopped and took the phone out under my hood. One bar, flickering. The text I'd sent Leo from the Inn porch was still on the screen with *Delivered* under it, and for the length of a breath that was enough. Somewhere on 61 his phone had buzzed. Maybe he'd seen it. Then the bar went out, the way the point road does that to a phone, and I put it away.
 
 It was about a mile. I counted fence posts for a while, then gave that up when the fence did. The road narrowed to two ruts with grass between them. On the left the lake was loud enough that I stopped hearing the rain and only felt it, and once I turned my head to say something to nobody and the wind took what I said before I'd finished saying it. The old lamp in the tower had been dark for years, since the Coast Guard moved the light out to the end of the breakwall. The tower itself came up out of the dark in pieces, first the pale of the lower wall in the beam, then the gallery rail high up, then the door.
 
@@ -3658,7 +3658,7 @@ It was shut. That was the first thing I saw. The second was the padlock, which h
 
 I put the light on the hasp. It was a big iron one, painted white over black many times, and somebody had put a bar behind it and leaned. The paint had cracked and curled away in pale wedges. There were three or four separate cuts, close together, where the first tries hadn't taken. They were wide, with rounded edges, nothing like the thin clean bite the flat bar had left on my alley door. Something more like a tire iron. The screws that held it to the door frame had been drawn half out of the wood, and the heads were rusted brown except for the slots, which were clean. The cuts in the iron had already dulled. Six days of lake air will do that to bare metal.
 
-So not tonight. I stood with the water running off my hood and tried to work it out, and the answer came in the order I'd have written it in a column. A man comes off the fuel dock on Friday night after an argument with a fisherman. He's smiling at me up the dock and whistling, going to the Inn. Then he doesn't go to the Inn. He gets in his rental, the one Doreen said had come back with gravel dust up to the door handles, and drives out the point road with a tire iron from the trunk. The rock in the gate was his. Nobody had seen the padlock since, because the Historical Society walk skips festival Saturday. I didn't know what he had in his pockets. I knew that I was standing at the door he'd opened and that the man who opened it had been dead since Saturday afternoon.
+So not tonight. I stood with the water running off my hood and tried to work it out. Doreen had said Vance's rental came back Friday night with gravel dust up to the door handles. A rental has a tire iron in the trunk. Maybe he'd driven out here after the fish fry, and maybe the rock in the gate was his. Nobody would have seen the padlock since, because the Historical Society walk skips festival Saturday. I didn't know what he had in his pockets. I knew that I was standing at the door he'd opened and that the man who opened it had been dead since Saturday afternoon.
 
 I pulled the door. It dragged on the sill, and I went in sideways and pushed it shut behind me with my shoulder. The wind cut off at once.
 
@@ -3746,7 +3746,7 @@ Chloe came up through the hole and stood between me and the stairs. She propped 
 
 I said, "Why the Cove?"
 
-"Because nobody reads the paperwork." She said it at once, as if she'd been waiting four months for someone to ask. "A harbor grant, a mayor who ran on *vision*, and nobody up here auditing a line of it. *Chloe handles all the grant paperwork.* She said that to you in your own dining room. She meant it as a compliment."
+"Because nobody reads the paperwork." She said it at once, as if she'd been waiting four months for someone to ask. "A harbor grant, a mayor who ran on *vision*, and nobody up here auditing a line of it. *Chloe handles all the grant paperwork.* She said that to you in your own dining room. She meant it as a compliment. I did that paperwork from the Cities for ten months on contract, before she hired me."
 
 "Four hundred and fifty thousand dollars of state money."
 
@@ -3762,13 +3762,15 @@ It was Hank's letter, nearly word for word. I'd heard him recite his on Tuesday,
 
 "He didn't. I'd have known what to do with money. He wanted me to stand up in front of the Mayor and say it. He thought that was a kindness."
 
-She gave me the root in four sentences, and I let her.
+"How did you know about his heart?" I said. "And the root?"
+
+She gave me both in four sentences, and I let her.
 
 "And Saturday, the parade." This part she gave in order, faster, with the little corrections of a woman who has gone back over it more times than she'd like. "I'd seen the oil on Friday, on the fire-marshal walk. One bottle, top shelf, behind the anchovies, with a gold seal. I thought, that's for the critic. So I went in during the parade with my eyes on my phone, straight down the hall, because I'd learned the room. I did not read the ticket. I did not see it on the way in."
 
 "What ticket?"
 
-"You know what ticket." She waited, and then went on, because the correction wasn't worth the time. "I'd already dosed the truffle oil. I was capping the bottle when the bell went at the back door. Annika, with the vase. I got behind the dry-storage door and pulled my arm back and caught it on the bracket. That's where the band went." She turned her left wrist over in the phone light. There was a scratch along the outside of it, pink and nearly healed. "I stood there for two minutes. Then I went to the restroom to run water on my wrist and fix my sleeve. When I walked back up the hall, the ticket was on the rail, where I could read it from the middle of the floor. *T4, no truffle.*" She said it flat. "I understood that the oil would never get to him. So I took the cruet off the marble and poured a good half of it off into the bucket under the side station, the lupine one, and filled it back from my jar as far as I dared. I put the cruet back exactly where it had been. The bottle went in my tote. It was twelve minutes. Eleven and a half. I was at the curb with my phone out before anyone had turned around."
+"You know what ticket." She waited, and then went on, because the correction wasn't worth the time. "I'd already dosed the truffle oil. I was capping the bottle when the bell went at the back door. Annika, with the vase. I got behind the dry-storage door and pulled my arm back and caught it on the bracket. That's where the band went." She turned her left wrist over in the phone light. There was a scratch along the outside of it, pink and nearly healed. "I stood there for two minutes. Then I went to the restroom to run water on my wrist and fix my sleeve. When I walked back up the hall, the ticket was on the rail, where I could read it from the middle of the floor. *T4, no truffle.*" She said it flat. "I understood that the oil would never get to him. So I took the cruet off the marble and poured a good half of it off into the bucket under the side station, the lupine one, and filled it back from my jar as far as I dared. I put the cruet back exactly where it had been. The bottle went in my tote. The cruet took twelve minutes. Eleven and a half. I came out the front as the third car went by, and I was at the curb with my phone out before anyone had turned around."
 
 So that was the quarter of a cruet I'd written on the butcher paper. It had gone into Annika's lupine.
 
@@ -3804,7 +3806,7 @@ It was an engine first, and then a light. A white sweep came across the glass on
 
 She didn't move. "Chloe," I said. "My phone's been recording since the bottom of the stairs." I put a hand flat over the chest pocket so she'd know which one.
 
-She looked at the pocket, then at the stairs, then at the tote against her ankle and the bar inside it, and I watched her do the arithmetic with the same face she must have worn for the draw sheets. Leo on the stairs below, the drive gone, and her own voice in my pocket. It took her maybe four seconds.
+She looked at the pocket, then at the stairs, then at the tote against her ankle and the bar inside it, and I watched her do the arithmetic with the same face she must have worn for the draw sheets. Leo coming, the drive gone, and her own voice in my pocket. It took her maybe four seconds.
 
 She crouched, took the bar out of the bag, and laid it on the iron floor. It rang once. She put her phone down next to it with the light still on. Then she straightened her raincoat and said, to nobody I could see, "I would like to sit down."
 
@@ -3912,7 +3914,7 @@ He thanked me. It took him some time, and it was not graceful. He said he apprec
 
 The state had the drive. It held scans of the draw sheets and a spreadsheet of the grant, with every doctored line marked in his small square hand, administration and contingency, fourteen months of them, and the true figure written beside each. The total matched hers. All of it had come out of the money that was supposed to build the pavilion.
 
-He had the recording too. He'd copied it off my phone at the station before two and handed the phone back, and he said the county attorney would play every minute of it. Minnesota lets you record a conversation you're part of, he said, which I hadn't known. I told him I'd mostly been counting on there being no signal to worry about. Most of what he'd added since came off that recording. Chloe had known about Vance's heart because she'd listened to every episode of his podcast for the agency, and in episode 211 he joked about his heart pills and his cardiologist in the Cities. She'd dug the root herself, Friday night after the fish fry, from the Mayor's side bed behind the picket fence, with a trowel and gloves from the Mayor's shed. She had a key to the house and had come and gone there at midnight for months. After Wednesday night she'd sat in her car on Harbor Street whenever she wasn't at the office, watching my door, with a thermos. Last night she'd seen my flashlight go out the front.
+He had the recording too. He'd copied it off my phone at the station before two and handed the phone back, and he said the county attorney would play every minute of it. Minnesota lets you record a conversation you're part of, he said, which I hadn't known. Chloe had known about Vance's heart from his podcast. In episode 211 he joked about his heart pills and his cardiologist in the Cities. She'd dug the root herself, Friday night after the fish fry, from the Mayor's side bed. She had a key to the house.
 
 The drive had something else on it, Leo said, a page of Vance's own notes. Vance had driven out the point road Friday night after the fish fry, used the rental's tire iron on the padlock, and taped the pill bottle with the drive under the landing at the fourteenth step, the spot from Gina's card. He'd left the card trail as insurance, so that whoever knew Gina's cards would find it if something happened to him. That was why he'd slipped the card into the binder at 12:27.
 
