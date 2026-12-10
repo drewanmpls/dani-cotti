@@ -2090,7 +2090,7 @@ I put a line through him in my head, and another through Hank. That left the May
 
 ---
 
-Hank had come out of the wheelhouse when I got back. He stood on deck at the rail with his hands spread wide on it and his coat open, looking at nothing. The sun lay straight down the harbor, bright enough that I had to look away, though a gray bank was building out past the point. Down at the east end, past the last slips, three men in hard hats were pacing the empty lots by the old ice house with a man in a camel overcoat, and when the overcoat stopped and pointed at the shore with a roll of paper I knew the walk before I knew the coat. Whatever else was going on in Sawtooth Cove, Victor Sterling was still measuring it.
+Hank had come out of the wheelhouse when I got back. He stood on deck at the rail with his hands spread wide on it and his coat open, looking at nothing. The sun lay straight down the harbor, bright enough that I had to look away, though a gray bank was building out past the point. Down at the east end, past the last slips, three men in hard hats were pacing the empty lots by the old ice house with a man in a charcoal overcoat, and when the overcoat stopped and pointed at the shore with a roll of paper I knew the walk before I knew the coat. Whatever else was going on in Sawtooth Cove, Victor Sterling was still measuring it.
 
 "Walt says what you said," I told him.
 
@@ -2682,7 +2682,7 @@ Her hand moved half an inch on the chair. "A host hopes a guest will enjoy himse
 
 It wasn't all she meant. A woman who has a critic to dinner two nights running wants a sentence out of him, and the only sentence anyone wanted from Vance that week was about the east end of the harbor.
 
-I want to say something clever happened next. What happened is that I stood in a council chamber holding a paper cup and had no second question. I'd come two blocks on the strength of one name, and all it had done was stop her for about a second. I couldn't prove a stake. I couldn't prove a sister trustee. I knew she hadn't said *no,* and she knew I knew, and nobody in the room was going to do anything about that. She picked a pearl-gray handkerchief out of the side pocket of her bag and folded it, and put it back.
+I had no second question. I'd come two blocks on the strength of one name, and all it had done was stop her for about a second. She hadn't said *no,* and she knew I knew. She picked a pearl-gray handkerchief out of the side pocket of her bag, folded it, and put it back.
 
 "You're not getting the answer you want," she said, "are you."
 
@@ -2694,11 +2694,11 @@ The door opened behind me, not far, and Chloe stood in it. "Mayor, the Duluth pe
 
 "Of course." The Mayor took her bag in both hands. She went past me, and the relief in it wasn't large, it was in her shoulders, it was how fast she got to the door. Chloe held it for her and followed her out, and I heard shoes on the marble going toward the front steps, two pairs, one a good deal faster than the other.
 
-I stayed where I was. Above the table the three mayors looked down at me, not unkindly. I thought, I don't know what I'm doing. I said it out loud, to the nine microphones, and then went looking for somewhere to put the cup.
+I stayed where I was. Above the table the three mayors looked down at me, not unkindly. I said out loud, to the nine microphones, that I didn't know what I was doing, and then went looking for somewhere to put the cup.
 
 ---
 
-I went home the long way, up Fourth, because I wanted to. It isn't the way to the Kowalskis'. I passed the Anderssons' fence on the way, with its old blue clump leaning on the boards, and didn't stop. Fourth climbs from Harbor Street through a block of old Finnish houses with woodpiles under tarps and then steepens, so that by the time you reach the top the whole harbor lies behind you, with the lighthouse sticking up on its point and the ore dock a little way past.
+I went home the long way, up Fourth, which isn't the way to the Kowalskis'. I passed the Anderssons' fence, with its old blue clump leaning on the boards, and didn't stop. Fourth climbs through a block of old Finnish houses with woodpiles under tarps, and by the top the whole harbor lies behind you, with the lighthouse sticking up on its point.
 
 The Mayor's house was the fourth from the corner. It had a porch. Babs was right about that. It had a porch and a flag bracket and a wide front bed of blue hydrangeas that somebody had clearly paid to have kept up, and a side yard behind a low picket fence the color of putty.
 
@@ -2874,7 +2874,7 @@ That was all of it. I thought of a trust that was a form, and he looked at me wi
 
 "Good night, Mr. Conti. Do eat something that isn't that." He went off along Harbor Street toward the Inn with his jacket on at last, at the pace of someone who'd been hurried by nobody for fifty years.
 
-He hadn't done it. I'd known that on Sunday when I watched him across the street, and I'd known it an hour ago at the bottom of a piece of butcher paper, but I hadn't known it with a photographer in it. I sat down on the bandstand steps where he'd sat, which were still a little warm, and felt pretty sure about him and no happier about the building. I didn't open the envelope. After a bit I took out my phone and typed, with the pans on my knees, *I need to tell you something. Not by text.* I looked at it for a while, and then I sent it, and went back to being angry at myself for the way I'd asked about Saturday, in the voice you'd use on a waiter who'd brought the wrong wine.
+He hadn't done it. I'd known that on Sunday, and I'd known it an hour ago at the bottom of a piece of butcher paper, but I hadn't known it with a photographer in it. I sat down on the bandstand steps where he'd sat, which were still a little warm, and didn't open the envelope. After a bit I took out my phone and typed, with the pans on my knees, *I need to tell you something. Not by text.* I looked at it for a while, and then I sent it.
 
 ---
 
@@ -2886,7 +2886,7 @@ Leo got out and shut the door with his hand flat against it. He walked up the pa
 
 "Then don't." He said it without any heat. "Go on."
 
-I'd rehearsed it in the park, and then on the sidewalk, and it came out in the order I'd rehearsed it, which is to say wrong. The envelope first, the one from the Inn safe: the Mayor's name on a trust, the draw sheets, the lots. Then the lunch, her four minutes in the hall, the white tablet she'd watched him take and had been so quick to mention to the paramedics. Then the bed. Eleven plants and three gaps, fifteen feet of fence, dirt still dark. Then the council chamber. I said that she hadn't said no.
+I'd rehearsed it in the park, and it came out in the order I'd rehearsed it, which is to say wrong. The envelope from the Inn safe, with the Mayor's name on a trust. The lunch, and her four minutes in the hall. The bed, eleven plants and three gaps. The council chamber. I said that she hadn't said no.
 
 "She didn't say yes," Leo said.
 
@@ -2916,11 +2916,11 @@ I said I would.
 
 A car went by on Harbor Street, two blocks off, and the sound of it carried a long way, the way it does when the wind is down. In the Kowalskis' kitchen Roz laughed at something on the radio, and Babs said "It is not that funny."
 
-"She's the only one who has all three," I said. "The access, the time at the table, and a reason. The only one."
+"She's the only one who has all three," I said. "The access, the time at the table, and a reason."
 
 "She's the only one you've looked at."
 
-I opened my mouth. I had a good answer ready and it had a flaw in it that I could hear before I got to the end, so I shut my mouth again. He wasn't wrong. I wanted him to be a little wrong. Yesterday, in the squad car with the patty melts, he'd told me something he shouldn't have, and now he was sitting on the step below me with the porch light off so Babs wouldn't hear, and I'd cost him a line in a log.
+I opened my mouth. I had a good answer ready and it had a flaw in it that I could hear before I got to the end, so I shut my mouth again. He wasn't wrong. Yesterday, in the squad car with the patty melts, he'd told me something he shouldn't have, and I'd cost him a line in a log.
 
 There was another name in the green notebook, with a question mark after it. I thought about saying it. I'd have been saying it on the strength of an open door and a feeling, and she had closed Marco's hands around a cup of water. "If you ever have something I can put in a bag," Leo said, "about anyone, bring it to me first."
 
@@ -3862,7 +3862,7 @@ The piece was by Kelsey Rautio, the reporter from the ice house, and it was most
 
 She looked at the butter knife. "I can stop on Sunday," she said, and that was as far as we got.
 
-I told them the rest while I ate. They'd had some of it already from Leo, who had called the house at two in the morning and said about four sentences. I told them about the lantern room, and the dead lamp at my back, and the tote with the flat bar in it. How she'd stood by the top of the ladder and gone through it in order, start to finish, the way you'd read back a list you'd written yourself, and how she'd corrected me when I got the number wrong. Four hundred and eighty thousand, not four-fifty. She'd been particular about that. I'd gotten it wrong on purpose, I told them, and played dumb about the ticket on purpose too, so she would say both out loud. I told them about the headlights coming across the glass and Wren saying *uff da* to nobody and the back of the cruiser, and I made it shorter than it was. Leo had left for St. Paul before seven with the drive, in his own truck, the pill bottle in a paper bag on the seat beside him. Babs knew that part too. I didn't ask how.
+I told them the rest while I ate. They'd had some of it already from Leo, who had called the house at two in the morning and said about four sentences. I told them about the lantern room, and the dead lamp at my back, and the tote with the flat bar in it. How she'd stood by the top of the ladder and gone through it in order, start to finish, the way you'd read back a list you'd written yourself, and how she'd corrected me when I got the number wrong. Four hundred and eighty thousand, not four-fifty. She'd been particular about that. I'd gotten it wrong on purpose, I told them, so she would say it out loud. I told them about the headlights coming across the glass and Wren saying *uff da* to nobody and the back of the cruiser, and I made it shorter than it was. Leo had left for St. Paul before seven with the drive, in his own truck, the pill bottle in a paper bag on the seat beside him. Babs knew that part too. I didn't ask how.
 
 "You were gone five hours," Roz said.
 
