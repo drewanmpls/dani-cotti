@@ -18,7 +18,10 @@ Andrew's "round 25 (patched v4)" is master: 24 chapters, about 66,290 words, 0 e
 - Ch 22 (Just Desserts): Chloe confesses on the gallery in her flat voice: took the bottle from dry storage, tore her band on the bracket, read the ticket, switched the restroom light on from the hall switch, poured off into the florist's bucket, took the bottle, was round the corner at Second with the band off before the route ended. Her sister's firm was already gone; she sent draw requests there to keep her phone from ringing; Vance found the shut yard and said so at lunch in front of the Mayor. Wren finds only notebook, keys, wallet in the tote; the sealed bottle is in the Honda's trunk, under the spare-tire mat. The torn gold strip is no longer in the tote.
 - Ch 23 (Leftovers): the torn rest of the band is in the wastebasket of Chloe's rental (found on the Friday warrant). Leo's "aconitine matched bottle to cruet; Chloe's prints on the cap." Kirsten (Vance's sister) says Vance wanted $150,000 and mentioned Toivo's yard (county taking it for back taxes and nursing home); Dani cannot reconcile that with Vance asking for things to be said out loud. Kirsten's "two people he owed an apology" kept.
 
-### Flags for Andrew (not fixed)
+### Fixes after Andrew review (2026-12-11)
+- Ch 14: bare wrist re-added, buried among other frame details ("her cuff slid back off a bare wrist", then Lions vest man sneezing, two kids with a cone, Marge Pelto with her purse). Ch 23: "the flat bar she'd carried up in her tote" (Chloe laid the bar on the floor in Ch 22, so the tote is empty of it).
+
+### Flags for Andrew (items 1 and 2 below now FIXED)
 1. Ch 14 no longer carries my bare-wrist clause (round 24 had it as "her phone up, her raised wrist bare above it"). The 12:04:09 frame now reads only "her phone up." Ch 19 and Ch 20 rely on "by 12:04 Chloe's wrist was bare" and "Chloe's bare wrist". Fair-play gap again.
 2. Ch 23 says Dani told the family about "the tote with the flat bar in it"; Ch 22 has Wren find no bar in the tote ("a wallet where the pry bar had been"). Where the bar went is not stated.
 3. Chapter numbers in the Round 24 sections of this log (Ch 15 onward) are stale by one.
