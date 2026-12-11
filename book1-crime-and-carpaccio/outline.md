@@ -33,7 +33,7 @@ From Andrew's Gemini and Grammarly notes. Beat sheets must keep these, or a chap
 - **Friday:** Ch 1 to 2 (festival eve). **Saturday:** Ch 3 (murder) to Ch 4. **Sunday:** Ch 5 to 8. **Monday:** Ch 9. **Tuesday:** Ch 10 to 13. **Wednesday:** Ch 14 to 17 (break-in Wednesday night). **Thursday:** Ch 18 to 22. **The following week:** Ch 23 to 24.
 
 ## ROUND 24 STATUS (2026-12-11): current outline, 23 chapters, 65,691 words
-Andrew's round 24 rewrite is master. This table replaces the Chapters table below, which is the old 24-chapter plan kept for history. Summaries are brief and were written from a skim (Ch 14 to 17 read in full; other rows skimmed).
+Andrew's round 24 rewrite is master. This table replaces the Chapters table below, which is the old 24-chapter plan kept for history. Summaries are brief and were written from a skim (Ch 14 to 23 read in full; Ch 1 to 13 rows skimmed).
 
 | Ch | Title | What happens |
 | --- | --- | --- |
@@ -54,12 +54,12 @@ Andrew's round 24 rewrite is master. This table replaces the Chapters table belo
 | 15 | Boiled Over | Thursday, 5:10 a.m. Walt calls: the alley door is pried, the binder gone from the easel, Sterling's letters on the floor, cash untouched, dry storage untouched. Leo and Wren; the bulb chain ticks in the dark. |
 | 16 | The Leather Sleeve | Gunnar fixes the compressor. Annika's reveal (Vance is her father, the note in Marco's jacket, the chain tick at 11:54); Ingrid's confession and Kyle's log; Wren on the gold band. Dani realizes Vance left a card in the binder's sleeve, in his own hand. |
 | 17 | Reading Between the Lines | Julian's cannoli card against Gina's: no lemon, twelve crossed out for fourteen, "Eat them on the steps. Don't let him see." Babs and Roz remember the back-door plates and the lighthouse stair, step 14. Hank admits he stood at the back door; Doreen is Saari Prill, with her story and time card. Leo can't come (61 closed). Roz draws the stair. |
-| 18 | Small Craft Advisory | Theo's account of the bucket and shelf; Mayor struck; alibis checked; Dani realizes the 11:57 frame is Marlys, not Chloe. |
-| 19 | Squall Warning | Chloe resigns; chain and "Gina's oil" slips; Dani's text to Leo; Doreen at the Inn; the walk out to the point. |
-| 20 | Out of the Frying Pan | The storm walk, the pried hasp, step 14 and the hidden bottle; someone follows Dani up. |
-| 21 | Just Desserts | The lantern room: Chloe, the draw sheets, Vance's price; the recording; Leo and Wren arrive; arrest. |
-| 22 | Leftovers | Friday. The reveals: Marlys, C. Sorensen, the $480,000, the Mayor's trust, Sterling's offer, Kirsten's call. |
-| 23 | Family Style | Reopening day: the A-frame, the specials board, Theo, Leo and the meatball verdict. |
+| 18 | Small Craft Advisory | Thursday morning. Theo's account of the bucket and the empty shelf; Dani strikes the Mayor (corrupt, not Saturday); Wren's camera stills clear Hank, Doreen and Ingrid; he enlarges the 11:57 frame and sees the woman is not Chloe (canvas bag, buckle, bare wrist). |
+| 19 | Squall Warning | Chloe resigns and fetches tape; steadies the swinging chain and says "Gina's oil, that little bottle with the gold seal." Dani's reasoning, voicemail, Doreen at the Inn (Chloe's calls, leaving 5:15), the text to Leo, the note under the sugar bowl, out to the point at 8:40. |
+| 20 | Out of the Frying Pan | Storm walk out the point road; the pried hasp; step 14; the pill bottle with the black drive; the wind drops and someone climbs the stair. |
+| 21 | Just Desserts | The lantern room: Chloe, a pry bar and the phone over the gallery rail; Dani baits her with $450,000 and she says $480,000, then "Marco didn't touch that cruet. I did." Leo and Wren arrive; arrest; the binder in the gray Honda; "meatball verdict?" "Not tonight." |
+| 22 | Leftovers | Friday to Monday. Sterling's offer refused; Leo's spreadsheet, the letter, Marlys's video, C. Sorensen; the Mayor's trust left unproven and the auditor coming; Hank's public confession at the Anchor; Kirsten's call and Gina's photograph; the binder goes back on the stand. |
+| 23 | Family Style | Two weeks later. The A-frame back on the sidewalk, Annika's lupine, the town fills the room, the Mayor stays away, Sterling's Barolo, Leo's meatball verdict, the beacon. |
 
 Open: all of Book 1 is complete in first-draft rewrite form; no more rows to plan.
 
