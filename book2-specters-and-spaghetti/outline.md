@@ -78,3 +78,4 @@ The fair-play test: a reader who lists these effects before the reveal can name 
 
 **Queer-character wrongdoing:** Tobias, Odalys's assistant (gay), helped rig her effects for years. After the death he hides her notebook of guest research and lies to Leo to protect her name, which makes him suspect number one for two chapters. He owns up when Dani shows him it only protects the killer. Small crime, real consequence, never the killer.
 
+- PROPOSED (not canon): optional one-line seed that the Fair Isle cardigan is a man's cut (Ruth Alder). See bible/series-arc-books2-4.md.

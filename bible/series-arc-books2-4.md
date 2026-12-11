@@ -89,3 +89,15 @@ The rule is no trick twice, except as a deliberate false repeat that turns out t
 
 ## Notes (2026-12-11)
 - Theo Lindqvist uses they/them (Andrew's decision). Trans, handled naturally, no big scene. Book 1 is not rewritten yet.
+
+## PROPOSAL: Nonna's man and the Fair Isle cardigan (Andrew's idea, 2026-12-11; NOT canon until approved)
+What Book 1 says: Dani calls it "Nonna's cardigan" (round 25 Ch 1: "the Fair Isle cardigan I'd found in Nonna's closet, the one with the hole starting at one elbow"; Ch 7: "I wasn't going to wear her to this"). He has worn it all book and nobody has said whose it really was. Book 2 Ch 1-6 as drafted keep it as Nonna's, and Odalys touches the worn elbow in Ch 4 ("You've worn this thin").
+Idea: the cardigan is a man's, hand-knit, and belonged to the man Nonna loved after Papa, or in secret.
+Recommended shape (three beats, light touch):
+- Book 2 seed: Ruth Alder (Historical Society) glances at the sleeve at the dinner or the Walk and says it is a man's cut, long in the arm, "hand-knit by someone who knew his measurements." Dani shrugs it off as Papa's. Nothing more. (One line in Ch 4 or Ch 6 if Andrew approves; not yet written.)
+- Book 3 second seed: Dani finds a small thing in the cardigan or Nonna's closet (a laundry mark, a ferry or freighter ticket stub, initials in the neck seam) during the quiet romance beats. Fits Book 3's theme of late-life love (Constance and Pete Kallio are secretly engaged), so Nonna's own late romance rhymes with it. Dani tells Leo; they start looking.
+- Book 4 reveal: at the Christmas Feast an elderly man (working name Arvid Lund, 80s, retired Great Lakes engineer from Two Harbors) arrives with the Conti family or just before, having read about the restaurant. He is the cardigan's owner and Nonna's longtime friend. Warm, not a suspect, not tied to Sterling. He can add one small memory about Gina and the saint so the Conti thread pays off emotionally. The family reaction (Dani's mother Rosalie, Cousin Tony) is the comic and tender scene.
+Alternative A: reveal in Book 3 at the wedding (he is a guest of the Kallios; too many threads).
+Alternative B: keep him offstage until Book 5 or later (no book commits).
+Constraints: he must not be the killer, a victim or a red herring; no new murder trick; he is straight or unspecified unless Andrew wants otherwise; Dani must find out by his own looking, not by announcement.
+Decisions for Andrew: which book reveals him; his name and job; whether a seed goes into Book 2 now; whether Nonna kept it as a secret from the family.
