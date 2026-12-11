@@ -147,3 +147,7 @@ Proposed answer (recommended): Gina did not leave Julian behind by choice. Arvo 
 - Julian's cannoli card signed J. and his $150,000 line can be echoed in Book 5: the money was meant for his mother.
 - Alternate fix: the mother left years earlier (1985) and Gina's crime in 1992 was driving Arvo out (a forged complaint and a bank draft to make him leave), protecting Julian. This avoids the abandonment question but loses the reunion.
 - Age note: in 1992 Julian was 18, an adult, so Arvo's leverage was fear, not custody.
+
+### Julian's mother: name and payoff (proposal, answering Andrew 2026-12-11; Andrew confirmed Gina kept Julian in the dark to protect him)
+- Working name: Liisa Väänänen, about 75, now living as "Lee Ahlgren" in Ashland, Wisconsin (forged papers from 1992). Alternate names welcome.
+- Payoff, in order of weight: (1) Julian is dead, so there is no reunion with him; she learns what he never knew, that she did not abandon him by choice, and that Gina's plan went wrong. (2) She is the last living witness to Gina's final months, so she gives Dani Gina's side of 1992-93 and sets up the open question of how Gina died without solving it. (3) Annika gets living family (her paternal grandmother) after the herring review and the smokehouse closing; Annika must decide whether to forgive her father's memory. (4) Julian's $150,000 line is read as money meant for his mother, which ties off a Book 1 loose thread. Annika's own mother stays deceased.
