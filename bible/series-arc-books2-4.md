@@ -136,7 +136,7 @@ Breadcrumb plan (small, one beat per book, none in the killer's clue chain):
 | 2 | A townsperson (Ruth Alder or Lucinda) remembers Gina "helping people leave town as often as she fed them." Gina's cards carry the habit: a 1991 card is addressed to no one and signed with a cross. | Ch 7-9 or 12 |
 | 3 | Pete Kallio or another older guest says Gina once drove a woman to the Duluth bus at 4 a.m. and never spoke of it. Dani finds a restaurant ledger page for Oct 1992 with a draft entry and no payee. | Ch 8, Ch 17 |
 | 4 | A last breadcrumb: Gina's note in the saint's base is dated Oct 1992, and the entry on the back reads like the ledger payee. Dani and Babs agree to look after Christmas. No reveal in the murder plot. | Ch 23-24 |
-| 5 (payoff) | Quiet opening mystery: who was the woman on the 1992 bus, is Julian's mother alive, and what did Gina's forged papers say. Annika's grandmother may be alive. The payoff is a reunion, not a crime scene, though a bad actor may want it buried. | Book 5, early |
+| 5 (payoff) | Quiet opening mystery: who was the woman on the 1992 bus, is Julian's mother alive, and what did Gina's forged papers say. Julian's mother (Annika's paternal grandmother; Annika's own mother stays deceased) may be alive. The payoff is a reunion, not a crime scene, though a bad actor may want it buried. | Book 5, early |
 Open for Andrew: whether Julian's mother is alive; whether the reveal is Book 5 or an end-of-Book-4 coda; whether Ruth Alder or Lucinda says the first breadcrumb in Book 2.
 Caution from the coordinator: Annika is already Vance's hidden daughter and the cardigan man is another hidden tie, so keep the Book 4 Feast free of a third reveal; use Book 5 for this payoff.
 
