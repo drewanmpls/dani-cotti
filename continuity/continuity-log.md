@@ -4,11 +4,11 @@ The project manager updates this after every chapter. Writers and editors read i
 
 ## ROUND 24 CANON (2026-12-11): supersedes anything earlier that conflicts
 
-Andrew's own rewrite is the master text (23 chapters, 65,691 words). Repo chapter files ch01 to ch23 match it. Built by reading the chapters; sections of this log below describe earlier drafts and may be stale. Where this section and an older one disagree, this section wins. Items marked VERIFY were inferred from a skim, not a line-by-line read.
+Andrew's own rewrite is the master text (23 chapters, 65,691 words). Repo chapter files ch01 to ch23 match it. Built by reading the chapters; sections of this log below describe earlier drafts and may be stale. Where this section and an older one disagree, this section wins. Calendar, Maija and the C. Sorensen seeding were checked against the chapters on 2026-12-11 and confirmed; other details were inferred from a skim.
 
 ### Structure and calendar
 - 23 chapters (old Ch 24 gone; old Ch 19 split into Ch 19 "Squall Warning" and Ch 20 "Out of the Frying Pan"). Order: 1 Mise en Place, 2 Sauce on the Side, 3 A Dish Best Served Cold, 4 Al Dente Alibis, 5 Closed Until Further Notice, 6 Simmering Secrets, 7 Room Service, 8 Too Many Cooks, 9 Knife Work, 10 Dry Storage, 11 Red Herring, 12 Bitter Greens, 13 Wolfsbane, 14 Photo Op, 15 Boiled Over, 16 The Leather Sleeve, 17 Reading Between the Lines, 18 Small Craft Advisory, 19 Squall Warning, 20 Out of the Frying Pan, 21 Just Desserts, 22 Leftovers, 23 Family Style.
-- Days (VERIFY): Fri Ch 1-2; Sat Ch 3-4; Sun Ch 5-8; Mon Ch 9; Tue Ch 10-13; Wed Ch 14; Thu Ch 15-21 (break-in found 5:10 a.m. Thursday, Ch 15; compressor fixed Ch 16; storm and lighthouse Thursday night); Fri Ch 22 morning (first sun since the squall); Kirsten's call Monday 10:20 (Ch 22); Ch 23 the reopening. Ch 18 is only about 990 words; Ch 14 about 5,000.
+- Days (checked): Fri Ch 1-2; Sat Ch 3-4; Sun Ch 5-8; Mon Ch 9; Tue Ch 10-13; Wed Ch 14; Thu Ch 15-21 (break-in found 5:10 a.m. Thursday, Ch 15; compressor fixed Ch 16; storm and lighthouse Thursday night); Fri Ch 22 morning (first sun since the squall); Kirsten's call Monday 10:20 (Ch 22); Ch 23 the reopening. Ch 18 is only about 990 words; Ch 14 about 5,000.
 - Festival Saturday is July 11, 2026. Town is Sawtooth Cove.
 
 ### Solution as written
@@ -29,12 +29,12 @@ Andrew's own rewrite is the master text (23 chapters, 65,691 words). Repo chapte
 - Sterling's offer: $, "tainted" building, expired Friday noon, a letter "four minutes past" (Ch 22). He stays free for Book 4.
 
 ### Names added or confirmed
-Marlys Hautala, Kelsey Rautio (Duluth reporter, ice house), Joyce Lund (city clerk), Evelyn Thorne (Mayor), Gunnar (refrigeration, Grand Marais), Jo Berglund (photographer), Walt (bait shop), Kyle (Inn), Gerald (the Inn's moose), C. Sorensen, M. Reyes, Dana Voss, Toivo Koski, Maija (cousin, if still present; VERIFY).
+Marlys Hautala, Kelsey Rautio (Duluth reporter, ice house), Joyce Lund (city clerk), Evelyn Thorne (Mayor), Gunnar (refrigeration, Grand Marais), Jo Berglund (photographer), Walt (bait shop), Kyle (Inn), Gerald (the Inn's moose), C. Sorensen, M. Reyes, Dana Voss, Toivo Koski, Maija (Toivo Koski's daughter; Christmas letters to Vance, Ch 22).
 
 ### Flags for Andrew (not rewritten)
 - Ch 14 is the longest chapter; Ch 18 the shortest.
-- Check Ch 19's "I'd said a bottle was missing to three people" count and the Ch 21 confession against the new Ch 22 reveals; check that the C. Sorensen reveal (Ch 22) is seeded earlier (Ch 8 shows only "C.").
-- Calendar days above need a once-over.
+- Check Ch 19's "I'd said a bottle was missing to three people" count and the Ch 21 confession against the new Ch 22 reveals; the C. Sorensen reveal (Ch 22) is seeded: Ch 8 shows only "C.", Ch 14 Ingrid quits and the Hearth & Hoof is named, Ch 16 Ingrid says her dad owned it.
+- Calendar confirmed: break-in Wednesday night (Ch 17), found Thursday 5:10 a.m. (Ch 15); the book's days run as listed.
 - Docx/epub rebuilt from round 24; older Claude Doc (https://claude.ai/artifact/8tm7ELx2Gjks1c8UCg7NkG) and earlier exports are stale.
 
 ---

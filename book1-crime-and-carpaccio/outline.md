@@ -33,7 +33,7 @@ From Andrew's Gemini and Grammarly notes. Beat sheets must keep these, or a chap
 - **Friday:** Ch 1 to 2 (festival eve). **Saturday:** Ch 3 (murder) to Ch 4. **Sunday:** Ch 5 to 8. **Monday:** Ch 9. **Tuesday:** Ch 10 to 13. **Wednesday:** Ch 14 to 17 (break-in Wednesday night). **Thursday:** Ch 18 to 22. **The following week:** Ch 23 to 24.
 
 ## ROUND 24 STATUS (2026-12-11): current outline, 23 chapters, 65,691 words
-Andrew's round 24 rewrite is master. This table replaces the Chapters table below, which is the old 24-chapter plan kept for history. Summaries are brief and were written from a skim (VERIFY details against the chapters).
+Andrew's round 24 rewrite is master. This table replaces the Chapters table below, which is the old 24-chapter plan kept for history. Summaries are brief and were written from a skim (skimmed; details checked only for calendar and the C. Sorensen seed).
 
 | Ch | Title | What happens |
 | --- | --- | --- |
