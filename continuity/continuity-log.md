@@ -389,3 +389,16 @@ Full report: `continuity/book1-continuity-pass.md`. Ch 7-24 edited in place (wor
 - Ch 9: Dale mentions Vance's podcast bit about his cardiologist and heart pills (plants Ch 22's episode 211).
 - Ch 22: Chloe ties the Ch 8 steakhouse clipping to herself (Dana Voss's account; she wrote the follow-up her first year at Birchbark, 2011; Vance kept it).
 - Sterling's letters and the Mayor's open stake stay open as Book 4 seeds. Cruet top-up from Chloe's own jar stands (not vetoed).
+
+## Book 2: Specters & Spaghetti, Ch 1-6 drafted and line edited (2026-12-11)
+Chapters in book2-specters-and-spaghetti/chapters/; editor notes in book2-specters-and-spaghetti/editor-notes.md. Timeline: Mon Oct 26 (Ch 1), Tue Oct 27 (Ch 2), Fri Oct 30 (Ch 3 afternoon, Ch 4 evening), Sat Oct 31 (Ch 5 setup, Ch 6 dinner 6:00 arrivals, 6:30 seating).
+- Whitcomb House: 1891, built by Lucinda's great-grandfather; bluff 4 mi up Hwy 61 plus 1 mi gravel; two turrets, widow's walk; cellar via low plank door with strap hinges off back hall, 11 stone steps, two barred windows (right-hand shows the light), high iron vent grate on right wall that "breathes." Key: black iron, clover bow, brown CELLAR tag; second key "went into the lake with Jack." Lucinda wears it on a black velvet ribbon, hands it to Odalys Sat.
+- Lucinda Whitcomb Pryce, 74. Garrett Pryce (nephew), Sterling Harbor Partners folder; offer = 40-room spa plus life tenancy. Lucinda calls Sterling "a man named Victor."
+- Gordon Hale: bow tie, cane, widower of Marian; skips dinner Fri at Lucinda's table; casserole Sat at 3:05, signs visitors' book "left 4:10"; yellow slicker. Marco sees hooded figure at the roof vent 4:40 (unidentified). Alcove/cellar draft stops at 5:30 Sat.
+- Odalys Vane: fifties, arrives at the house Sat 3:40, never there before; alone in cellar 11 min; "don't let them open that door before morning." Assistant Tobias (black turtleneck, he). Theo Lindqvist uses they/them (Andrew, 2026-12-11), trans, natural.
+- Guest list/seating Sat: Odalys, Lucinda, Garrett, Cody Hargrove (Dead Air), Ruth Alder, Mayor Thorne, Babs (Betty Kowalski), Chief Moretti (Leo); Roz runs the pass. Ninth empty chair. Gordon struck from the list.
+- Arlo Fenn: green waxed coat, lantern; bluff path every night at dark, 40 years; leads Friday Lantern Walk (in town).
+- Dani's parents live in Edina (Book 1); Rosalie phones Sat 4:50. Leo's father is dead (new). Leo was 11 years homicide. Duane = Wren's plastic skeleton. Gail Thorne-Voigt: lemon bars, late basset Waffles, with Doreen Prill at the church table.
+- Dani's money: second mortgage $1,870/mo, line of credit $640/mo; Lucinda pays $800 a seat, $4,000 deposit.
+- Menu: Candle Smoke Consomme, Bootlegger's Bruschetta, Revenue Man's Ravioli, Drowned Cache Crudo (cold, from cellar), Widow's Walk Risotto, Lantern Jack's Short Rib, Mist on the Water granita (cold, from cellar), Last Call Tiramisu. Gina cards: 1991 Whitcomb card, midnight aglio e olio, baccala, brodo, "pinch the garlic like you love it" (sauce card last line).
+- Open: Arlo bluff-path plant in Ch 7-9; felts on left cellar window; alibis for Lucinda, Garrett, Cody, Pia need rebuilding in beats Ch 14-18.

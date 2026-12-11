@@ -85,3 +85,7 @@ The rule is no trick twice, except as a deliberate false repeat that turns out t
 
 **Deliberate false repeats (red herrings):** in Book 2, the town assumes poison again, so Dani's kitchen is blamed, and the cause is the air. In Book 4, Sterling's death looks like another poisoning (a Barolo is the first thing the town blames), and the lab clears it. In Book 3, Claire's torn planner page looks like the Book 1 wristband scrap and is nothing.
 
+
+
+## Notes (2026-12-11)
+- Theo Lindqvist uses they/them (Andrew's decision). Trans, handled naturally, no big scene. Book 1 is not rewritten yet.
