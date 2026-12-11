@@ -1,6 +1,8 @@
 # Book 4: Mistletoe & Marinara, outline
 
-**Status:** approved by Andrew in outline form, 2026-12-11. Beat sheets not yet written. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Style rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and serve as red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
+**Status:** approved by Andrew in outline form, 2026-12-11. Beat sheets not yet written. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and be red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
+**Also see:** `bible/series-arc-books2-4.md` for the Hallmark-movie subplot (Whitney Sterling and Cal Brandvold) and the saint / Conti family thread, which are part of this book.
+
 
 
 On Christmas Eve, during the Feast of the Seven Fishes at Nonna's Table, Victor Sterling is found dead beneath the mistletoe in Harbor Park, hours after Dani's foreclosure deadline. The case is also the series' payoff: the Mayor's secret, Aunt Gina's binder, Harbor Street itself, and the meatball rivalry.
@@ -21,8 +23,10 @@ On Christmas Eve, during the Feast of the Seven Fishes at Nonna's Table, Victor 
 | Mayor Evelyn Thorne | Sterling was about to expose her | She was on the bandstand with the tree-lighting crowd, in 200 photos |
 | M. Reyes | Sterling's communications director, who has the firm's books | She was on a call with the state auditor at 4:10 |
 | Hank Olson | An old grudge about the east end | Roz's radio log: he was feeding the boats |
-| Sterling's ex-wife and adult daughter | Arrive for Christmas; they inherit | They were on the road, delayed by a wreck on 61 |
-| Gail Thorne-Voigt (killer) | Sister trustee | Unmasked by the mistletoe knot, the envelope and the church ledger |
+| Marguerite Sterling, ex-wife | Arrives for Christmas; stands to inherit | On the road, delayed by a wreck on 61 |
+| Whitney Sterling, estranged daughter | Wanted the sale to close; inherits | In the Inn lobby on a call, and on the plow's camera |
+| Cal Brandvold, snowplow driver | Plowed Harbor Park at 3:50 and has no alibi but his log | The plow log and its dash camera |
+| Gail Thorne-Voigt (killer) | Sister trustee | Unmasked at the Feast table by her slip, after the ledger and the plates point at her |
 
 ### Clue plan
 

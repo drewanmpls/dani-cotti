@@ -1,8 +1,40 @@
 # Series arc, Books 2 to 4
 
-**Status:** approved by Andrew in outline form, 2026-12-11.
+**Status:** approved by Andrew in outline form, 2026-12-11; the added ideas (the Conti family and saint, the Hallmark subplot) are his notes of the same day.
+
+## Added ideas
+
+
+These two ideas are proposals; they are not yet merged into the three book sections.
+
+### The Conti family and the saint on the windowsill
+
+In Book 1 (round 25, Chapter 1) Nonna's room has "the little ceramic saint" on the windowsill facing the lake, and "every time a storm came in Nonna said he had kept three generations of Contis off the rocks." Andrew's note calls it a gnome; the text has a saint, so it needs a decision (see the calls below). The thread:
+
+- **Book 2 (plant):** the saint stays on Nonna's windowsill, but Dani's mother phones during the fog and tells the story of where it came from (a Conti who survived a wreck on the rocks and bought it with the rescue money). First mention of the family.
+- **Book 3 (family arrives):** Dani's parents come up for the wedding weekend, and so does Cousin Tony (the sriracha incident). They meet Leo, and the saint is on the lodge mantel because Dani's mother insists. The three generations are named: Dani's great-grandfather, Nonna and her husband, Dani's father.
+- **Book 4 (payoff, recommended):** the Conti family gathers for the Christmas Eve Feast. The saint's base holds a card in Gina's hand about the building (the "Ask Haugen" covenant lead), so the object that kept three generations off the rocks keeps the fourth off the foreclosure. This is the clue that saves Nonna's, separate from the killer deduction.
+
+### Book 4: a Hallmark-movie subplot, played for fun
+
+The visitor is Whitney Sterling, Victor Sterling's estranged adult daughter (a separate suspect from the ex-wife, Marguerite). She arrives from the Cities in a car that is wrong for snow, with a laptop and an agenda: close the sale of Nonna's. She is stuck in a snowbank on Harbor Street and is pulled out by the town's snowplow driver, Cal Brandvold, a flannel-jacketed, handsome, very sincere man who "just plows." Every cliche is checked off on page: the snowbank, the plaid, the cocoa, the Christmas-tree lot, the "I'm not really a big-city person" speech.
+
+- Dani, as a former critic, narrates it like a review, and Babs keeps a Hallmark bingo card on the register at Purl & Page.
+- Leo points out in one line that the plow log is evidence: Cal was in Harbor Park at 3:50, so he is a real suspect and Whitney is too (she inherits).
+- Both are cleared; Cal's plow log and a camera on the plow put him on the road; Whitney is in the lobby of the Inn on a call. The romance survives, and the cliche gets one real twist: Whitney does not give up her career, and Cal is not secretly rich.
+- Tone rule: gentle teasing, never mean. Both are written straight, which is fine for a red herring pair.
+
+### Calls on these two ideas
+
+| # | Decision | Recommendation |
+| --- | --- | --- |
+| 11 | Is it a gnome or the saint in the book? | Settled by Andrew: keep the saint. |
+| 12 | Which book brings the Conti family? | Settled by Andrew's "have it all": the family builds across all three books (plant in Book 2, parents and Cousin Tony in Book 3, full gathering and the clue in Book 4). |
+| 13 | Does Whitney Sterling replace the "ex-wife and daughter" suspects? | Settled by Andrew: keep both. Marguerite, the ex-wife, and Whitney, the daughter, are separate suspects. |
+
 
 ## Series arc
+
 
 The four books move one slow plot under four self-contained cases: Dani stops being a visitor in his own life, and the town's money trouble comes to a head on Christmas Eve. Genre by book follows Andrew's plan: plain cozy, supernatural, romance, Christmas.
 
@@ -19,7 +51,9 @@ The four books move one slow plot under four self-contained cases: Dani stops be
 | Wren, Theo, Roz | Established | Wren on the ghost walk; Theo's first line-cook shift | Wren dances at the wedding; Theo handles garnish alone | Theo plates a course; Roz reads the harbor ice |
 | Hank, Doreen, Gerald the moose | Hank confesses; Doreen is Saari Prill | Gerald in a witch hat; Hank sober at the dinner | Gerald in a Cupid sash | Gerald in a Santa hat; Hank's Christmas Eve lasagna for the boats |
 
+
 ## Hiding the killers
+
 
 Chloe is too easy to spot in Book 1 because she is the first suspect with a motive and the most visible helper. Each book below uses a different way to hide its killer. These are proposals layered on the book sections, which I will rewrite once you pick.
 
@@ -33,7 +67,9 @@ Book 4's accomplice could instead be M. Reyes, who helps Gail without knowing wh
 
 Each book fools the reader about a different thing, so the three do not read as one mystery in three costumes. Book 2: whether the killer had to be in the room. Book 3: whether one person committed both murders. Book 4: what the Mayor is covering up. No killer is the first suspect with a motive, and not every book needs a false solution at the midpoint or a confession at the climax. Before beat sheets, a cold-reader test is worth running: at the midpoint and just before each reveal, ask readers whom they suspect, what evidence they are using, and what they think they have ruled out.
 
+
 ## Trick ledger
+
 
 The rule is no trick twice, except as a deliberate false repeat that turns out to be a red herring. Book 1 used these tricks, and the later books are checked against them.
 

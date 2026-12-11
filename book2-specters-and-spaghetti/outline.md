@@ -1,6 +1,8 @@
 # Book 2: Specters & Spaghetti, outline
 
-**Status:** approved by Andrew in outline form, 2026-12-11. Beat sheets not yet written. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Style rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and serve as red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
+**Status:** approved by Andrew in outline form, 2026-12-11. Beat sheets not yet written. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and be red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
+**Also see:** `bible/series-arc-books2-4.md` for the Conti family and saint thread.
+
 
 
 A fog-bound séance dinner at Whitcomb House ends with the medium dead behind a locked cellar door, and the only prints in the dust are her own. The solution is entirely physical; the ghost stays a legend.
