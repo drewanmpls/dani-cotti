@@ -19,7 +19,7 @@ Andrew's "round 25 (patched v4)" is master: 24 chapters, about 66,290 words, 0 e
 - Ch 23 (Leftovers): the torn rest of the band is in the wastebasket of Chloe's rental (found on the Friday warrant). Leo's "aconitine matched bottle to cruet; Chloe's prints on the cap." Kirsten (Vance's sister) says Vance wanted $150,000 and mentioned Toivo's yard (county taking it for back taxes and nursing home); Dani cannot reconcile that with Vance asking for things to be said out loud. Kirsten's "two people he owed an apology" kept.
 
 ### Fixes after Andrew review (2026-12-11)
-- Ch 14: bare wrist re-added, buried among other frame details ("her cuff slid back off a bare wrist", then Lions vest man sneezing, two kids with a cone, Marge Pelto with her purse). Ch 23: "the flat bar she'd carried up in her tote" (Chloe laid the bar on the floor in Ch 22, so the tote is empty of it).
+- Ch 14: bare wrist re-added, buried among other frame details ("her cuff slid back off a bare wrist", then Lions vest man sneezing, two kids with a cone, Marge with her purse). Ch 23: "the flat bar she'd carried up in her tote" (Chloe laid the bar on the floor in Ch 22, so the tote is empty of it).
 
 ### Flags for Andrew (items 1 and 2 below now FIXED)
 1. Ch 14 no longer carries my bare-wrist clause (round 24 had it as "her phone up, her raised wrist bare above it"). The 12:04:09 frame now reads only "her phone up." Ch 19 and Ch 20 rely on "by 12:04 Chloe's wrist was bare" and "Chloe's bare wrist". Fair-play gap again.
