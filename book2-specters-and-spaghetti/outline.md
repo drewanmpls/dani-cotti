@@ -1,6 +1,6 @@
 # Book 2: Specters & Spaghetti, outline
 
-**Status:** approved by Andrew in outline form, 2026-12-11. Beat sheets: Ch 1-6 written, awaiting Andrew's approval before drafting. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and be red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
+**Status:** approved by Andrew in outline form, 2026-12-11. All 24 chapters drafted and line edited (2026-12-11), about 70,000 words; recipe in recipe.md. Ghost-effects note: on the page the mist is Odalys's and Tobias's doubled dry ice, not Gordon's doing; Gordon only blocked the vent. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and be red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
 **Also see:** `bible/series-arc-books2-4.md` for the Conti family and saint thread.
 
 
