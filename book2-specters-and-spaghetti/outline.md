@@ -1,6 +1,6 @@
 # Book 2: Specters & Spaghetti, outline
 
-**Status:** approved by Andrew in outline form, 2026-12-11. Beat sheets not yet written. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and be red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
+**Status:** approved by Andrew in outline form, 2026-12-11. Beat sheets: Ch 1-6 written, awaiting Andrew's approval before drafting. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and be red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
 **Also see:** `bible/series-arc-books2-4.md` for the Conti family and saint thread.
 
 
@@ -13,9 +13,9 @@ A fog-bound séance dinner at Whitcomb House ends with the medium dead behind a 
 
 **Killer (revised, recommended): Dr. Gordon Hale**, 68, a retired Duluth cardiologist who now lives in the Cove, Lucinda's neighbor and oldest friend, a courtly dinner guest who has made his name as the table's gentle skeptic. Years ago Odalys, working as "Sister Ondine" in Eau Claire, drained his late wife Marian's savings with fake messages from their dead son. Marian died believing them; Gordon could not stop her. He accepted Lucinda's invitation the day he saw Odalys's name on the guest list. He is respected, well off and never in a subordinate role, so he does not echo Chloe. *Alternate:* Cody Hargrove, the *Dead Air* host, with the same motive handed to him as Marian's grown nephew.
 
-**Method and the locked room.** Odalys demanded a blackout and a fog effect in the cellar, locked herself in from inside with the antique key, and died there after midnight. Gordon spent the afternoon on the grounds, tampered with the fog supply and with the cellar's old vent from the roof side, and left before the dinner, so nobody ever needed to enter. The knocks at midnight are a real stage effect that Odalys cues from a hand pad, which proves she was alive at midnight; the death came minutes later, and the clue is the air, not the clock. Readers first ask who could have entered the cellar; the book's turn is the question of whether anyone needed to. To point suspicion at the podcast crew, he left a piece of their gear in the vent shaft. Methods stay vague on the page; Dani says only that the air in the room was wrong, and the candle at floor level went out.
+**Method and the locked room.** Odalys demanded a blackout and a fog effect in the cellar, locked herself in from inside with the antique key, and died there after midnight. Gordon spent the afternoon on the grounds, stuffed the cellar's old vent shaft from the roof side (Odalys's own blackout felts, which cover the windows, had already sealed every other airway), and left before the dinner, so nobody ever needed to enter. The knocks at midnight are a real stage effect that Odalys cues from a hand pad, which proves she was alive at midnight; the death came minutes later, and the clue is the air, not the clock. Readers first ask who could have entered the cellar; the book's turn is the question of whether anyone needed to. To point suspicion at the podcast crew, he left a piece of their gear in the vent shaft. Methods stay vague on the page; Dani says only that the air in the room was wrong, and the candle at floor level went out.
 
-**The ghost.** The hooded figure in the right-hand window (the cover image) was Arlo, the caretaker, doing his yearly lantern walk for the local kids. One later light, with no Arlo, is left unexplained.
+**The ghost.** The hooded figure Marco sees on the bluff path at 4:40 on Saturday is Gordon at the vent. The figure and lantern in the right-hand window that night (the cover image) are Arlo on his yearly lantern walk for the local kids. One later light, with no Arlo, is left unexplained.
 
 ### Ghost-effects ledger (every "haunting" is faked)
 
@@ -49,10 +49,10 @@ The fair-play test: a reader who lists these effects before the reveal can name 
 ### Clue plan (all on the page before the reveal)
 
 1. The only prints in the dust are Odalys's own, and they end where she lies.
-2. In Chapter 3 Gordon drops a casserole dish at Lucinda's kitchen door, says he has "sat through enough mediums," signs the visitors' book ("left 4:10"), and hangs his yellow slicker on the back-door hook.
+2. In Chapter 3 (Friday) Gordon is at Lucinda's kitchen table, says he has "sat through enough mediums" and will skip the dinner, and hangs his yellow slicker on the back-door hook; in Chapter 5 (Saturday) he drops a casserole dish at 3:05 and signs the visitors' book "left 4:10."
 3. At 4:40 Marco, unloading the van, sees a hooded figure in a slicker on the bluff path above the cellar windows. Dani assumes Arlo, who wears a green waxed coat and walks the lantern route on the lake side.
 4. Odalys, nervous at cocktails, asks Lucinda whether "Dr. Hale" is coming; Lucinda says he declined.
-5. The blackout and fog requirements came in a written rider typed on the podcast's laptop, which sits open in the hall; Marco counts the dry ice for the punch and finds a bag short.
+5. The blackout and fog requirements came in a written rider typed on the podcast's laptop, which sits open in the hall; Marco counts the dry ice for the punch and finds a bag short; Tobias took it to double the fog for the finale, one of his small secrets (a red herring).
 6. A gray acoustic foam wedge is missing from the podcast gear; Dani later sees it wedged in the vent shaft from the roof side.
 7. The candle in the cellar went out with no draft.
 8. The knock pattern is Odalys's own stage cue; Roz recognizes it from her act, so she was alive at midnight.
@@ -64,8 +64,8 @@ The fair-play test: a reader who lists these effects before the reveal can name 
 
 | Chapters | Beats |
 | --- | --- |
-| 1 to 4: Setup | Halloween week on Harbor Street. Lucinda hires Nonna's Table. Leo and Dani, a first real date that never happens. The tour of Whitcomb House, Arlo, the legend, Gina's card. Gordon drops by with a casserole dish and leaves. The hooded figure on the bluff. |
-| 5 to 8: The dinner | Odalys arrives and reads Dani about Nonna. Cocktails, the eight courses, each guest read in turn. Fog comes in, then the cellar, the key, the blackout. The knocking at midnight. They break the door; Odalys is dead. |
+| 1 to 4: Setup | Halloween week on Harbor Street. Lucinda hires Nonna's Table. Leo and Dani, a first real date that never happens. The tour of Whitcomb House, Arlo, the legend, Gina's card. Gordon is at Lucinda's kitchen table on Friday and says he will skip the séance. |
+| 5 to 8: The dinner | Saturday afternoon: Gordon drops a casserole dish and signs out at 4:10; Marco sees a hooded figure on the bluff at 4:40. Odalys arrives and reads Dani about Nonna. Cocktails, the eight courses, each guest read in turn. Fog comes in, then the cellar, the key, the blackout. The knocking at midnight. They break the door; Odalys is dead. |
 | 9 to 12: Locked in | Fog and a washed-out Highway 61 trap everyone. Gordon walks in on foot and pronounces her dead. Leo handles the scene; Dani handles the kitchen, staff and guests. Prints, key, windows, bars. The first ghost theory; the kitchen is blamed for poison. |
 | 13 (midpoint) | The cause is the air, not poison, and the question changes from who entered to who had the afternoon. |
 | 14 to 18: Suspects | Everyone's afternoon is checked. Garrett and Sterling's offer, Ruth's argument, Cody and Pia's gear, Arlo's vent. Babs and Roz bring the lore. Dani's midnight spaghetti for the exhausted house. |
