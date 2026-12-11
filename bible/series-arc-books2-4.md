@@ -125,3 +125,17 @@ Decisions for Andrew: which option; whether the Gina mystery is Book 5 or later;
 - Andrew may write a Gina prequel series set in the 1980s or 1990s. Keep her backstory open for that: the 1989 festival photo, Julian's summers, the 1991 Whitcomb card and the Feb/March 1993 date are all usable prequel anchors. Do not fix anything about her life in the present-day books that a prequel would have to contradict (her husband's name, her origin, her exact death).
 - Fit with the options: her "helped everybody" nature makes Option 2 (her kind crime) the most in character and Option 1 (someone killed her for it) the strongest payoff; Option 3 (secret child) is the one a prequel would dramatize best.
 - Secret child versus the cardigan man: both are stories about a hidden love in Nonna's and Gina's generation, and both would reveal at the Feast or near it, so two similar reveals would blur. They do not have to collide: the cardigan man is Nonna's. They overlap only if the secret child's father is that same man (then he loved both women and the cardigan reveal becomes the Gina reveal, which changes Andrew's idea) or if both reveals land in one book. Cleanest: if Option 3 is chosen, give the child a different father and put that reveal in a later book than the cardigan man.
+
+### DECIDED (Andrew, 2026-12-11): Gina's kind crime (Option 2)
+Andrew chose Option 2. Gina is the woman who helped everybody in town; the main series reveals, through townspeople's memories and her cards, that in October 1992 she quietly broke the law out of kindness (forged papers and a restaurant bank draft to get Julian's mother away from Arvo Väänänen). How she died is NOT spent in the main series; it stays open as the possible final book of a Gina prequel series (1980s-90s). Do not fix her death, husband's name or origin in present-day books.
+Rules: no murder is attached to this thread in Books 2-4; no new trick; Gina stays kind and slightly rule-bending, never a villain; Dani learns it by his own looking.
+Breadcrumb plan (small, one beat per book, none in the killer's clue chain):
+| Book | Breadcrumb | Where |
+| --- | --- | --- |
+| 1 | Already on the page: Julian's summers, the photo, J. card, Arvo leaves Oct 1992, Julian's mother "long gone" | Done |
+| 2 | A townsperson (Ruth Alder or Lucinda) remembers Gina "helping people leave town as often as she fed them." Gina's cards carry the habit: a 1991 card is addressed to no one and signed with a cross. | Ch 7-9 or 12 |
+| 3 | Pete Kallio or another older guest says Gina once drove a woman to the Duluth bus at 4 a.m. and never spoke of it. Dani finds a restaurant ledger page for Oct 1992 with a draft entry and no payee. | Ch 8, Ch 17 |
+| 4 | A last breadcrumb: Gina's note in the saint's base is dated Oct 1992, and the entry on the back reads like the ledger payee. Dani and Babs agree to look after Christmas. No reveal in the murder plot. | Ch 23-24 |
+| 5 (payoff) | Quiet opening mystery: who was the woman on the 1992 bus, is Julian's mother alive, and what did Gina's forged papers say. Annika's grandmother may be alive. The payoff is a reunion, not a crime scene, though a bad actor may want it buried. | Book 5, early |
+Open for Andrew: whether Julian's mother is alive; whether the reveal is Book 5 or an end-of-Book-4 coda; whether Ruth Alder or Lucinda says the first breadcrumb in Book 2.
+Caution from the coordinator: Annika is already Vance's hidden daughter and the cardigan man is another hidden tie, so keep the Book 4 Feast free of a third reveal; use Book 5 for this payoff.

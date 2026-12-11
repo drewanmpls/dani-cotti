@@ -83,3 +83,5 @@ Doug Dunne, Cilla's husband, stays in the book as a red herring: he is evasive a
 **Queer-character wrongdoing:** Tyler Brandt, the best man (gay), slips into Constance's room before dinner to remove a letter that would embarrass Nate, then lies about where he was. He is the strongest red herring after Claire and is cleared when the letter turns up in his jacket, unread. The Claire and Wren B-plot stays optional.
 
 - PROPOSED (not canon): second seed for the cardigan's real owner (a find in Nonna's closet). See bible/series-arc-books2-4.md.
+
+- DECIDED: Gina thread is Option 2 (her kind crime, 1992); one breadcrumb per book. See bible/series-arc-books2-4.md. Her death is not solved in the main series.
