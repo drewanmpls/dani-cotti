@@ -63,3 +63,10 @@ Snow blankets Harbor Street for the annual Christmas Eve Feast of the Seven Fish
 - Pressure on the block Nonna's Table sits on (developer interest in Book 1, foreclosure in Book 4). Decide whether Book 4's developer is Victor Sterling or someone new.
 - Aunt Gina's recipe binder as a recurring object and source of clues.
 - LGBT+ representation woven through the town: Babs and Roz, Officer Wren Halloran, Theo Lindqvist, and Book 3's two-groom wedding. See the style guide's representation rules.
+
+## Books 2 to 4: outline status (Andrew approved outlines, 2026-12-11)
+Full outlines: `book2-specters-and-spaghetti/outline.md`, `book3-love-and-linguini/outline.md`, `book4-mistletoe-and-marinara/outline.md`; threads and trick checks in `bible/series-arc-books2-4.md`. The Claude Doc bible is Andrew's master; this section was added to the repo copy only.
+- **Book 2 (Halloween, Whitcomb House):** the medium Odalys Vane dies in a locked cellar. Killer: Dr. Gordon Hale, retired cardiologist who lives in the Cove, avenging a fraud on his late wife. The supernatural is faked and fully explained; one lantern light stays unexplained at the end.
+- **Book 3 (Valentine's, Birchwater Lodge):** two victims (Constance Calloway, groom Nate's mother; Warren Pruitt, family lawyer) and two unrelated killers (Cilla Dunne; Garth Voll, the lodge owner). Dani and Leo become a couple. Claire is a cleared red herring; Claire and Wren get a B-plot.
+- **Book 4 (Christmas Eve):** victim Victor Sterling, who had turned against the Mayor. Killer: Gail Thorne-Voigt, the Mayor's sister and "sister trustee"; the Mayor lies for her and falls by audit and resignation. Saving Nonna's through the Harbor Street covenant is a separate discovery from the unmasking.
+- **Rules (Andrew):** queer characters may commit minor wrongs and be red herrings, never the killer; no trick repeated unless it is a deliberate false repeat; each book fools the reader about a different thing.
