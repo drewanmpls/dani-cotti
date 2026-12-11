@@ -59,3 +59,7 @@ On Christmas Eve, during the Feast of the Seven Fishes at Nonna's Table, Victor 
 **Recipe tie:** Aunt Gina's Secret Slow-Simmered Sunday Marinara Sauce.
 
 **Queer-character wrongdoing:** Babs and Roz, to shield Hank, quietly take the knotted mistletoe cord off the arch before Leo's team photographs it. Roz recognizes her own knot and panics; Babs lies to Leo about the Historical Society key. They confess to Leo mid-book and he lets it go with a look. It buys the plot a delay and the couple a very funny scene.
+
+- PROPOSED (not canon): the cardigan's owner, Nonna's old love (working name Arvid Lund), appears at the Feast. See bible/series-arc-books2-4.md.
+
+- DECIDED: Gina thread is Option 2 (her kind crime, 1992); one breadcrumb per book. See bible/series-arc-books2-4.md. Her death is not solved in the main series.

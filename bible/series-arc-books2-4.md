@@ -85,3 +85,77 @@ The rule is no trick twice, except as a deliberate false repeat that turns out t
 
 **Deliberate false repeats (red herrings):** in Book 2, the town assumes poison again, so Dani's kitchen is blamed, and the cause is the air. In Book 4, Sterling's death looks like another poisoning (a Barolo is the first thing the town blames), and the lab clears it. In Book 3, Claire's torn planner page looks like the Book 1 wristband scrap and is nothing.
 
+
+
+## Notes (2026-12-11)
+- Theo Lindqvist uses they/them (Andrew's decision). Trans, handled naturally, no big scene. Book 1 is not rewritten yet.
+
+## PROPOSAL: Nonna's man and the Fair Isle cardigan (Andrew's idea, 2026-12-11; NOT canon until approved)
+What Book 1 says: Dani calls it "Nonna's cardigan" (round 25 Ch 1: "the Fair Isle cardigan I'd found in Nonna's closet, the one with the hole starting at one elbow"; Ch 7: "I wasn't going to wear her to this"). He has worn it all book and nobody has said whose it really was. Book 2 Ch 1-6 as drafted keep it as Nonna's, and Odalys touches the worn elbow in Ch 4 ("You've worn this thin").
+Idea: the cardigan is a man's, hand-knit, and belonged to the man Nonna loved after Papa, or in secret.
+Recommended shape (three beats, light touch):
+- Book 2 seed: Ruth Alder (Historical Society) glances at the sleeve at the dinner or the Walk and says it is a man's cut, long in the arm, "hand-knit by someone who knew his measurements." Dani shrugs it off as Papa's. Nothing more. (One line in Ch 4 or Ch 6 if Andrew approves; not yet written.)
+- Book 3 second seed: Dani finds a small thing in the cardigan or Nonna's closet (a laundry mark, a ferry or freighter ticket stub, initials in the neck seam) during the quiet romance beats. Fits Book 3's theme of late-life love (Constance and Pete Kallio are secretly engaged), so Nonna's own late romance rhymes with it. Dani tells Leo; they start looking.
+- Book 4 reveal: at the Christmas Feast an elderly man (working name Arvid Lund, 80s, retired Great Lakes engineer from Two Harbors) arrives with the Conti family or just before, having read about the restaurant. He is the cardigan's owner and Nonna's longtime friend. Warm, not a suspect, not tied to Sterling. He can add one small memory about Gina and the saint so the Conti thread pays off emotionally. The family reaction (Dani's mother Rosalie, Cousin Tony) is the comic and tender scene.
+Alternative A: reveal in Book 3 at the wedding (he is a guest of the Kallios; too many threads).
+Alternative B: keep him offstage until Book 5 or later (no book commits).
+Constraints: he must not be the killer, a victim or a red herring; no new murder trick; he is straight or unspecified unless Andrew wants otherwise; Dani must find out by his own looking, not by announcement.
+Decisions for Andrew: which book reveals him; his name and job; whether a seed goes into Book 2 now; whether Nonna kept it as a secret from the family.
+
+## PROPOSAL: The Gina thread and a later Gina mystery (Andrew's idea, 2026-12-11; NOT canon until approved)
+Already on the page: Gina is Nonna's sister-in-law, married to Dani's grandfather's brother (unnamed); died about 1993, before Dani came north; Dani knows her only from her binder cards and opinions. Julian Vance (born Väänänen) bused tables at Nonna's Table three summers from 1989 and Gina fed him; there is a 1989 festival photo of the two; his cannoli card "as I remember them" was signed J. Arvo Väänänen (Julian's father) left in Oct 1992. In Book 2 as drafted: Gina's 1991 Whitcomb card ("Lucinda won't open the cellar for the cold plates. Ask her why. Don't carry a candle down there; it gutters."), her "the air turned" panna cotta story, and the midnight aglio e olio card. In Book 4 outline: her marginal note "Ask Haugen" on the Sunday marinara card and the 1913 plat.
+Rule for every option: Dani learns it by his own looking, through her cards and the town's memory, and Gina stays a person, not a plot device. The mystery is a real whodunit (killer, motive, clues on the page), not only a revelation.
+
+Option 1 (RECOMMENDED): How Gina died. Her 1993 death was ruled an accident (a fall at the breakwall in early March). Her cards from 1991-93 show she was quietly researching the town's land (the 1913 plat, "Ask Haugen") and the building's covenant. Someone with a stake in the east-end lots needed that research buried. Killer is someone alive and established, written straight, not a queer character: candidates are the Thorne family's older generation (the Mayor's and Gail's father, now in a care home, with an accomplice from the 1990s town board) or a still-living contemporary who profited. Because the Mayor arc ends in Book 4, this gives the series a second, older layer: the Mayor's fall exposes a pattern that began in 1993.
+Option 2: Gina's good crime. In October 1992, as Julian's father Arvo left, Gina committed a crime out of kindness (hid and paid for Julian's mother's escape from Arvo, with forged papers and a bank draft from the restaurant). It surfaces in a later book when someone tries to use it. Julian's "long gone" mother turns out to be alive. Moving, lower stakes, fewer suspects.
+Option 3: A secret child. Gina bore a child in the 1960s and gave the baby up; the grown child is a recurring townsperson (aged late fifties) who has never known. Warm, a little soapy, and it risks competing with the cardigan-man idea, which already carries the romance of Nonna's generation.
+Recommendation: Option 1 as the spine, with Option 2's kindness as the motive twist: the thing Gina was protecting in 1992-93 was a person, and the killer knew it. Option 3 only if Andrew wants a family-reunion payoff at the end of the series.
+Breadcrumb plan for Option 1:
+| Book | Breadcrumb | Where |
+| --- | --- | --- |
+| 1 | Already on the page: Julian's three summers, the photo, J. card, Arvo leaves Oct 1992, Gina dead about 1993 | Done |
+| 2 | Gina's 1991 Whitcomb card saves Dani (the cellar air is the clue). Add one line: Gina left Whitcomb House in a hurry in 1993 and never cooked there again. A name for her husband (Dani's great-uncle). | Ch 2, Ch 3, Ch 22 |
+| 3 | Dani finds Gina's 1992 wedding-planning note for a Whitcomb-era couple? (fits the wedding theme): one card marked "the March card", never finished. Ben's father Pete Kallio knew her. | Ch 8, Ch 17 |
+| 4 | The saint's base holds Gina's "Ask Haugen" card; Babs and the plat save the building. The card is dated Feb 1993. Dani realizes the date is two weeks before Gina died. | Ch 23-24 |
+| 5 (payoff) | Cold case: Leo reopens the 1993 file; Dani and Leo trace the March card, Haugen and the plat to the killer; Julian's old summers supply the eyewitness memory. Closes the Gina thread. | Whole book |
+Decisions for Andrew: which option; whether the Gina mystery is Book 5 or later; whether the killer may be a Thorne; whether the March 1993 date fits (Book 1 says only about 1993).
+
+### Andrew's additions on Gina (2026-12-11; still no option chosen)
+- Gina is the woman who helped everybody in town and is still fondly remembered. Dani never met her; she died before he first came to Sawtooth Cove (Book 1: "long before I came north").
+- Andrew may write a Gina prequel series set in the 1980s or 1990s. Keep her backstory open for that: the 1989 festival photo, Julian's summers, the 1991 Whitcomb card and the Feb/March 1993 date are all usable prequel anchors. Do not fix anything about her life in the present-day books that a prequel would have to contradict (her husband's name, her origin, her exact death).
+- Fit with the options: her "helped everybody" nature makes Option 2 (her kind crime) the most in character and Option 1 (someone killed her for it) the strongest payoff; Option 3 (secret child) is the one a prequel would dramatize best.
+- Secret child versus the cardigan man: both are stories about a hidden love in Nonna's and Gina's generation, and both would reveal at the Feast or near it, so two similar reveals would blur. They do not have to collide: the cardigan man is Nonna's. They overlap only if the secret child's father is that same man (then he loved both women and the cardigan reveal becomes the Gina reveal, which changes Andrew's idea) or if both reveals land in one book. Cleanest: if Option 3 is chosen, give the child a different father and put that reveal in a later book than the cardigan man.
+
+### DECIDED (Andrew, 2026-12-11): Gina's kind crime (Option 2)
+Andrew chose Option 2. Gina is the woman who helped everybody in town; the main series reveals, through townspeople's memories and her cards, that in October 1992 she quietly broke the law out of kindness (forged papers and a restaurant bank draft to get Julian's mother away from Arvo Väänänen). How she died is NOT spent in the main series; it stays open as the possible final book of a Gina prequel series (1980s-90s). Do not fix her death, husband's name or origin in present-day books.
+Rules: no murder is attached to this thread in Books 2-4; no new trick; Gina stays kind and slightly rule-bending, never a villain; Dani learns it by his own looking.
+Breadcrumb plan (small, one beat per book, none in the killer's clue chain):
+| Book | Breadcrumb | Where |
+| --- | --- | --- |
+| 1 | Already on the page: Julian's summers, the photo, J. card, Arvo leaves Oct 1992, Julian's mother "long gone" | Done |
+| 2 | A townsperson (Ruth Alder or Lucinda) remembers Gina "helping people leave town as often as she fed them." Gina's cards carry the habit: a 1991 card is addressed to no one and signed with a cross. | Ch 7-9 or 12 |
+| 3 | Pete Kallio or another older guest says Gina once drove a woman to the Duluth bus at 4 a.m. and never spoke of it. Dani finds a restaurant ledger page for Oct 1992 with a draft entry and no payee. | Ch 8, Ch 17 |
+| 4 | A last breadcrumb: Gina's note in the saint's base is dated Oct 1992, and the entry on the back reads like the ledger payee. Dani and Babs agree to look after Christmas. No reveal in the murder plot. | Ch 23-24 |
+| 5 (payoff) | Quiet opening mystery: who was the woman on the 1992 bus, is Julian's mother alive, and what did Gina's forged papers say. Julian's mother (Annika's paternal grandmother; Annika's own mother stays deceased) may be alive. The payoff is a reunion, not a crime scene, though a bad actor may want it buried. | Book 5, early |
+Open for Andrew: whether Julian's mother is alive; whether the reveal is Book 5 or an end-of-Book-4 coda; whether Ruth Alder or Lucinda says the first breadcrumb in Book 2.
+Caution from the coordinator: Annika is already Vance's hidden daughter and the cardigan man is another hidden tie, so keep the Book 4 Feast free of a third reveal; use Book 5 for this payoff.
+
+### Gina thread fix: why Julian was not taken along (Andrew's note, 2026-12-11; proposal for approval)
+Julian's mother is alive (Andrew OK). Problem Andrew raised: Gina would not help the mother escape and leave young Julian behind. Facts: Julian started at Nonna's at 15 in 1989, so in Oct 1992 he was 18 and working for Gina; Book 1 says only that his mother is "long gone."
+Proposed answer (recommended): Gina did not leave Julian behind by choice. Arvo was violent and hunted for his wife; the plan only worked if Arvo thought Julian knew nothing and could not be made to talk. So the mother left with new papers and a draft from the restaurant, Julian was kept in the dark, and he was to be told and reunited once Arvo was gone from the Cove (Arvo left that same month, Oct 1992). Then Gina died in 1993 before she could tell him, and the mother's letters and the contact went through Gina alone. Julian grew up believing his mother abandoned him, which is the wound behind his bitter critic persona and why he never came back to the Cove until Book 1.
+- Gina is kind and also flawed: her one regret is that she kept a boy ignorant for his own safety. A card in the binder or ledger can say so ("I should have told him. Tell him.").
+- Julian's cannoli card signed J. and his $150,000 line can be echoed in Book 5: the money was meant for his mother.
+- Alternate fix: the mother left years earlier (1985) and Gina's crime in 1992 was driving Arvo out (a forged complaint and a bank draft to make him leave), protecting Julian. This avoids the abandonment question but loses the reunion.
+- Age note: in 1992 Julian was 18, an adult, so Arvo's leverage was fear, not custody.
+
+### Julian's mother: name and payoff (proposal, answering Andrew 2026-12-11; Andrew confirmed Gina kept Julian in the dark to protect him)
+- Working name: Liisa Väänänen, about 75, now living as "Lee Ahlgren" in Ashland, Wisconsin (forged papers from 1992). Alternate names welcome.
+- Payoff, in order of weight: (1) Julian is dead, so there is no reunion with him; she learns what he never knew, that she did not abandon him by choice, and that Gina's plan went wrong. (2) She is the last living witness to Gina's final months, so she gives Dani Gina's side of 1992-93 and sets up the open question of how Gina died without solving it. (3) Annika gets living family (her paternal grandmother) after the herring review and the smokehouse closing; Annika must decide whether to forgive her father's memory. (4) Julian's $150,000 line is read as money meant for his mother, which ties off a Book 1 loose thread. Annika's own mother stays deceased.
+
+### Book 5 idea: dual timeline with Gina's diaries (Andrew's idea, 2026-12-11; PROPOSAL, nothing canon)
+Andrew's concept: Book 5 alternates present day (Dani's POV) and about 1992 (Gina's POV, from her diaries that Liisa kept). A mystery spans the decades and is solved from clues in both times.
+Timeline fixes against Book 1 (the hank is Hank Olson of the Lucky Strike; Oct 9, 1992 Coast Guard stop, Arvo says "They're mine," loses his boats, and leaves by Christmas 1992 with Julian, 18, for Superior then the Cities):
+- Liisa must leave BEFORE Oct 9, 1992, so make it early September 1992. Gina sends her diaries with her because Arvo suspected Gina and the diaries name the escape, the forged papers and where Liisa went.
+- Gina planned to get them back once Arvo was out of the picture. Instead Arvo's ruin (Oct 9) makes him leave town himself, taking Julian, so there was no arrest and no moment to retrieve them. Liisa, afraid and told to stay hidden, never learned Julian was nearby in Superior; Gina died in 1993 and the line was cut.
+- Liisa still has the diaries for 34 years because they were the only proof Gina trusted her with.
+Open design question: what is the mystery that spans both times? Keep Gina's death open for the prequel (Andrew's earlier agreement). Candidate: who tipped the Coast Guard in October 1992 and who really owned the cargo, which Gina's diaries record, and a present-day killing of someone who wants that buried. Needs Andrew's choice before any outline.
