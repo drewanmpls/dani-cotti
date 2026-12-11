@@ -159,3 +159,6 @@ Timeline fixes against Book 1 (the hank is Hank Olson of the Lucky Strike; Oct 9
 - Gina planned to get them back once Arvo was out of the picture. Instead Arvo's ruin (Oct 9) makes him leave town himself, taking Julian, so there was no arrest and no moment to retrieve them. Liisa, afraid and told to stay hidden, never learned Julian was nearby in Superior; Gina died in 1993 and the line was cut.
 - Liisa still has the diaries for 34 years because they were the only proof Gina trusted her with.
 Open design question: what is the mystery that spans both times? Keep Gina's death open for the prequel (Andrew's earlier agreement). Candidate: who tipped the Coast Guard in October 1992 and who really owned the cargo, which Gina's diaries record, and a present-day killing of someone who wants that buried. Needs Andrew's choice before any outline.
+
+## Dani is an only child (Andrew, 2026-12-11)
+No siblings in Books 2-5. The Conti family thread uses extended family only (parents Rosalie and her husband in Edina, cousins such as Tony, aunts and uncles) to pay off the saint protecting three generations of Contis from the rocks.
