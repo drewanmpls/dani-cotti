@@ -33,7 +33,7 @@ From Andrew's Gemini and Grammarly notes. Beat sheets must keep these, or a chap
 - **Friday:** Ch 1 to 2 (festival eve). **Saturday:** Ch 3 (murder) to Ch 4. **Sunday:** Ch 5 to 8. **Monday:** Ch 9. **Tuesday:** Ch 10 to 13. **Wednesday:** Ch 14 to 17 (break-in Wednesday night). **Thursday:** Ch 18 to 22. **The following week:** Ch 23 to 24.
 
 ## ROUND 24 STATUS (2026-12-11): current outline, 23 chapters, 65,691 words
-Andrew's round 24 rewrite is master. This table replaces the Chapters table below, which is the old 24-chapter plan kept for history. Summaries are brief and were written from a skim (skimmed; details checked only for calendar and the C. Sorensen seed).
+Andrew's round 24 rewrite is master. This table replaces the Chapters table below, which is the old 24-chapter plan kept for history. Summaries are brief and were written from a skim (Ch 14 to 17 read in full; other rows skimmed).
 
 | Ch | Title | What happens |
 | --- | --- | --- |
@@ -50,10 +50,10 @@ Andrew's round 24 rewrite is master. This table replaces the Chapters table belo
 | 11 | Red Herring | Hank and the Lucky Strike; the letter and October 1992. |
 | 12 | Bitter Greens | Leo at the marina; restroom account, Marlys's "she looked green." |
 | 13 | Wolfsbane | Where monkshood grows; Annika's vase; the Mayor's bed; Dani's timeline notes. |
-| 14 | Photo Op | Wednesday. Lab clears Annika's vase; the Mayor's grant groundbreaking; Jo's frames and the slow camera; Reyes badge. |
-| 15 | Boiled Over | Thursday, 5:10 a.m. Break-in at the alley door; the binder taken; Sterling's letters on the tile; the compressor dies. |
-| 16 | The Leather Sleeve | Compressor repair; Ingrid's confession; Annika; Dani and the notebook and cannoli card. |
-| 17 | Reading Between the Lines | Julian's card against Gina's; Babs and Roz supply memory; Hank, Doreen and the lighthouse stair clue. |
+| 14 | Photo Op | Wednesday. Lab: monkshood root in the cruet, a trace of truffle oil (bottle opened first), Annika's vase clean. Ingrid quits (her father's steakhouse). The Mayor's harbor groundbreaking: Reyes badge and Birchbark, Babs tells the binder story to the reporter, Jo Berglund's 12:04 frame (Ingrid running) and the 11:57 walleye frame Dani misreads as Chloe. Butcher paper, Annika's twelve minutes, Hank in the alley, compressor dies. Sterling's fourth letter; Leo clears the Mayor's four minutes (a lawyer's call). Dani drafts a reply to Sterling and doesn't send it. |
+| 15 | Boiled Over | Thursday, 5:10 a.m. Walt calls: the alley door is pried, the binder gone from the easel, Sterling's letters on the floor, cash untouched, dry storage untouched. Leo and Wren; the bulb chain ticks in the dark. |
+| 16 | The Leather Sleeve | Gunnar fixes the compressor. Annika's reveal (Vance is her father, the note in Marco's jacket, the chain tick at 11:54); Ingrid's confession and Kyle's log; Wren on the gold band. Dani realizes Vance left a card in the binder's sleeve, in his own hand. |
+| 17 | Reading Between the Lines | Julian's cannoli card against Gina's: no lemon, twelve crossed out for fourteen, "Eat them on the steps. Don't let him see." Babs and Roz remember the back-door plates and the lighthouse stair, step 14. Hank admits he stood at the back door; Doreen is Saari Prill, with her story and time card. Leo can't come (61 closed). Roz draws the stair. |
 | 18 | Small Craft Advisory | Theo's account of the bucket and shelf; Mayor struck; alibis checked; Dani realizes the 11:57 frame is Marlys, not Chloe. |
 | 19 | Squall Warning | Chloe resigns; chain and "Gina's oil" slips; Dani's text to Leo; Doreen at the Inn; the walk out to the point. |
 | 20 | Out of the Frying Pan | The storm walk, the pried hasp, step 14 and the hidden bottle; someone follows Dani up. |
