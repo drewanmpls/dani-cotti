@@ -89,7 +89,7 @@ F. **Ch 19:** Wren and Oyelaran come up the path at 6:50 with Arlo. Ch 18's plan
 ## Story-level suggestions for the project manager (suggestions only)
 
 1. Settle the slate-cap and air-gap question (A above) before the Ch 19 line edit. The method's fair play depends on readers understanding that the vent was open before someone packed it with foam.
-2. Log the new minor names: Deputy Pruitt (Ch 15), Dolores at the Tofte library (Ch 13), Corinne Tessmer, a retired Eau Claire copy editor (Ch 17), Joyce, who started the Facebook group (Ch 17), Penny (Ch 18), Okafor's mustache (Ch 18), the white state van (Ch 17), and the envelope going to Duluth with a trooper on Sunday night (Ch 18).
+2. Log the new minor names: Deputy Aaberg (Ch 15), Dolores at the Tofte library (Ch 13), Corinne Tessmer, a retired Eau Claire copy editor (Ch 17), Joyce, who started the Facebook group (Ch 17), Penny (Ch 18), Okafor's mustache (Ch 18), the white state van (Ch 17), and the envelope going to Duluth with a trooper on Sunday night (Ch 18).
 3. Ch 6 still has "Cody turned a page of a black notebook lying on the piano." If that is Odalys's notebook, it means Cody had a look at it before Tobias hid it, which nobody follows up. If it isn't, the color is a stray echo. Worth checking at the full-book pass.
 4. Ch 14's van now has only a spare baffle. If Ch 19 to 23 need an empty slot in the van, tell me. The facts put the missing wedge in the library booth, and I followed them.
 5. Re-run a real word count. My length figures are estimates.
