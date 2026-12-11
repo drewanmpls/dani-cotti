@@ -30,9 +30,39 @@ From Andrew's Gemini and Grammarly notes. Beat sheets must keep these, or a chap
 - End chapters on an action or a find, not an aphorism or a quotable line.
 
 ## Calendar
-- **Friday:** Ch 1 to 2 (festival eve). **Saturday:** Ch 3 (murder) to Ch 4. **Sunday:** Ch 5 to 8. **Monday:** Ch 9. **Tuesday:** Ch 10 to 13. **Wednesday:** Ch 14 to 17 (break-in Wednesday night). **Thursday:** Ch 18 to 22. **The following week:** Ch 23 to 24.
+- **Friday:** Ch 1 to 2 (festival eve). **Saturday:** Ch 3 (murder) to Ch 4. **Sunday:** Ch 5 to 8. **Monday:** Ch 9. **Tuesday:** Ch 10 to 13. **Wednesday:** Ch 14 to 15 (break-in Wednesday night). **Thursday:** Ch 18 to 22. **The following week:** Ch 23 to 24.
 
-## ROUND 24 STATUS (2026-12-11): current outline, 23 chapters, 65,691 words
+## ROUND 25 STATUS (2026-12-11): current outline, 24 chapters, about 66,290 words
+Andrew's round 25 (patched v4) is master. Ch 14 of round 24 is split into Ch 14 "Photo Op" and a new Ch 15 "On Ice"; every later chapter moves up one number. Rows for changed chapters were checked against a diff, not a fresh full read of every chapter. The Round 24 table below uses the OLD numbers for Ch 15 on.
+
+| Ch | Title | What happens |
+| --- | --- | --- |
+| 1 | Mise en Place | Friday morning. Dani, Nonna's room and kitchen, Gina's binder and the carpaccio card, Marco and Theo, the Mayor and Chloe's kitchen walk (the Mayor lingers at dry storage), Sterling's third letter, the Vance booking appears. |
+| 2 | Sauce on the Side | Friday evening. Leo and the sign permit, meatballs; the fish fry, Chloe's wristbands, Annika and Marco, Sterling and the Mayor, Hank; Dani overhears Hank and Vance on the fuel dock. |
+| 3 | A Dish Best Served Cold | Saturday. Dressing, ticket, parade, the bucket; Vance arrives, Doreen at the door; the carpaccio; Vance collapses; the cruet under half full. |
+| 4 | Al Dente Alibis | Leo and Wren take statements; Chloe handles the Mayor and Marco; the pan on the step; Dani tells of Hank and Gina; Vance dies, aconite; the restaurant is sealed. |
+| 5 | Closed Until Further Notice | Sunday. Casseroles, online comments, cancelled bookings, the Mayor's statement, Sterling watching; Dani's receipt timeline. |
+| 6 | Simmering Secrets | Babs and Roz: Julian Väänänen, Gina's photograph, Arvo and Hank, October 1992. |
+| 7 | Room Service | Sunday evening. Focaccia for Doreen; Vance's suite, pill bottle, the blue envelope. |
+| 8 | Too Many Cooks | Sunday night. The sealed envelope from the Inn safe; Dani photographs it; Doreen calls Leo; Dani slips away and texts one page. |
+| 9 | Knife Work | Monday. Inspector, the Mayor's letter, Theo's coat, Chloe at dinner, the missing truffle oil bottle. |
+| 10 | Dry Storage | Tuesday morning. The torn gold-and-blue band on the bracket; the Bands list; Leo. |
+| 11 | Red Herring | Tuesday. Hank's story of October 9, 1992; Roz by phone; Walt's check on Hank's alibi. |
+| 12 | Bitter Greens | Tuesday. Leo's squad car; the "which bottle was his" slip; Chloe's restroom account and Marlys Hautala. |
+| 13 | Wolfsbane | Tuesday. Koski Marine from Roz; where monkshood grows; Annika, the delphinium vase and the bucket; Leo on the pulled plants. |
+| 14 | Photo Op | Wednesday morning. Lab: monkshood root in the cruet, a trace of truffle oil (bottle opened first), Annika's vase clean. Ingrid quits (her father's steakhouse); Marco texts Annika, who sends a photo of her lupine bucket. The Mayor's harbor groundbreaking at the old ice house: Reyes badge and Birchbark, Babs tells the binder story to the reporter, Jo Berglund's 12:04:09 frame (Ingrid running). Dani follows the Mayor into City Hall and says "East End Harbor Holdings"; she deflects. |
+| 15 | On Ice | Wednesday afternoon and night. Jo sends the 11:57:12 walleye frame (Dani reads the woman as Chloe). Butcher paper; Theo saw Hank in the alley at 12:05; Marco says Annika was gone twelve minutes (11:43 to 11:55). The walk-in compressor dies; the town lends freezers; Annika brings a cooler; the alley dinner; the alley door deadbolt sticks. Sterling on the bandstand steps with a raised offer (expires Friday noon, alibi by Jo's photos); Leo on the porch clears the Mayor's four minutes (a lawyer call 12:36 to 12:40); Dani drafts, but does not send, a reply to Sterling. |
+| 16 | Boiled Over | Thursday, 5:10 a.m. Walt calls: the alley door is pried, the binder gone from the easel, Sterling's letters on the floor, cash untouched, dry storage untouched. Leo and Wren; the bulb chain ticks in the dark. |
+| 17 | The Leather Sleeve | Gunnar fixes the compressor. Annika's reveal (Vance is her father, the note in Marco's jacket, the chain tick at 11:54); Ingrid's confession and Kyle's log; Wren on the gold band. Dani realizes Vance left a card in the binder's sleeve, in his own hand. |
+| 18 | Reading Between the Lines | Julian's cannoli card against Gina's: no lemon, twelve crossed out for fourteen, "Eat them on the steps. Don't let him see." Babs and Roz remember the back-door plates and the lighthouse stair, step 14. Hank admits he stood at the back door; Doreen is Saari Prill, with her story and time card. Leo can't come (61 closed). Roz draws the stair. |
+| 19 | Small Craft Advisory | Thursday morning. Theo's account of the bucket and the empty shelf; Dani strikes the Mayor (corrupt, not Saturday); Wren's camera stills clear Hank, Doreen and Ingrid; he enlarges the 11:57 frame and sees the woman is not Chloe (canvas bag, buckle, bare wrist). |
+| 20 | Squall Warning | Chloe resigns and fetches tape; steadies the swinging chain and says that he is out of the white truffle oil "up behind the anchovies," which she could not have seen from the doorway Friday (Chloe never stepped into dry storage). Dani's reasoning, voicemail, Doreen at the Inn (Chloe's calls, leaving 5:15), the text to Leo, the note under the sugar bowl, out to the point at 8:40. |
+| 21 | Out of the Frying Pan | Storm walk out the point road; the pried hasp; step 14; the pill bottle with the black drive; the wind drops and someone climbs the stair. |
+| 22 | Just Desserts | The lantern room: Chloe, a pry bar and the phone over the gallery rail; Dani baits her with $450,000 and she says $480,000, then "Marco didn't touch that cruet. I did." Leo and Wren arrive; arrest; the binder in the gray Honda; "meatball verdict?" "Not tonight." (Round 25: Chloe confesses on the gallery: took the bottle from dry storage, tore her band on the bracket, read the ticket, switched on the restroom light from the hall, poured off the cruet into the florist's bucket; her tote now holds only notebook, keys, wallet; the poison bottle is found in the Honda trunk spare-tire well.) |
+| 23 | Leftovers | Friday to Monday. Sterling's offer refused; Leo's spreadsheet, the letter, Marlys's video, C. Sorensen; the Mayor's trust left unproven and the auditor coming; Hank's public confession at the Anchor; Kirsten's call and Gina's photograph; the binder goes back on the stand. (Round 25: torn band found in the wastebasket of Chloe's rental on the Friday warrant; Kirsten says Vance wanted $150,000 for Toivo's yard, and Dani cannot square that with his "say it out loud.") |
+| 24 | Family Style | Two weeks later. The A-frame back on the sidewalk, Annika's lupine, the town fills the room, the Mayor stays away, Sterling's Barolo, Leo's meatball verdict, the beacon. |
+
+## ROUND 24 STATUS (2026-12-11): superseded by round 25 above (numbers from Ch 15 on are one lower here), 23 chapters, 65,691 words
 Andrew's round 24 rewrite is master. This table replaces the Chapters table below, which is the old 24-chapter plan kept for history. Summaries are brief (all chapters read in full).
 
 | Ch | Title | What happens |

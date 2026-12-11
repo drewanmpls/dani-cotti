@@ -2,7 +2,28 @@
 
 The project manager updates this after every chapter. Writers and editors read it before every task. If it disagrees with the bible about something already written, this log wins and the conflict goes under Open Questions.
 
-## ROUND 24 CANON (2026-12-11): supersedes anything earlier that conflicts
+## ROUND 25 CANON (2026-12-11): supersedes the Round 24 section below where they differ
+
+Andrew's "round 25 (patched v4)" is master: 24 chapters, about 66,290 words, 0 em dashes. Repo files ch01 to ch24 match it. Prose was not edited by me. I read new Ch 14, Ch 15 and the changed passages of Ch 19 to 24 in full; other chapters were compared by diff only.
+
+### Renumbering
+- Round 24 Ch 14 is split: new Ch 14 "Photo Op" (Wed morning: lab call, Ingrid quits, Annika's bucket photo, groundbreaking, Jo's 12:04:09 frame, Babs and the reporter, Mayor at City Hall) and new Ch 15 "On Ice" (Wed afternoon and night: Jo's 11:57:12 frame, butcher paper, Hank in alley per Theo, Annika's twelve minutes per Marco, compressor failure, freezers lent, Sterling on bandstand steps, Leo on the porch, unsent reply to Sterling).
+- Every old Ch 15 to 23 is now Ch 16 to 24. All chapter numbers in the Round 24 sections below are therefore ONE LOW from Ch 15 on (old "Ch 18 Small Craft Advisory" is Ch 19, "Squall Warning" is Ch 20, "Out of the Frying Pan" 21, "Just Desserts" 22, "Leftovers" 23, "Family Style" 24). Calendar: Wed Ch 14-15; Thu break-in found 5:10 a.m. in Ch 16.
+
+### New or changed facts
+- Sterling's offer is NOT in Ch 14 (moved to Ch 15). Sterling's offer is "the fourth", up by about a third, expires Friday at noon. Sterling alibi: VIP tent from about 11, Jo has him in sixty frames beside the Mayor.
+- Ch 15: Mayor's four minutes in the hall explained by Leo as a lawyer call 12:36 to 12:40 from the restroom. Wren's list is 61 names. The Mayor's office complained to the station at 2 p.m. that Dani badgered her. Leo asks for "something I can put in a bag." Alley door deadbolt sticks since spring thaw (lift and turn); Dani locked up at about 9. Gunnar's Refrigeration (Grand Marais) can have the capacitor part at 8 a.m. Thursday.
+- Ch 20 (Squall Warning): Chloe's slip is now the white truffle oil "up behind the anchovies" (no gold-seal line). Dani's logic: from the dry-storage doorway you cannot see behind the double row of anchovy tins on the top shelf; Chloe never stepped inside on Friday (Ch 1: the Mayor stood at the door, Chloe called her name twice). Dani's reconstruction: Chloe cracked the oil's seal during the parade, saw ticket T4, poured off nearly half the lemon dressing into the bucket to concentrate the dose, dosed the rest, took the bottle.
+- Ch 19: "nearly half the cruet" poured off to cut the volume, not to make room. Dani strikes "bandstand" and relies on Hank's arm in a gold band at the corner of Second a little before noon plus Chloe's bare wrist at 12:04.
+- Ch 22 (Just Desserts): Chloe confesses on the gallery in her flat voice: took the bottle from dry storage, tore her band on the bracket, read the ticket, switched the restroom light on from the hall switch, poured off into the florist's bucket, took the bottle, was round the corner at Second with the band off before the route ended. Her sister's firm was already gone; she sent draw requests there to keep her phone from ringing; Vance found the shut yard and said so at lunch in front of the Mayor. Wren finds only notebook, keys, wallet in the tote; the sealed bottle is in the Honda's trunk, under the spare-tire mat. The torn gold strip is no longer in the tote.
+- Ch 23 (Leftovers): the torn rest of the band is in the wastebasket of Chloe's rental (found on the Friday warrant). Leo's "aconitine matched bottle to cruet; Chloe's prints on the cap." Kirsten (Vance's sister) says Vance wanted $150,000 and mentioned Toivo's yard (county taking it for back taxes and nursing home); Dani cannot reconcile that with Vance asking for things to be said out loud. Kirsten's "two people he owed an apology" kept.
+
+### Flags for Andrew (not fixed)
+1. Ch 14 no longer carries my bare-wrist clause (round 24 had it as "her phone up, her raised wrist bare above it"). The 12:04:09 frame now reads only "her phone up." Ch 19 and Ch 20 rely on "by 12:04 Chloe's wrist was bare" and "Chloe's bare wrist". Fair-play gap again.
+2. Ch 23 says Dani told the family about "the tote with the flat bar in it"; Ch 22 has Wren find no bar in the tote ("a wallet where the pry bar had been"). Where the bar went is not stated.
+3. Chapter numbers in the Round 24 sections of this log (Ch 15 onward) are stale by one.
+
+## ROUND 24 CANON (2026-12-11): superseded by Round 25 above where they differ; chapter numbers from Ch 15 on are one low
 
 Andrew's own rewrite is the master text (23 chapters, 65,691 words). Repo chapter files ch01 to ch23 match it. All 23 chapters were read in full on 2026-12-11; sections of this log below describe earlier drafts and may be stale. Where this section and an older one disagree, this section wins. Calendar, Maija and the C. Sorensen seeding were checked and confirmed.
 
