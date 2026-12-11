@@ -32,6 +32,39 @@ From Andrew's Gemini and Grammarly notes. Beat sheets must keep these, or a chap
 ## Calendar
 - **Friday:** Ch 1 to 2 (festival eve). **Saturday:** Ch 3 (murder) to Ch 4. **Sunday:** Ch 5 to 8. **Monday:** Ch 9. **Tuesday:** Ch 10 to 13. **Wednesday:** Ch 14 to 17 (break-in Wednesday night). **Thursday:** Ch 18 to 22. **The following week:** Ch 23 to 24.
 
+## ROUND 24 STATUS (2026-12-11): current outline, 23 chapters, 65,691 words
+Andrew's round 24 rewrite is master. This table replaces the Chapters table below, which is the old 24-chapter plan kept for history. Summaries are brief and were written from a skim (VERIFY details against the chapters).
+
+| Ch | Title | What happens |
+| --- | --- | --- |
+| 1 | Mise en Place | Friday morning, festival eve. Dani's world, Nonna's Table, Marco, Theo, Babs next door, the Mayor and Chloe do a fire-marshal walk of the kitchen. |
+| 2 | Sauce on the Side | Festival eve evening. Leo, the fish fry, Hank, Sterling, Annika and Marco; the cast is set. |
+| 3 | A Dish Best Served Cold | Saturday. The dressing is made, the T4 ticket, Annika's centerpieces, the parade, Vance arrives, lunch at Table Four; Vance collapses. |
+| 4 | Al Dente Alibis | Leo locks down the restaurant and takes statements; Doreen at the door at 12:27; the pan on the step. |
+| 5 | Closed Until Further Notice | Sunday. Sealed restaurant, town gossip, Dani decides to dig. |
+| 6 | Simmering Secrets | Babs and Roz at Purl & Page: Vance was Julian Väänänen and bused tables at Nonna's; Gina fed him. |
+| 7 | Room Service | Focaccia for Doreen at the Inn, Vance's suite, the blue envelope. |
+| 8 | Too Many Cooks | Vance's sealed envelope from the Inn safe: files on the Mayor, draw sheets, the Hearth & Hoof clipping with the Birchbark release (Voss, Reyes, bitten "C."). |
+| 9 | Knife Work | Monday. Inspector clears the kitchen; dinner service; the missing oil bottle. |
+| 10 | Dry Storage | Tuesday. Torn gold wristband on the bracket; who could wear it. |
+| 11 | Red Herring | Hank and the Lucky Strike; the letter and October 1992. |
+| 12 | Bitter Greens | Leo at the marina; restroom account, Marlys's "she looked green." |
+| 13 | Wolfsbane | Where monkshood grows; Annika's vase; the Mayor's bed; Dani's timeline notes. |
+| 14 | Photo Op | Wednesday. Lab clears Annika's vase; the Mayor's grant groundbreaking; Jo's frames and the slow camera; Reyes badge. |
+| 15 | Boiled Over | Thursday, 5:10 a.m. Break-in at the alley door; the binder taken; Sterling's letters on the tile; the compressor dies. |
+| 16 | The Leather Sleeve | Compressor repair; Ingrid's confession; Annika; Dani and the notebook and cannoli card. |
+| 17 | Reading Between the Lines | Julian's card against Gina's; Babs and Roz supply memory; Hank, Doreen and the lighthouse stair clue. |
+| 18 | Small Craft Advisory | Theo's account of the bucket and shelf; Mayor struck; alibis checked; Dani realizes the 11:57 frame is Marlys, not Chloe. |
+| 19 | Squall Warning | Chloe resigns; chain and "Gina's oil" slips; Dani's text to Leo; Doreen at the Inn; the walk out to the point. |
+| 20 | Out of the Frying Pan | The storm walk, the pried hasp, step 14 and the hidden bottle; someone follows Dani up. |
+| 21 | Just Desserts | The lantern room: Chloe, the draw sheets, Vance's price; the recording; Leo and Wren arrive; arrest. |
+| 22 | Leftovers | Friday. The reveals: Marlys, C. Sorensen, the $480,000, the Mayor's trust, Sterling's offer, Kirsten's call. |
+| 23 | Family Style | Reopening day: the A-frame, the specials board, Theo, Leo and the meatball verdict. |
+
+Open: all of Book 1 is complete in first-draft rewrite form; no more rows to plan.
+
+*Historical plan, superseded by the table above:*
+
 ## Chapters
 
 Items marked **(new)** are additions to the original 12-chapter outline. They are minor and can be changed; nothing in them alters the killer, the victim or the solution.

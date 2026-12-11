@@ -2,6 +2,43 @@
 
 The project manager updates this after every chapter. Writers and editors read it before every task. If it disagrees with the bible about something already written, this log wins and the conflict goes under Open Questions.
 
+## ROUND 24 CANON (2026-12-11): supersedes anything earlier that conflicts
+
+Andrew's own rewrite is the master text (23 chapters, 65,691 words). Repo chapter files ch01 to ch23 match it. Built by reading the chapters; sections of this log below describe earlier drafts and may be stale. Where this section and an older one disagree, this section wins. Items marked VERIFY were inferred from a skim, not a line-by-line read.
+
+### Structure and calendar
+- 23 chapters (old Ch 24 gone; old Ch 19 split into Ch 19 "Squall Warning" and Ch 20 "Out of the Frying Pan"). Order: 1 Mise en Place, 2 Sauce on the Side, 3 A Dish Best Served Cold, 4 Al Dente Alibis, 5 Closed Until Further Notice, 6 Simmering Secrets, 7 Room Service, 8 Too Many Cooks, 9 Knife Work, 10 Dry Storage, 11 Red Herring, 12 Bitter Greens, 13 Wolfsbane, 14 Photo Op, 15 Boiled Over, 16 The Leather Sleeve, 17 Reading Between the Lines, 18 Small Craft Advisory, 19 Squall Warning, 20 Out of the Frying Pan, 21 Just Desserts, 22 Leftovers, 23 Family Style.
+- Days (VERIFY): Fri Ch 1-2; Sat Ch 3-4; Sun Ch 5-8; Mon Ch 9; Tue Ch 10-13; Wed Ch 14; Thu Ch 15-21 (break-in found 5:10 a.m. Thursday, Ch 15; compressor fixed Ch 16; storm and lighthouse Thursday night); Fri Ch 22 morning (first sun since the squall); Kirsten's call Monday 10:20 (Ch 22); Ch 23 the reopening. Ch 18 is only about 990 words; Ch 14 about 5,000.
+- Festival Saturday is July 11, 2026. Town is Sawtooth Cove.
+
+### Solution as written
+- Killer: Chloe Park (Mayor's communications/grants coordinator). Poison: monkshood root, dosed into the T4 cruet (Gina's oil bottle first taken from dry storage, top shelf, behind the good anchovies, clean rectangle in the dust). Root from the Mayor's side bed (key to the house, side gate). Cruet topped up with dressing poured into Annika's lupine bucket under the side station (Theo smelled lemon on the bucket; compost pitcher never went near it).
+- Motive: about $480,000 skimmed ($450,000 provable plus a second October draw of $30,000) through ghost draw requests: Koski Marine (dredging, October; Toivo Koski, Vance's maternal uncle, had a stroke and the yard was shut) and Lindahl Surveying (closing notice in June, bill for November work). Ahola Dock and Lumber no longer appears. Park Dahl Hospitality is her sister's catering business (grant administrator), behind on bills and closed in May; collection calls were to Chloe.
+- Vance's letter to Chloe (in her desk, copy via Leo): "If I don't have the $150,000 by noon Saturday, I'll show Evelyn the draw sheets over lunch." Signed J. A third of what he could prove (spreadsheet in his envelope, last page "150,000?"). Hank's letter ("Say it out loud, or I will.") is separate and wanted nothing.
+- Mayor is Evelyn Thorne. East End Harbor Holdings: sister trustee, so it doesn't show; Vance's margin note "ET. Trust is hers" and "ask her at lunch Sat." Not proven; Leo says a sister can buy lots. Mayor skips the reopening. She is corrupt, not the killer.
+
+### Timeline anchors
+- Parade about 11:40 to 12:05. Chain tick in dry storage about 11:54 (Annika heard it). Annika in kitchen 11:43 to 11:55 (Marco's watch). Hank on fuel dock 11:54 to 11:59 (Walt's bait-shop camera stills, sent by Wren at noon Thursday). Doreen punched in at the Inn 11:57, seven minutes uphill. Ingrid in the Inn lobby with Kyle 11:51 to 11:58. Vance enters 12:27; Mayor joins 12:30.
+- Jo Berglund (Duluth paper) left camera 12 minutes slow (11:52 stamp is really 12:04); right camera true time. The 11:57 frame (the "bandstand frame") shows a woman beside a boy in a walleye float: she is Marlys Hautala, committee member, filming her grandson, canvas committee bag with extension cords. Chloe's leather tote with brass buckle (knocked Table Nine Friday). Dani wrongly took the woman for Chloe; in Ch 18 he realizes via the tote strap and the hand holding the phone (Chloe's wrist is bare in the 12:04 frame). Marlys also says she saw Chloe go pale and guessed "the shrimp" (Ch 12 Leo, Ch 22).
+- Slips (Ch 19): Chloe steadies the swinging bulb chain in dry storage (physical), then mentions "Gina's oil, that little bottle with the gold seal" (only Leo, Wren, Theo, Dani knew). Dani texts Leo (Delivered, no answer), goes to the lighthouse, step 14, Roz's drawing, round window; finds Vance's hidden bottle with a drive/black object taped under the landing. Chloe follows with a pry bar (gray Honda).
+- Torn gold band behind the bent bracket in dry storage (Ch 10) matches the piece in Chloe's tote (Ch 22).
+
+### Vance backstory canon
+- Julian Väänänen, left Oct 1992 (Lucky Strike boarding; Arvo took the fall; Hank's guilt). Annika Halvorsen is his unacknowledged daughter (mother Linnea Berg, d. Feb); Doreen Prill (Inn desk) another girlfriend left behind; both threads kept ambiguous in effect on motive; Vance signed in as "J. Vance". Doreen's pan of lingonberry bars with "Eat it on the steps. D." Marco knew Annika's secret. Kirsten (Vance's sister) call in Ch 22: two women have something to say; Dani gives her no names.
+- The Birchbark release stapled to the 2011 Hearth & Hoof review lists Dana Voss and M. Reyes; the bitten gray "C." is C. Sorensen, Ingrid's father, the restaurant contact (Ch 22). M. Reyes (Sterling Harbor Partners, communications) appears at the Ch 14 groundbreaking and later sends Wren a clean copy.
+- Sterling's offer: $, "tainted" building, expired Friday noon, a letter "four minutes past" (Ch 22). He stays free for Book 4.
+
+### Names added or confirmed
+Marlys Hautala, Kelsey Rautio (Duluth reporter, ice house), Joyce Lund (city clerk), Evelyn Thorne (Mayor), Gunnar (refrigeration, Grand Marais), Jo Berglund (photographer), Walt (bait shop), Kyle (Inn), Gerald (the Inn's moose), C. Sorensen, M. Reyes, Dana Voss, Toivo Koski, Maija (cousin, if still present; VERIFY).
+
+### Flags for Andrew (not rewritten)
+- Ch 14 is the longest chapter; Ch 18 the shortest.
+- Check Ch 19's "I'd said a bottle was missing to three people" count and the Ch 21 confession against the new Ch 22 reveals; check that the C. Sorensen reveal (Ch 22) is seeded earlier (Ch 8 shows only "C.").
+- Calendar days above need a once-over.
+- Docx/epub rebuilt from round 24; older Claude Doc (https://claude.ai/artifact/8tm7ELx2Gjks1c8UCg7NkG) and earlier exports are stale.
+
+---
+
 ## Book 1: Crime & Carpaccio
 
 > Book 1 is 24 chapters (~65,000 words). The original Ch 1 is archived at `book1-crime-and-carpaccio/source/old-ch01-murder.md` and was reworked into Ch 3.
