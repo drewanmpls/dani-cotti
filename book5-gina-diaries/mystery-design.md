@@ -1,6 +1,6 @@
 # Book 5 mystery design (binding for beat sheets and drafts)
 
-Written 2026-12-12 by the project manager. Andrew approved the Book 5 shape ("Yes"). Refines `outline.md`; where they differ, this file wins. No em dashes anywhere. Working title **Cannoli & Cold Cases** (Gina's cannoli close the loop on Julian's "J." card in Book 1). Methods stay vague.
+Written 2026-12-12 by the project manager. Andrew approved the Book 5 shape ("Yes"). Refines `outline.md`; where they differ, this file wins. No em dashes anywhere. Working title **Diaries & Diavolo** (Andrew, tentative; Gina's fra diavolo is the Sunday-table dish, her cannoli the dessert) (Gina's cannoli close the loop on Julian's "J." card in Book 1). Methods stay vague.
 
 ## Form
 - 24 chapters. **P** chapters (17): July 2028, Dani first person, about 2,700 to 3,200 words, headed `# Chapter N: Title`. **G** chapters (7: Ch 2, 5, 8, 12, 15, 19, 21): Gina's Sunday diary pages, first person, 1,700 to 2,200 words, headed `# Chapter N: Sunday, September 6, 1992` (date as title). Gina's voice: warm, practical, funny, a little rule-bending, Italian words sparingly, food in every entry. She never states a method or a legal detail she would not write in a letter.
