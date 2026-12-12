@@ -18,7 +18,7 @@ Fits, verified on the page:
 
 Conflicts and flags:
 1. **Gina's death.** On 2026-12-11 Andrew chose to leave how she died open for a possible Gina prequel series (1980s to 1990s), and Book 5 ends with Dani deliberately leaving her page unfinished. Book 6 solving it spends that. Needs Andrew's confirmation (he has said go, so the build assumes yes; the prequel could still cover her life up to 1993).
-2. **Setting name.** CLAUDE.md still says Knife River Cove; the bible, style guide and all books use Sawtooth Cove. His paste is right. (CLAUDE.md is stale, not edited here.)
+2. **Setting name.** The project's goal text still says Knife River Cove (CLAUDE.md itself never named the town, and now says Sawtooth Cove). The bible, style guide and all books use Sawtooth Cove, so his paste is right.
 3. **Skipper.** Book 5 ends with the beagle "on loan to the restaurant, permanently" (Babs's ruling). Fine for a shared bowl argument, but Skipper lives at Nonna's Table by Babs's decree, so the bicker should be about where the bowl goes at Leo's house.
 4. **Nana Tess.** Nana Tess is Leo's grandmother in Book 4 and 5. The log has an open flag: Book 1 says Leo's grandmother died eleven years ago. Grandfather Salvatore is new; Book 6 needs that flag settled first.
 5. **Leo proposes.** A major relationship step. Recommended and treated as approved in the build unless Andrew says otherwise. Leo is gay and Dani is gay; keep it ordinary and unannounced as the style guide asks.
