@@ -1,6 +1,6 @@
-# Book 5 (working title: The Sunday Diaries), outline PROPOSAL
+# Book 5 (working title: Diaries & Diavolo, penciled in by Andrew 2026-12-12; earlier idea: The Sunday Diaries). Status: APPROVED; drafted 2026-12-12
 
-**Status:** PROPOSAL by the project manager, 2026-12-12, under Andrew's "use your best judgement." Nothing here is canon until Andrew approves. Source ideas: his dual-timeline concept (present day in Dani's POV; 1992 in Gina's POV from the diaries Liisa kept). See `bible/series-arc-books2-4.md` for the Gina thread and Julian's mother.
+**Status:** APPROVED by Andrew ("Yes", 2026-12-12). First draft complete, line edited. Source ideas: his dual-timeline concept (present day in Dani's POV; 1992 in Gina's POV from the diaries Liisa kept). See `bible/series-arc-books2-4.md` for the Gina thread and Julian's mother.
 
 ## Shape
 - Present day: the next July (the festival, a year after Book 1). Dani's POV, first person, about 24 chapters.
