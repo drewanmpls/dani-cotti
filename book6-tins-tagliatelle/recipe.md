@@ -19,8 +19,8 @@
 - 2 sprigs fresh rosemary and 1 bay leaf
 
 ## For the fresh tagliatelle
-- 2 cups Tipo 00 flour (or all-purpose), plus extra for dusting
-- 3 large eggs, at room temperature
+- 3 1/4 cups (400 g) Tipo 00 flour (or all-purpose), plus extra for dusting
+- 4 large eggs, at room temperature
 - 1 tablespoon extra-virgin olive oil
 - Pinch of kosher salt
 - Freshly grated Parmigiano-Reggiano, for serving

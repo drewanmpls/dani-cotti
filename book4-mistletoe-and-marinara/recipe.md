@@ -1,6 +1,6 @@
 # Aunt Gina's Secret Slow-Simmered Sunday Marinara
 
-*"Do not hurry it. If it is ready before the second Mass, you did it wrong." Makes about 3 quarts.*
+*"Do not hurry it. If it is ready before the second Mass, you did it wrong." Makes about 6 cups.*
 
 *Garlic that has been in a hurry will tell you so all afternoon.*
 
