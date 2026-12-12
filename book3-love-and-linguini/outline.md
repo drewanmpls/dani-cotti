@@ -1,6 +1,6 @@
 # Book 3: Love & Linguini, outline
 
-**Status:** approved by Andrew in outline form, 2026-12-11. Beat sheets not yet written. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and be red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
+**Status:** approved by Andrew in outline form, 2026-12-11. All 24 chapters drafted and line edited 2026-12-11 (about 66,000 words); beat sheets in beats/; binding mystery details in mystery-design.md; recipe in recipe.md. Source: the Claude Doc "Dani Conti Books 2 to 4: Outline Proposals". Rules: no queer or trans killer or murder victim (queer characters may do minor wrongs and be red herrings); Claire stays cleared; methods stay vague on the page; 24 chapters, about 65,000 words.
 **Also see:** `bible/series-arc-books2-4.md` for the Conti family and saint thread.
 
 
