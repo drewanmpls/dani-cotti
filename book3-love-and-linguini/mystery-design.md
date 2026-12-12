@@ -41,7 +41,7 @@ Mon Feb 8 (Ch 1), Tue Feb 9 (Ch 2), Thu Feb 11 (Ch 3), Fri Feb 12 (Ch 4-8, rehea
 ## Reveal order
 1. Sun morning: Pete's envelope (deeds). Dani counts aprons; pantry log 7:21; Theo's click; Pruitt's hall question becomes clear. Cilla did Constance.
 2. Cilla's bar alibi at 3:57 breaks the "one killer" assumption. Loft stairs slip, key ring, empty hook, Dev's snowblower, the deeds: Garth did Pruitt.
-3. Ch 22 retold toast with Cilla (public, quiet, Leo present); Ch 23 boathouse with Garth (padlock, key, deed).
+3. Ch 22 "Not Yet": library confrontation with Cilla (Oyelaran and Leo lead, Dani a witness); Ch 23 boathouse with Garth (padlock, key, deed).
 
 ## Series threads
 - Gina: Oct 1992 ledger page with a draft and no payee (Ch 2); Ben's baby-book card in Gina's hand, March 1993 (Ch 17), she was already poorly. Gina's "cooking for two" card frames the recipe.

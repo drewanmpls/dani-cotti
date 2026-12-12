@@ -70,7 +70,7 @@ Doug Dunne, Cilla's husband, stays in the book as a red herring: he is evasive a
 | 13 (midpoint) | Pruitt, who told Dani he had "a question for the Chief," is found dead in the padlocked boathouse. A second death in a snowed-in lodge. |
 | 14 to 18: Suspects | Everyone assumes one killer silencing a witness. Claire cleared; Pete's secret; Tyler's nerves; Doug's debt. Ben and Nate nearly call the wedding off, then do not. Annika and Marco's first kiss in the flower cooler. Leo and Dani share a cabin with one working fireplace. |
 | 19 to 21: Turn | The pantry log, the ticket rail and the apron identify Cilla for the first death. Then her public alibi for the second death means someone else locked the boathouse. |
-| 22 to 24: Reveal and wedding | Two separate reveals, not one confession: Cilla at the retold toast, then Garth at the boathouse with the padlock and the deed. The wedding goes on Sunday in the lodge. Dani and Leo dance. Linguini for two at Leo's table. |
+| 22 to 24: Reveal and wedding | Two separate reveals, not one confession: Cilla in the lodge library (Oyelaran and Leo confront her; Dani is a witness), then Garth at the boathouse with the padlock and the deed. The wedding goes on Sunday in the lodge. Dani and Leo dance. Linguini for two at Leo's table. |
 
 **Romance beats:** a stranded night, a fireplace, an interrupted kiss, a real one in Chapter 21, and in the last chapter Leo asks Dani to dinner at his place.
 
