@@ -12,7 +12,7 @@ Status: APPROVED to build by Andrew (2026-12-12 "Go ahead with book 6"). Binding
 | 6 | Wed | The Council Room | Statements; Karin's 7:30 sighting; Evelyn |
 | 7 | Wed | Two Lemons | The team studies the photos; "closed?" |
 | 8 | Wed | Again | Hildur's house; the calendar "show L. the stamp" |
-| 9 | Wed | Birch Lane | Don's Buick from 1993; Leo's L. |
+| 9 | Wed | The Cell in Grand Marais | Dani and Leo visit Don; the pale car at 11:15; Leo's L. |
 | 10 | Thu | Eleven Minutes | The slow clock; the panel; the roofer's camera |
 | 11 | Thu | What Evelyn Took | Evelyn's two pages; Tim and Marlys cleared |
 | 12 | Thu | The Bank Was Closed | Harold Thorne at Birchwood |
@@ -22,9 +22,9 @@ Status: APPROVED to build by Andrew (2026-12-12 "Go ahead with book 6"). Binding
 | 16 | Fri | Mabel | The mannequin in the cardigan; the 7:30 sighting breaks |
 | 17 | Fri | The Invitation | The Brandvolds' house; Judith |
 | 18 | Fri | The Whiteboard | Everything points; the plan |
-| 19 | Sat | The Rummage Sale | The tin with the green dot |
+| 19 | Sat | The Rummage Sale | Pike plaque dedication at 8; the tin with the green dot |
 | 20 | Sat | The Plan | Pastor, Wren, the DA; Nana Tess |
-| 21 | Sat | Brown Butter | Cooking for 220 |
+| 21 | Sat | The Pasta Line | Short rib and porcini tagliatelle for 220 |
 | 22 | Sat | 6:41 | The dark-room test |
 | 23 | Sat | Eleven Minutes Past Eleven | Lowell and Judith tell it |
-| 24 | Sun | A Quiet Room | Aftermath; Leo proposes |
+| 24 | Sun/Mon | A Quiet Room | Aftermath, calls home; Leo proposes at the pass |
