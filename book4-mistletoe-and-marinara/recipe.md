@@ -2,6 +2,8 @@
 
 *"Do not hurry it. If it is ready before the second Mass, you did it wrong." Makes about 3 quarts.*
 
+*Garlic that has been in a hurry will tell you so all afternoon.*
+
 ## Ingredients
 - 1/3 cup extra-virgin olive oil
 - 6 cloves garlic, sliced thin and pinched

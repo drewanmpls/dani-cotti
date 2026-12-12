@@ -2,6 +2,8 @@
 
 *For the ones who can't sleep after a wake. Serves 4 at home (15 in the story, in a very large pot)*
 
+*Water like the sea. Garlic that goes brown is bitter, and you cannot take it back.*
+
 ## Ingredients
 - 1 lb spaghetti
 - Kosher salt, for the pasta water
@@ -21,3 +23,5 @@
 5. **Finish.** Off the heat, toss in the parsley and plenty of black pepper. Serve at once, in warm bowls, at any hour.
 
 *Gina's card ends: "Hot garlic. Cold hearts. Serve it anyway."*
+
+*On the card, a bent paper clip has left its mark in the corner.*

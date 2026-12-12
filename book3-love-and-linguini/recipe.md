@@ -25,3 +25,5 @@
 6. **Serve.** Parsley, pepper, a little more cheese. Two warm bowls. Eat it at a table, with someone.
 
 *Gina's card ends: "Don't rush the garlic. Don't rush anything."*
+
+*On the card, the first line is underlined and a grease spot marks one corner.*
