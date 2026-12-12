@@ -36,4 +36,4 @@ Alternate for victim: Mrs. Bergstrom is about 85 in 2028, so she should be sharp
 1. Confirm Book 6 may solve Gina's death (flag 1).
 2. Confirm the killer (A recommended).
 3. Confirm Leo's proposal in Ch 24 and send the rest of the cut-off paste if there was more.
-4. Settle Nana Tess's surname, Salvatore, and the Book 1 grandmother flag.
+4. Settle Salvatore and the Book 1 grandmother flag.
