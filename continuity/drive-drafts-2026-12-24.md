@@ -52,6 +52,21 @@ Book 1 note: the chapter files on main were an older 24-chapter draft (about 68,
 - Dani's father speaks first on the call, her mother second. WalleyeDad gives four stars. Skipper lies in front of dry storage. The scarf is finished.
 - Nana Tess was locked in a closet with forty pounds of semolina (was a refrigerator). Tagliatelle recipe: eggs not yolks, cut as wide as a little fingernail.
 
+## Theo pronouns (they/them per Andrew's standing decision)
+A scripted search of all six Drive drafts, with each hit read in context. Books 2 to 6 show no Theo slips: Book 4 and Book 5 already use they/their ("their hood", "the face they give"), and the other "he" hits near Theo refer to other people or to Skipper. Book 2 Ch 1 line 33 flagged earlier no longer appears in this form. Book 1 still uses he/him/his/"my boy" for Theo; the lines below were verified, and the list is probably not exhaustive:
+- Ch 1: "He was running dish and prep... he was better at it than I'd been at his age"; "Marco ruffled his hair, and Theo let him".
+- Ch 3: "Theo, still in his dish apron"; "said Theo, drying his hands on his apron".
+- Ch 4: "Theo says it was there when he took the bucket out"; "He had his knife roll in his lap".
+- Ch 9: "He looked at the stitching... Then he put it on"; "kissed the top of Theo's head, which he permitted"; "Theo almost laughed. He turned the thigh over".
+- Ch 10: "in the voice of a boy answering exactly the question".
+- Ch 13: "the pan he was scrubbing".
+- Ch 17: "with his knife roll under his arm"; "Theo watched his brother do it" (Marco).
+- Ch 19: "what he'd seen on a shelf".
+- Ch 24: "My boy was Theo... He had the specials board"; "his mother".
+- Ch 5, 14, 15, 18, 20, 23: Gemini's brief also named these; not individually verified here.
+Prose left unchanged for Andrew to decide.
+
 ## Not checked in this pass
-- Theo's pronouns across the Drive drafts. Andrew's standing decision is they/them.
+- Whether editor notes and beat sheets need matching edits.
+- Passages beyond the ones named above: the change list comes from a machine diff of Drive against the repo, so small edits may be missing.
 - Whether editor notes, beat sheets and the main continuity log need matching edits.

@@ -1,5 +1,7 @@
 # Book 6: Tins & Tagliatelle, outline
 
+> Drive drafts (2026-12-24) are the current chapter text. Chapter rows below may lag; see `continuity/drive-drafts-2026-12-24.md` for story changes.
+
 Status: APPROVED to build by Andrew (2026-12-12 "Go ahead with book 6"). Binding facts: `mystery-design.md`. Beat sheets: `beats/`. Dani first person, one timeline, 24 chapters, Sawtooth Cove, Sept 12 to 17, 2028.
 
 | Ch | Day | Title | What happens |
