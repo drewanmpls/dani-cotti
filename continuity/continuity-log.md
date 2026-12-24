@@ -2,6 +2,8 @@
 
 The project manager updates this after every chapter. Writers and editors read it before every task. If it disagrees with the bible about something already written, this log wins and the conflict goes under Open Questions.
 
+> **Drive drafts are the current text (2026-12-24).** Andrew's Drive docs (Book 1 Round 25, Books 2 to 6 draft 2) are now in the chapter files (PR 36). Where an entry below conflicts with them, the draft wins. The story changes are listed in `continuity/drive-drafts-2026-12-24.md`. Entries below were not rebuilt; check that list before relying on older facts about the items it names.
+
 ## Book 1: Crime & Carpaccio
 
 > Book 1 is 24 chapters (~65,000 words). The original Ch 1 is archived at `book1-crime-and-carpaccio/source/old-ch01-murder.md` and was reworked into Ch 3.

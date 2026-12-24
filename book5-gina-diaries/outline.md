@@ -1,5 +1,7 @@
 # Book 5 (working title: Diaries & Diavolo, penciled in by Andrew 2026-12-12; earlier idea: The Sunday Diaries). Status: APPROVED; drafted 2026-12-12
 
+> Drive drafts (2026-12-24) are the current chapter text. Chapter rows below may lag; see `continuity/drive-drafts-2026-12-24.md` for story changes.
+
 **Status:** APPROVED by Andrew ("Yes", 2026-12-12). First draft complete, line edited. Source ideas: his dual-timeline concept (present day in Dani's POV; 1992 in Gina's POV from the diaries Liisa kept). See `bible/series-arc-books2-4.md` for the Gina thread and Julian's mother.
 
 ## Shape

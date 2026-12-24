@@ -1,5 +1,7 @@
 # Book 1: Crime & Carpaccio, Chapter Outline
 
+> Drive drafts (2026-12-24) are the current chapter text. Chapter rows below may lag; see `continuity/drive-drafts-2026-12-24.md` for story changes.
+
 **Target:** about 65,000 words in 24 chapters of roughly 2,700 words (1,800 to 3,500 is fine; vary with the scene).
 
 **Setting:** Sawtooth Cove Summer Harbor Festival, July. **Victim:** Julian Vance, syndicated Twin Cities food critic. **Poison:** aconite (monkshood) in the lemon-caper dressing. **Killer:** Chloe Park, the Mayor's assistant.
